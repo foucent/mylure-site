@@ -1,0 +1,111 @@
+{#-
+  MyLure.Top masthead — the two bands AceBase uses (and uncrate.com before it).
+
+    band 1  black, family strip over a centred wordmark, tools on the right
+    band 2  main nav, 1px black rule underneath
+
+  Measurements live in docs/stylesheets/header.css.
+
+  Three notes on how this differs from the AceBase file it is ported from:
+
+    * The family strip above the wordmark follows uncrate.com's own top bar:
+      the brand, the cart trigger and the @handle on one centred line, with a
+      hairline under it. On MyLure.Top the @handle opens the WhatsApp advice
+      chat — the consultation is the business model, so it sits in the most
+      prominent row on the site.
+
+    * The nav loop is guarded on nav_item.url. Every entry in mkdocs.yml's nav
+      is a plain page today, so the guard is inert — it is kept because a nav
+      *section* has no URL of its own, and one rendered here would be an empty
+      link sitting in the most prominent row on the site. (The Guide group used
+      to be exactly that; it is now a single entry pointing at docs/guide/.)
+
+    * The wordmark reads config.site_name rather than a hard-coded name.
+
+  Contracts this file must keep alive — they are all load-bearing:
+    .md-header__inner      Material's flex row; the bands lay out inside it
+    label[for="__drawer"]  toggles #__drawer, rendered by base.html
+    label[for="__search"]  + partials/search.html provide search
+
+  Note that base.html renders the header *outside* .md-container, so the
+  header and the #__search / #__drawer checkboxes are siblings of body.
+-#}
+{% set home_url = config.extra.homepage | d(nav.homepage.url, true) | url %}
+{#- `hide: - navigation` removes the sidebar, so the drawer label must go with
+    it — otherwise it opens an empty panel. -#}
+{% set hide_nav = page.meta.hide and "navigation" in page.meta.hide if page.meta else false %}
+
+<header class="md-header" data-md-component="header">
+  {#- band 1 — black -#}
+  <div class="ab-band">
+    {#- The three-item family row above the wordmark, after uncrate.com's own
+        masthead: the brand, the cart and the @handle on one centred line, with
+        a hairline under it. The cart is a <button> — it opens the drawer
+        price-cart.js appends to <body> — so the header badge has an id for
+        that script to fill. The @handle is the third button and points at the
+        Trustpilot review page (2026-11-27). -#}
+    <div class="ab-family">
+      <ul class="ab-family__list">
+        <li class="ab-family__item">
+          <a class="ab-family__link" href="{{ home_url }}">MyLure.Top</a>
+        </li>
+        <li class="ab-family__item">
+          <button type="button" class="ab-family__link ab-family__cart" id="mg-cart-hdr" aria-label="Open cart" title="Your cart">
+            Cart<span class="ab-family__cart-count" id="mg-cart-hdr-count" hidden>0</span>
+          </button>
+        </li>
+        <li class="ab-family__item">
+          <a class="ab-family__link" href="https://wa.me/8618627156285?text=Hi%2C%20I%27d%20like%20some%20BFS%20tackle%20advice." target="_blank" rel="noopener" title="Ask MyLure.Top on WhatsApp" aria-label="Ask MyLure.Top on WhatsApp">
+            <span class="ab-family__at" aria-hidden="true">@</span>MyLureTop
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ab-band__inner md-header__inner">
+      {% if not hide_nav %}
+        <label class="md-header__button md-icon ab-band__drawer" for="__drawer" aria-label="{{ lang.t('header') }}">
+          {% set icon = config.theme.icon.menu or "material/menu" %}
+          {% include ".icons/" ~ icon ~ ".svg" %}
+        </label>
+      {% endif %}
+
+      <a href="{{ home_url }}" class="ab-wordmark" title="{{ config.site_name | e }}" aria-label="{{ config.site_name | e }}" data-md-component="logo">
+        <span class="ab-wordmark__name">{{ config.site_name }}</span>
+      </a>
+
+      <div class="ab-band__tools">
+        {% if "material/search" in config.plugins %}
+          {% set search = config.plugins["material/search"] | attr("config") %}
+          {% if search.enabled %}
+            <label class="md-header__button md-icon ab-band__tool" for="__search" aria-label="{{ lang.t('search') }}">
+              {% set icon = config.theme.icon.search or "material/magnify" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </label>
+            {% include "partials/search.html" %}
+          {% endif %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  {#- band 2 — main nav -#}
+  {#- Home joined the row on 2026-11-04 (user: 「然后在导航栏加一个Home」). It
+      had been in nav all along but was skipped: the homepage's URL is "",
+      which is falsy, so the loop's old `{% if nav_item.url %}` never drew it.
+      It is drawn now, and its href is home_url — the same one the wordmark
+      above uses — because "" renders as an empty href. -#}
+  <nav class="ab-mainnav" aria-label="{{ lang.t('tabs') }}">
+    <div class="ab-mainnav__inner">
+      <ul class="ab-mainnav__list">
+        {% for nav_item in nav.items %}
+          {% if nav_item.url or nav_item == nav.homepage %}
+            <li class="ab-mainnav__item">
+              <a class="ab-mainnav__link{% if nav_item.active %} is-active{% endif %}" href="{{ nav_item.url | url if nav_item.url else home_url }}">{{ nav_item.title }}</a>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+  </nav>
+</header>

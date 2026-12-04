@@ -1,0 +1,32 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: categories
+  size: 1
+  alias: category
+permalink: "/category/{{ category.slug }}/"
+eleventyComputed:
+  title: "{{ category.label }} — MyLure.Top"
+  description: "{{ category.label }} — lure gear, quoted in the online chat."
+---
+<section class="max-w-[1440px] mx-auto px-4 sm:px-6 pt-10">
+  <header class="max-w-2xl">
+    <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-zinc-400">Category</p>
+    <h1 class="font-serif-brand text-3xl sm:text-4xl font-bold text-zinc-900 mt-1">{{ category.label }}</h1>
+    <p class="text-sm text-zinc-500 mt-3 leading-relaxed">{{ category.count }} items. Open a card for the full photo set, or ask in the online chat for availability and the final total.</p>
+  </header>
+
+  <div class="mt-6">
+    {% include "partials/filter-pills.njk" %}
+  </div>
+
+  <p class="mt-4 text-xs text-zinc-400"><span id="product-count">{{ category.count }}</span> items</p>
+
+  <div class="masonry-grid mt-4" id="product-grid">
+    {% for item in products %}
+      {% if item.category == category.slug %}
+        {% include "partials/product-card.njk" %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

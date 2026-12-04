@@ -1,0 +1,78 @@
+site_name: MyLure.Top
+site_url: https://mylure.top/
+site_description: Bait finesse tackle, curated for ultralight lure fishing — rods, reels, micro lures and terminal tackle with expert advice and worldwide shipping.
+copyright: "© 2026 MyLure.Top. All rights reserved."
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: custom
+  font: false
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  icon:
+    logo: material/fish
+  features:
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tables.scroll
+    - navigation.sections
+
+plugins:
+  - search
+
+markdown_extensions:
+  - toc
+  - tables
+  - fenced_code
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - overrides/.icons
+
+extra_css:
+  - stylesheets/tokens.css
+  - stylesheets/extra.css
+  - stylesheets/photo-wall.css
+  - stylesheets/header.css
+  - stylesheets/uncrate.css
+  - stylesheets/home-superbuy.css
+  # MyLure.Top's own overrides — the water hero and the brand's small tweaks.
+  - stylesheets/mylure.css
+
+extra_javascript:
+  - javascripts/img-thumbs.js
+  - javascripts/card-read-more.js
+  - javascripts/whatsapp-float.js
+  - javascripts/gallery-lightbox.js
+  - javascripts/price-cart.js
+  - javascripts/shop-pills.js
+  # The home page's BFS setup advisor; a no-op everywhere else.
+  - javascripts/bfs-advisor.js
+
+watch:
+  - overrides
+
+extra:
+  generator: false
+
+nav:
+  - Home: index.md
+  - Rods: rods.md
+  - Reels: reels.md
+  - Lures: lures.md
+  - Terminal: terminal.md
+  - Guides: guide/index.md
+  - About: about.md
+  - Order: order.md
+  - Updates: updates.md
+  - FAQ: FAQ.md

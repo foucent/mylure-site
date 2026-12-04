@@ -1,0 +1,4 @@
+node_modules/
+_site/
+legacy-mkdocs/site/
+.DS_Store

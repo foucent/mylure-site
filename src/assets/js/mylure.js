@@ -1,0 +1,214 @@
+/* MyLure.Top — shelf search/filter and product quick view.
+ *
+ * Cart behaviour lives in price-cart.js; the advisor in bfs-advisor.js. This
+ * file only hides cards for the search/category filter and fills the modal.
+ */
+(function () {
+  "use strict";
+
+  var dataEl = document.getElementById("products-data");
+  var products = [];
+  try {
+    products = dataEl ? JSON.parse(dataEl.textContent) : [];
+  } catch (e) {
+    products = [];
+  }
+  var byId = new Map(products.map(function (p) { return [p.id, p]; }));
+
+  function pick(list) {
+    return list[Math.floor(Math.random() * list.length)];
+  }
+
+  /* Cards with a photo set show a different cover on each visit. */
+  Array.prototype.forEach.call(
+    document.querySelectorAll("[data-rotate-images]"),
+    function (card) {
+      try {
+        var list = JSON.parse(card.getAttribute("data-rotate-images")) || [];
+        if (!list.length) return;
+        var img = card.querySelector("img");
+        if (img) img.src = pick(list);
+      } catch (e) {}
+    }
+  );
+
+  var grid = document.getElementById("product-grid");
+  var pills = document.getElementById("product-pills");
+  var searchForm = document.getElementById("product-search-form");
+  var searchInput = document.getElementById("product-search");
+  var countEl = document.getElementById("product-count");
+  var emptyEl = document.getElementById("product-empty");
+
+  if (grid) {
+    var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-product-id]"));
+    var buttons = pills ? Array.prototype.slice.call(pills.querySelectorAll(".filter-btn[data-category]")) : [];
+    var category = "all";
+    var terms = [];
+
+    function apply() {
+      var shown = 0;
+      cards.forEach(function (card) {
+        var inCategory = category === "all" || card.getAttribute("data-category") === category;
+        var hay = (card.getAttribute("data-search") || "").toLowerCase();
+        var matches = terms.every(function (term) { return hay.indexOf(term) !== -1; });
+        var show = inCategory && matches;
+        card.hidden = !show;
+        if (show) shown += 1;
+      });
+      if (countEl) countEl.textContent = String(shown);
+      if (emptyEl) emptyEl.hidden = shown !== 0;
+      buttons.forEach(function (button) {
+        var on = button.getAttribute("data-category") === category;
+        button.classList.toggle("is-active", on);
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        category = button.getAttribute("data-category") || "all";
+        apply();
+      });
+    });
+
+    if (searchForm) {
+      searchForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        terms = (searchInput && searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean)) || [];
+        apply();
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        terms = searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        apply();
+      });
+    }
+
+    apply();
+  }
+
+  /* ---------- quick view ---------- */
+
+  var modal = document.getElementById("productModal");
+  if (modal) {
+    var el = {
+      image: document.getElementById("pmImage"),
+      category: document.getElementById("pmCategory"),
+      title: document.getElementById("pmTitle"),
+      price: document.getElementById("pmPrice"),
+      cart: document.getElementById("pmCart"),
+      prev: document.getElementById("pmPrev"),
+      next: document.getElementById("pmNext"),
+      counter: document.getElementById("pmCounter")
+    };
+    var gallery = { images: [], index: 0 };
+
+    function renderImage() {
+      if (!gallery.images.length) return;
+      el.image.src = gallery.images[gallery.index];
+      var multi = gallery.images.length > 1;
+      if (el.prev) el.prev.classList.toggle("is-on", multi);
+      if (el.next) el.next.classList.toggle("is-on", multi);
+      if (el.counter) {
+        el.counter.hidden = !multi;
+        if (multi) el.counter.textContent = (gallery.index + 1) + " / " + gallery.images.length;
+      }
+    }
+
+    function stepImage(delta) {
+      if (gallery.images.length < 2) return;
+      gallery.index = (gallery.index + delta + gallery.images.length) % gallery.images.length;
+      renderImage();
+    }
+
+    function startGallery(item) {
+      gallery.images = item.images && item.images.length ? item.images.slice() : [item.image];
+      var card = document.querySelector('[data-product-id="' + item.id + '"]');
+      var shown = card ? card.querySelector("img") : null;
+      var idx = shown ? gallery.images.indexOf(shown.getAttribute("src")) : -1;
+      if (idx === -1) idx = gallery.images.length > 1 ? Math.floor(Math.random() * gallery.images.length) : 0;
+      gallery.index = idx;
+      renderImage();
+    }
+
+    function openProduct(id) {
+      var item = byId.get(id);
+      if (!item) return;
+      startGallery(item);
+      el.image.alt = item.alt;
+      el.category.textContent = item.categoryLabel;
+      el.title.textContent = item.name;
+      el.price.textContent = item.price;
+
+      el.cart.classList.remove("mg-cart-add--done");
+      if (item.inquiry) {
+        el.cart.classList.remove("mg-cart-add");
+        el.cart.classList.add("ab-crisp-open");
+        el.cart.removeAttribute("data-name");
+        el.cart.removeAttribute("data-price");
+        el.cart.setAttribute("data-crisp-msg", "Hello, I'm interested in: " + item.name + " (" + item.price + "). Please tell me about availability, options and the final total.");
+        el.cart.innerHTML = '<span>Ask online</span><span aria-hidden="true">&rarr;</span>';
+      } else {
+        el.cart.classList.add("mg-cart-add");
+        el.cart.classList.remove("ab-crisp-open");
+        el.cart.removeAttribute("data-crisp-msg");
+        el.cart.setAttribute("data-name", item.cartName);
+        el.cart.setAttribute("data-price", item.cartPrice);
+        el.cart.setAttribute("aria-label", "Add " + item.cartName + " to cart");
+        el.cart.innerHTML = '<span aria-hidden="true">+</span><span>Add to cart</span>';
+      }
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+      try {
+        window.history.replaceState({}, document.title, window.location.pathname + "?item=" + encodeURIComponent(id));
+      } catch (e) {}
+    }
+
+    function closeProduct() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+      if (window.location.search.indexOf("item=") !== -1) {
+        try {
+          window.history.replaceState({}, document.title, window.location.pathname);
+        } catch (e) {}
+      }
+    }
+
+    document.addEventListener("click", function (event) {
+      var opener = event.target.closest ? event.target.closest("[data-open-product]") : null;
+      if (opener) {
+        openProduct(opener.getAttribute("data-open-product"));
+        return;
+      }
+      if (event.target.closest && event.target.closest("#pmClose")) closeProduct();
+    });
+
+    if (el.prev) el.prev.addEventListener("click", function () { stepImage(-1); });
+    if (el.next) el.next.addEventListener("click", function () { stepImage(1); });
+    el.image.addEventListener("click", function () { stepImage(1); });
+
+    document.addEventListener("keydown", function (event) {
+      var opener = event.target.closest ? event.target.closest("[data-open-product][role='button']") : null;
+      if (opener && (event.key === "Enter" || event.key === " ")) {
+        event.preventDefault();
+        openProduct(opener.getAttribute("data-open-product"));
+        return;
+      }
+      if (!modal.classList.contains("hidden")) {
+        if (event.key === "ArrowRight") { stepImage(1); return; }
+        if (event.key === "ArrowLeft") { stepImage(-1); return; }
+      }
+      if (event.key === "Escape" && !modal.classList.contains("hidden")) closeProduct();
+    });
+
+    modal.addEventListener("click", function (event) {
+      if (event.target === modal) closeProduct();
+    });
+
+    var initial = new URLSearchParams(window.location.search).get("item");
+    if (initial && byId.has(initial)) openProduct(initial);
+  }
+})();
