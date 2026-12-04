@@ -1,0 +1,14 @@
+{
+  "name": "mylure-top",
+  "version": "1.0.0",
+  "description": "MyLure.top — My Top Lure Gear & Tackle: Reaching the Top of Lure Fishing.",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve --port=8016"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

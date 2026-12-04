@@ -1,0 +1,2291 @@
+/* ============================================================
+   MyLure.Top — the uncrate-derived layout layer.
+
+   This file loads last on purpose. extra.css carries a couple of hundred
+   !important declarations and a pile of :has() rules that a plain rule in an
+   earlier file cannot out-rank; loading order is the only lever that beats
+   them without a rewrite, so everything here that has to win is either
+   !important against an !important, or a plain rule against a plain one.
+
+   What lives here: the 960px content column, the section-heading ladder, the
+   card recipe and each card family's version of it, and the geometry cleanup
+   (radius and shadow) that the new palette makes unnecessary.
+
+   The measurements come from AceBase at a 1600px viewport, which is the
+   narrowest width at which Material's 150% root font size puts the full
+   960px column on screen:
+
+     content column   960px, centred
+     card             border 1px #c7c7c7, radius .55rem, centred copy,
+                      padding 0 0 20px, media 4:3 contain over a 1px rule
+     card hover       box-shadow 0 8px 24px rgba(0,0,0,.10), translateY(-1px),
+                      border colour unchanged
+     category label   12px/700 uppercase, tan rule, deep-tan ink
+     action link      13px/700 uppercase, 1px tan underline
+     section title    24px/900 uppercase over a 1px black rule
+
+   Title sizes are not one value: 26px is what AceBase's 470px column wants,
+   and it overflows a 306px one. The ladder below is column width -> size, and
+   each grid states which rung it is on.
+   ============================================================ */
+
+/* ---------------------------------------------------------------------------
+   1. The column.
+
+   Material caps .md-main__inner — which *is* .md-grid — at 61rem, and rem
+   steps with the root font size (20px, 22px at 100em, 24px at 125em), so that
+   cap lands at 1220/1342/1464px. None of those is 960. Cap the content
+   instead and let the grid be as wide as it likes.
+
+   Below 1100px the auto margins collapse to whatever the sidebar leaves, so
+   the explicit gutter Material would have used is restored there.
+--------------------------------------------------------------------------- */
+
+.md-main__inner {
+  max-width: none;
+}
+
+/* One nav surface at a time: the top row on desktop, the left drawer on
+   narrow viewports.
+
+   Material already makes that split for us — .md-sidebar--primary is an
+   off-canvas drawer below 76.25em and a permanent column at and above it — so
+   the fix is to drop the column at exactly the width Material promotes it, and
+   let the drawer be the only nav down there.
+
+   This has to be CSS rather than a site-wide `hide: navigation`, which is what
+   it replaced: Material keys the sidebar, the drawer and the header's drawer
+   toggle all on that one element, so hiding it for the desktop also removed the
+   drawer on phones and left the top row as the only menu at 390px. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    display: none;
+  }
+}
+
+/* No table of contents, at any width.
+
+   Material keeps the on-page TOC in a second sidebar, and .md-content__inner is
+   centred in whatever width that sidebar leaves behind — so its 266px put every
+   page that has a TOC 133px left of every page that does not (/blades/ at 360,
+   /order/ at 227): the column jumped sideways as you navigated. Hiding it frees
+   the same width `hide: - toc` does, which was the point — .md-content goes
+   1414 -> 1680, .md-content__inner goes 227 -> 360, and every page agrees.
+
+   CSS rather than `hide: - toc` on each page because this is a site-wide
+   decision, and the twelve pages that already carry the key (blades, rubbers,
+   add-ons, pre-owned, index, the /gear/ product pages) are the only reason it
+   was ever inconsistent. Those keys are now redundant but harmless.
+
+   The second selector is the drawer's copy of the same nav. Material renders
+   the secondary nav twice — once in that sidebar, once inside the primary nav
+   for narrow screens — and `hide: - toc` only removes the first, which is why
+   /blades/ still showed a "Table of contents" section in the phone drawer
+   despite setting the key. */
+.md-sidebar--secondary,
+.md-nav--secondary {
+  display: none !important;
+}
+
+.md-content__inner {
+  max-width: 960px;
+  /* !important because Material pins the left margin only, from a
+     specificity-0,5,0 selector:
+
+       @media screen and (min-width: 76.25em) {
+         [dir="ltr"] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner
+           { margin-left: 1.2rem }
+       }
+
+     Without it the column gets 24px on the left and the whole remainder on
+     the right, so it sits off-centre in every viewport wide enough to show
+     the sidebar. Note that query is 76.25em of the *initial* font size, i.e.
+     1220px — media-query em never follows the root font size Material steps.
+
+     Both margins, and both in the narrow branch below, have to carry the
+     flag: an !important `auto` here would otherwise beat the plain 1.2rem
+     gutter down there, and a full-bleed column has no gutter at all. */
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+@media (max-width: 1100px) {
+  .md-content__inner {
+    max-width: none;
+    margin-left: 1.2rem !important;
+    margin-right: 1.2rem !important;
+  }
+}
+
+/* The blades page takes the home page's measure.
+
+   2026-11-12 (user: 「将 http://127.0.0.1:8001/blades/ 的页面宽度和布局优化成
+   和 http://127.0.0.1:8001/页一样，并将商品显示为一行5列」). The home page's
+   bands are each capped by .mg-sb-inner at min(1200px, 100% - 48px); every
+   other page still sat in this file's 960px column, which is 240px narrower
+   than the front door a visitor had just come from — /blades/ at 1440 ran
+   240..1200 while the home page's shelves ran 120..1320. This gives the one
+   page the same measure, from the same formula, so the hero, both grids and
+   the related-note line up with the front page at every width.
+
+   The marker class is on each page's shop wrapper. /blades/, /rubbers/ and
+   /pre-owned/ carry it since 2026-11-12 (the same day's follow-up: 「是的
+   rubbers，pre-owned 也同样进行处理」), and /add-ons/ joined them that day
+   (「pre-owned 和 add-ons 页也同样处理」); the rest of the site keeps the 960px
+   column. Specificity, not order, is what beats the plain `max-width: 960px`
+   above; the margins need the flag for the same reason they carry it there. */
+.md-main__inner:has(.mg-shop--wide) .md-content > .md-content__inner:not([hidden]) {
+  max-width: min(1200px, 100% - 48px);
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ---------------------------------------------------------------------------
+   2. Section headings.
+
+   One shape for every section title on the site: 24px/900 uppercase over a 1px
+   black rule, no fill, no gradient, no left bar.
+--------------------------------------------------------------------------- */
+
+.md-typeset h1 {
+  color: var(--ab-text);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  border-bottom: 2px solid var(--ab-text);
+}
+
+.md-typeset h2 {
+  color: var(--ab-text);
+  /* 750, not 900: at h2's size the 900 weight reads as a second h1. */
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h3 {
+  color: var(--ab-text);
+  font-weight: 700;
+}
+
+.md-typeset h2 .mg-list-meta,
+.md-typeset h2 .mg-list-badge {
+  border-radius: 0;
+}
+
+/* There was a rule here that dressed the homepage's section headings — the
+   uppercase-over-a-black-rule treatment, scoped by `h2:has(+ .mg-brand-grid)`
+   and `h2:has(+ .mg-guides)` so it caught exactly those two and nothing else.
+   The headings are gone: "Brands" on 2026-11-04 (「将首页的品牌列表删除」),
+   and the last two, "Setups" and "Reviews & guides", the same day (「将首页的
+   Setups 和Reviews & guides 之类的文字删除，意思就是不要分类，让他们融合在
+   一起」). The page is the hero and then one grid of cards, so the rule had
+   nothing left to style and went with them. Every other h2 on the site was
+   never in its scope and is unchanged. */
+
+/* ---------------------------------------------------------------------------
+   3. The card.
+
+   One recipe, expressed once, applied to every family by class name. Each
+   family then only has to say what is different about it.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-card,
+.mg-preowned-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0 0 20px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0.55rem;
+  background: var(--ab-panel);
+  text-align: center;
+  /* The media band is a full-width child, so without this its square corners
+     cut across the card's rounded ones. Clipping here means the per-element
+     top radii below are belt-and-braces rather than load-bearing. */
+  overflow: hidden;
+  transition: border-color 0.12s, box-shadow 0.12s, transform 0.12s;
+}
+
+/* The lift is the whole hover: the border colour deliberately does not
+   change, which is what AceBase renders. */
+.md-typeset .mg-card:hover,
+.mg-preowned-card:hover {
+  border-color: var(--ab-line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Media, over the same hairline the card is drawn with. The product shots are
+   white-background, so the letterbox bars take the panel colour and disappear.
+   The ratio, and how the shot sits in it, is what the families disagree about,
+   so both are set below rather than here. */
+.md-typeset .mg-card__media img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  margin: 0;
+  background: var(--ab-panel);
+  border-bottom: 1px solid var(--ab-line);
+}
+
+/* .mg-card — /gear/, the last page in this recipe — is sized off the small card
+   on uncrate.com's front page (article.one-half): 470px wide in a 960px
+   column, a landscape band about 3:2, 520px tall overall.
+
+   `cover` is what buys that height. A square shot fitted inside a 3:2 band
+   would letterbox against both ends and lose a third of the card; cover fills
+   the band and trims top and bottom instead. Eight of these eleven photos are
+   landscape already and lose almost nothing; the three portrait ones keep the
+   middle of the frame. /rubbers/, /add-ons/ and — since the eleven blades that
+   could not be priced came back to /blades/ — that page too have left for the
+   pre-owned recipe, whose square band fits a picture whole. */
+.md-typeset .mg-card__media img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+/* The corner marker for what a card's price actually buys: a proxy quote rather
+   than a listing, a blade already in our own stock, or one that has to be
+   ordered in before it ships. All three are the same kind of fact — a caveat on
+   the cart line — so all three are drawn the same way. Two of the colours are
+   the ones /pre-owned/ and the /rubbers/ heading already use; pre-order takes
+   the purple, the only token left that is neither "go" nor "ask us". Top-left:
+   the bottom-right corner already carries the photo count gallery-lightbox.js
+   adds. Square and flat, like every other badge here.
+
+   One rule for both card recipes: /blades/ and /rubbers/ say "In stock" or
+   "Proxy buy" in the same words the pre-owned cards do, so it has to look the
+   same. extra.css draws its own, smaller, mixed-case version for the pre-owned
+   badge and this file is the later one, so the card keeps the shop's badge
+   either way. */
+.md-typeset .mg-card__badge,
+.md-typeset .mg-preowned-card__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 4px 8px;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--ab-sans);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  pointer-events: none;
+}
+
+.md-typeset .mg-card__badge--proxy,
+.md-typeset .mg-preowned-card__badge--proxy {
+  background: #92400e;
+}
+
+.md-typeset .mg-card__badge--stock,
+.md-typeset .mg-preowned-card__badge--stock {
+  background: var(--ab-green);
+}
+
+.md-typeset .mg-card__badge--preorder,
+.md-typeset .mg-preowned-card__badge--preorder {
+  background: var(--ab-purple);
+}
+
+/* /vip/'s reward cards (2026-11-09). Same shape as the shop badges, but the
+   fact it states is not stock — it is that the card is bought with points, not
+   money — so it keeps the pre-order purple rather than claiming a "go" green
+   the reward does not have. */
+.md-typeset .mg-preowned-card__badge--reward {
+  background: var(--ab-purple);
+}
+
+/* The reward photos are packets and tools shot whole on white, and the glue
+   sponge is taller than it is wide, so the square is a frame rather than a
+   crop — same reasoning as the add-ons grid. The panel behind them is white,
+   so the contained picture and its frame read as one. */
+.md-typeset .mg-preowned-grid--vip .mg-preowned-card__media > img {
+  object-fit: contain;
+}
+
+/* Five rewards whose names run one to three lines. In a row their REDEEM
+   links would sit at five different heights, so the card becomes a column and
+   the action takes the foot; the row then reads as one line of buttons. */
+.mg-preowned-grid--vip .mg-preowned-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Needs a point of specificity on top of the family's own
+   `.md-typeset .mg-preowned-card__wa { margin: 12px auto 0 }`, which sits later
+   in this file and would otherwise put the action back under the name. */
+.md-typeset .mg-preowned-grid--vip .mg-preowned-card__wa {
+  margin-top: auto;
+}
+
+/* Two-up on a phone leaves ~161px per card, and "Redeem 1580 points" is 154 of
+   them — right against the card's edge. One point down buys back the gutter. */
+@media (max-width: 479.98px) {
+  .md-typeset .mg-preowned-grid--vip .mg-preowned-card__wa {
+    font-size: 12px;
+  }
+}
+
+/* The copy block: the family's inner 20px, on top of the card's outer one. */
+.md-typeset .mg-card__copy {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+/* Category label — the one place a tan rule is allowed to carry text, because
+   the ink is the deep variant of the same hue. */
+.md-typeset .mg-card__cat {
+  align-self: center;
+  margin: 16px 0 17px;
+  padding: 0 0 3px;
+  border-bottom: 1px solid var(--ab-accent);
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--ab-accent-deep);
+}
+
+/* Title. 900, 1.15 leading, uppercase — the size is the grid's rung. */
+.md-typeset .mg-card__title {
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  font-family: var(--ab-sans);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: var(--ab-text);
+}
+
+/* Price sits in the same slot as any other fact about the item. */
+.md-typeset .mg-card__price {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--ab-red);
+}
+
+/* The part list under a build: what is glued to each face. The card's prose
+   already says all of it, but as sentences — a reader scanning for "Viscaria
+   D09C" and a crawler both do better with the pairing stated on its own line.
+   The label sits in the muted ink so the rubber name is the thing that reads.
+
+   Two levels of alignment, and they are different jobs. Each row is
+   `text-align: left` so its label and its value sit in two columns; the block
+   around them is `width: fit-content` with auto margins so it centres in the
+   card as a whole. Centring the *rows*, which is what inheriting the card's
+   `text-align: center` did, centres each line on its own length and leaves the
+   labels ragged.
+
+   The label's fixed width is what makes the columns. Inline-block at 7em of its
+   own 11px: wide enough for "FOREHAND" at that weight and tracking, and the
+   same number on every row, so the two values start at the same x. Labels
+   longer than that would not, which is why it is spelled out here rather than
+   left to the content.
+
+   No border or background: the card already draws enough lines, and these are
+   a caption on the description rather than a table.
+
+   It carries no `order`, which is deliberate and worth knowing: the copy column
+   is a flex column on explicit orders (desc 1, options 3, price 4, more 5), so
+   a new child defaults to 0 and sorts with the title — which puts the list
+   directly under the title, above the description, where the markup also now
+   has it. Giving it a number would move it. */
+.md-typeset .mg-card__specs {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 12px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ab-text);
+}
+
+.md-typeset .mg-card__specs li {
+  margin: 0;
+  padding: 1px 0;
+}
+
+.md-typeset .mg-card__specs .mg-card__spec-label {
+  display: inline-block;
+  width: 7em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ab-text-muted);
+}
+
+/* The action line, pinned to the bottom of the copy column so it lines up
+   across a row the grid has stretched. */
+.md-typeset .mg-card__more {
+  margin: auto 0 0;
+}
+
+/* --split is named for the two controls it used to hold, a cart button and an
+   ask link with an "or" between them. Since 2026-11-04 /gear/ writes one
+   control in there ("Add to cart" where the card has a price, "Ask about this
+   setup" where it does not), and the class stays because this is the rule that
+   dresses that control as the underlined, centred link line — the flex
+   wrapper is a single child's row. The homepage's Fan Zhendong ALC feed card
+   puts the pair back ("Watch Details on YouTube or Read more"), which is all
+   the wrapper needs to hold: two links and an .mg-card__or between them. */
+.md-typeset .mg-card__more--split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 8px;
+}
+
+.md-typeset .mg-card__more--split a,
+.md-typeset .mg-card__more--split .mg-cart-add {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0 0 2px;
+  border: 0;
+  border-bottom: 1px solid var(--ab-accent);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: var(--ab-serif);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ab-accent-deep);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.md-typeset .mg-card__more--split a:hover,
+.md-typeset .mg-card__more--split a:focus,
+.md-typeset .mg-card__more--split .mg-cart-add:hover,
+.md-typeset .mg-card__more--split .mg-cart-add:focus {
+  color: var(--ab-text);
+  border-bottom-color: var(--ab-text);
+}
+
+/* The YouTube mark inside the Fan Zhendong ALC card's video link (drawn by
+   guide-grid.js). Sized against the 15px serif line it rides on, and filled
+   with currentColor: this card has one warm ink, and a brand red would be the
+   only colour of its kind in the grid. */
+.md-typeset .mg-card__yt {
+  width: 17px;
+  height: 12px;
+  margin: 0 6px 0 0;
+  fill: currentColor;
+  /* On the baseline an inline SVG's box bottom sits on the letters' feet, a
+     shade low against the cap height beside it; a pixel up centres it. */
+  vertical-align: 1px;
+}
+
+/* The "or" between a card's two actions. /gear/ cut every action line down to
+   one control on 2026-11-04 and the rule was dropped with it; the same day the
+   homepage's Fan Zhendong ALC card brought the word back ("Watch Details on
+   YouTube or Read more" — see guide-grid.js), so it returns here. <em> for the
+   emphasis-free italic it is, and font-style: normal to undo that. */
+.md-typeset .mg-card__or {
+  font-family: var(--ab-serif);
+  font-size: 15px;
+  font-style: normal;
+  color: var(--ab-text-muted);
+}
+
+/* A shop card is measured against /gear/ on the sister site: 470 x 767, spent on
+   a kicker, a one-line title and an action line. This card also has to carry a
+   price, and the English names wrap to a second title line often enough that
+   reserving one costs every card 30px — that reserve was extra.css's
+   .mg-card__title min-height and it is gone. Stacked as four rows the card came
+   to 830px; with the price riding at the end of the title it lands on 764px
+   against /gear/'s 767.
+
+   So the copy is a wrapping row, not a column, with the kicker and the title
+   each claiming a full line. The default align-content: stretch is what puts
+   the action line on the card's bottom edge — when a row's taller card
+   stretches its neighbour, the spare height goes into the gaps between the
+   lines rather than below the action. */
+.md-typeset .mg-card__copy {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  column-gap: 12px;
+}
+
+.md-typeset .mg-card__cat,
+.md-typeset .mg-card__title,
+.md-typeset .mg-card__options {
+  flex: 0 0 100%;
+  align-self: auto;
+}
+
+/* The kicker holds the card's 16px of headroom with its own margin, and the
+   copy has no vertical padding of its own. A card without a kicker — the
+   rubbers, whose label was the redundant "Popular Rubber" — would otherwise
+   sit its title flush against the image rule, so whoever is first supplies
+   the gap. For the kicker itself this is a no-op: 16px either way. */
+.md-typeset .mg-card__copy > :first-child {
+  margin-top: 16px;
+}
+
+/* The price rides at the end of the name, a size down from it, so the card
+   keeps the three rows /gear/ has. It is inline in the <h3> because a wrapping
+   flex row breaks the line before it shrinks anything: a <p> sibling would be
+   pushed onto a row of its own and cost the card 30px.
+
+   A price that is still a <p> sibling — the shape add-ons.md uses — falls back
+   to the action line, which is where order 4 puts it. */
+.md-typeset .mg-card__title .mg-card__price {
+  display: inline;
+  margin: 0 0 0 8px;
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--ab-red);
+  white-space: nowrap;
+}
+
+.md-typeset .mg-card__price {
+  order: 4;
+  margin: auto 0 0;
+}
+
+/* The paragraph slot. Two places write one. On /gear/ it is the twelfth card
+   alone — the player's own setup, where the eleven builds carry tags — and it
+   is the grid's only paragraph, so the median javascripts/card-read-more.js
+   measures against is the paragraph itself and nothing is ever clipped. The
+   other is the homepage feed, where javascripts/guide-grid.js writes each
+   card's excerpt into this class and the median does its work. The eleven
+   blades that used to carry write-ups lost them in the move to /blades/,
+   whose priced-card recipe has no room for prose.
+
+   Order 1 puts it on its own line under the title and above whatever the
+   price/action pair does at the bottom; the row's stretch then spends any spare
+   height in the gaps between the lines, exactly as it does for a kicker.
+
+   Left-aligned, unlike everything else on the card: the copy column centres its
+   children, which is right for a kicker or a title and wrong for four lines of
+   prose, where a centred block reads as a ragged shape rather than a paragraph. */
+.md-typeset .mg-card__desc {
+  order: 1;
+  flex: 0 0 100%;
+  margin: 0 0 12px;
+  font-family: var(--ab-serif);
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--ab-text-muted);
+}
+
+/* The player cards' gear lists (2026-11-06, user: 「…每款商品都占一行，并分别
+   标它们的价格」, then 「每行要用类似这样的格式 Rivay Porto Linen Cotton
+   Sweater / $628.」, then 「其它几个类似的卡片都以 …… 为模板标注价格」). Each
+   card's one desc line stacks its pieces, and each row reads "name / price"
+   on one line — a slash and the price the product's own card shows, not a
+   price column at the card's edge. The trailing full stop in the user's
+   example is left off: nothing else on the site ends a price with one. The
+   name keeps the paragraph's serif and muted colour; the price is the sans
+   and the red the title prices use. */
+.md-typeset .mg-card__desc--lines {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.md-typeset .mg-card__line {
+  display: block;
+}
+
+.md-typeset .mg-card__line-price {
+  font-family: var(--ab-sans);
+  font-weight: 900;
+  color: var(--ab-red);
+  white-space: nowrap;
+}
+
+/* The pieces the price tables do not list. They say "Price on request" where a
+   number would go (user, 2026-11-06), in the muted ink rather than the price
+   red: the row is answering the same question, not shouting a number. */
+.md-typeset .mg-card__line-price--ask {
+  font-weight: 700;
+  color: var(--ab-text-muted);
+}
+
+/* (.mg-card__desc--clamped and the container query that sized it stood here
+   until 2026-11-04: the player cards on /gear/ carried a paragraph and it was
+   held to the height the build cards' chips had taken. The player's identity
+   moved into the title that day and the paragraph came off, so nothing on the
+   site is clamped any more — the rule was removed rather than left dead. The
+   page notes the move at the top of its grid.) */
+
+/* (.mg-card__sub stood here until 2026-11-04: the rubber pair sat on its own
+   line under the title, its names held together with U+00A0 so the line could
+   only break at the "·". That day the player cards folded the line into their
+   titles (「然后将副标题合并到主标题」) and it came off the page, so the rule
+   went rather than staying dead. The titles use ordinary spaces throughout:
+   the longest of those names held together is wider than a phone column, and
+   a title cannot break inside one.) */
+
+/* The feature tags under a card's specs — the eleven build cards on /gear/,
+   whose write-ups are five or six facts rather than a paragraph.
+
+   Same slot as the description: order 1, a row of its own in the wrapping flex,
+   because it stands where the paragraph did. The subtitle above it names the two
+   rubbers; these say what the pairing plays like, which is the half a reader is
+   actually choosing on.
+
+   A card with tags carries no .mg-card__desc for
+   javascripts/card-read-more.js to measure, so its action line stays the photo
+   count rather than the "Read more" a cut paragraph puts there — the tags are
+   short enough to want no disclosure.
+
+   The size below is a leftover of the page this grid used to be, and it was
+   chosen against the paragraph rather than against the chips. .mg-card-grid is
+   grid-auto-rows: 1fr, so at two columns the tallest card of a row set the
+   height of every card in it: a tag block taller than the three lines its
+   neighbours were clamped to was charged to the whole row. Measured on the built
+   page, six tags at 11px and 3px of padding took three rows on a desktop column
+   and six on a phone one — 81px and 167px against the paragraph's 68px and
+   113px — which would have cost the page 143px and 543px. At 10px with 2px of
+   padding and 1.3 of line height the same six take three rows on a desktop
+   column — 151px widest, so two fit the 428px one — and come to 67px, a pixel
+   under the paragraph's 68, so nothing on the page moved. Those eleven
+   paragraphs are gone — the blades lost them in the move to the pre-owned
+   recipe — and the one paragraph left in the grid is on the twelfth card,
+   which carries no tags, so a row of two tag cards is set by the tags
+   themselves: the size stays because it was measured, and because at 10px a
+   chip reads as a label rather than as a sentence.
+
+   Only the desktop grid is the one to protect. Below 760px the grid is a single
+   column, a row holds one card, and a tag block is charged to the card it is on
+   and to nothing else. At a 420px viewport, on the 330px column, the chips take
+   three rows and two of the eleven reach a fourth, 67 to 91px. At 360px the
+   column is 270px and the widest chip is 172px, so most of them cannot pair at
+   all and the block runs five or six rows, 115 to 139px. That is a taller page
+   on a narrow phone, not a fault: the chips stay legible and inside the card,
+   and no other card is held to their height.
+
+   Centred, unlike the description it replaces: chips are a block rather than
+   prose, so there is no ragged right edge to avoid, and centring keeps them on
+   the card's own axis with the subtitle above. Drawn in the card's label idiom —
+   square-ish, uppercase, 10px, hairline border — at the muted ink the spec
+   labels use, which is 5.7:1 on the panel.
+
+   The `ul` in the selector is load-bearing. Material styles every list in the
+   content area with .md-typeset ul:not([hidden]) — an element, a class and an
+   attribute, so it out-ranks a plain .md-typeset .mg-card__tags and wins the
+   `display` no matter which file is read last. Two classes are not enough; the
+   element makes it a tie, and this file is loaded after the theme's. Left off,
+   the tags render as six full-width bars. */
+.md-typeset ul.mg-card__tags {
+  order: 1;
+  flex: 0 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .mg-card__tags li {
+  margin: 0;
+  padding: 2px 6px;
+  border: 1px solid var(--ab-line);
+  border-radius: 2px;
+  font-family: var(--ab-sans);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ab-text-muted);
+}
+
+/* A description that outgrows its grid is cut at the fold and faded out, and
+   its photo link reads "Read more". javascripts/card-read-more.js measures
+   every card first, works out how many lines the page's descriptions normally
+   run to at this width, and tags only the ones past it. Four lines on a
+   desktop column, six on a phone one; a description that fits is left alone.
+
+   The rule below is the affordance for a grid whose descriptions are all long:
+   it states the budget itself and the number lives here, where it can change
+   with the column. The script reads it back off the cascade; nothing is
+   duplicated in the JS. The homepage feed is the grid that states it today —
+   the .mg-guides block further down takes it to three lines wide and switches
+   the fold off entirely in the narrow column. Every other grid carries no
+   attribute, so the measuring path above decides it; the blades that could not
+   be priced, the last other caller, are in the pre-owned recipe now with no
+   description left to clip.
+
+   The number is three lines, five in the narrow column. It was measured when
+   /gear/ shared this recipe and the two pages' cards were meant to be the same
+   height, and the blades carried it across to /blades/ when they moved; what it
+   bought there was a grid of one height — no card stretched to the longest
+   write-up, and the ones that were cut said so with "Read more". */
+.md-typeset .mg-card-grid[data-mg-clamp-fixed] {
+  --mg-clamp-lines: 3;
+}
+
+@media (max-width: 759.98px) {
+  .md-typeset .mg-card-grid[data-mg-clamp-fixed] {
+    --mg-clamp-lines: 5;
+  }
+}
+.md-typeset .mg-card__desc--clamp {
+  position: relative;
+  max-height: calc(var(--mg-clamp-lines, 4) * 1.5em);
+  overflow: hidden;
+  /* The line the fold cuts is dropped to a ghost — the whole line, not its
+     tail. Fading the tail alone left the rest of the sentence readable and the
+     cut looked like a typo: the reader got most of the line and lost the last
+     word. The mask steps down at the line box above, so every full line stays
+     solid and this one is uniformly faint: no word of it reads on its own, and
+     a line-shaped ghost is what says the paragraph goes on. */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 calc(100% - 1.5em),
+    rgba(0, 0, 0, 0.18) calc(100% - 1.5em),
+    rgba(0, 0, 0, 0.1) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 calc(100% - 1.5em),
+    rgba(0, 0, 0, 0.18) calc(100% - 1.5em),
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+/* Opened, the paragraph covers the card instead of growing it. Growing would
+   grow the whole grid: rows are 1fr, and an auto-height grid resolves every 1fr
+   row to the tallest, so the extra lines would have landed on every row and
+   dropped the card you just clicked down the page. Over the card nothing moves
+   at all.
+
+   The whole card rather than just the media band it replaces. Covering the band
+   alone reads better on a wide column, but the paragraph does not always fit in
+   it: in the narrowest ones it needs a line or two more and would have cut
+   across the title. A card-sized panel is the same shape at every width, and
+   the card is always far taller than the band, so the text has room. */
+.md-typeset .mg-card {
+  position: relative;
+}
+
+.md-typeset .mg-card__desc--clamp.is-open {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  margin: 0;
+  /* The fold the closed card is cut at does not apply once it is open. */
+  max-height: none;
+  /* The action line is held above this panel; the extra bottom padding keeps
+     the paragraph from ending underneath it. */
+  padding: 18px 20px 64px;
+  overflow-y: auto;
+  background: var(--ab-panel);
+}
+
+/* Still the card's last row, and still what closes the paragraph, so it has to
+   come out on top of the panel rather than behind it. */
+.md-typeset .mg-card__more {
+  position: relative;
+  z-index: 3;
+}
+
+.md-typeset .mg-card__desc--clamp.is-open {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* The band is only ~230px tall once the column narrows and the same paragraph
+   needs ten lines there, so the panel gives back its padding and a point of
+   type. "Read more" has to actually show all of it. */
+@media (max-width: 1099.98px) {
+  .md-typeset .mg-card__desc--clamp.is-open {
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+}
+
+.md-typeset .mg-card__more {
+  order: 5;
+}
+
+/* The thickness / colour picker enhanceCards() builds out of a card's
+   data-options. A table row hands it the name cell to sit in; a card has no
+   such slot, so it takes its own centred row — order 3 keeps it just above the
+   action line wherever the script inserted it, since that line has to stay the
+   last thing on the card. /rubbers/ is the one page that carries a picker, and
+   it writes the pre-owned recipe: extra.css lays that one out as a labelled
+   <select> under the name. This is the shape a plain .mg-card would get. */
+.md-typeset .mg-card__options {
+  order: 3;
+  align-self: center;
+  max-width: 100%;
+  margin: 0 0 12px;
+  padding: 4px 8px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0;
+  background: var(--ab-panel-2);
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--ab-text);
+  cursor: pointer;
+}
+
+.md-typeset .mg-card__options:focus {
+  border-color: var(--ab-accent-deep);
+  outline: none;
+}
+
+/* ---------------------------------------------------------------------------
+   4. Grids — each states its rung on the title ladder.
+
+   2 columns   ~464px   title 20px   (guide cards, /gear/)
+   3 columns   ~307px   title 17px   (every other shop grid)
+   4 columns   ~225px   title 14px   (brand wall)
+--------------------------------------------------------------------------- */
+
+/* /gear/: 2 up, and the last grid in this recipe. At 470px a card holds a
+   portrait media band. /rubbers/ and, since the eleven blades that could not
+   be priced joined the price list there, /blades/ all sit in the pre-owned
+   recipe now and take the 3-up rung with the rest of the shop. (The old
+   /add-ons/ page came here on 2026-11-04, so its cards take this rung too.)
+
+   The title was 26px until 2026-11-04 (user: 「将 /gear/ 页的卡片标题设置成和
+   acebase.cc/gear/ 一样」). acebase.cc's own /gear/ cards set their titles at
+   20px/900 uppercase — measured on the built page at 1440, 768 and 390, the
+   same 20px/23px at every width — so this rung is theirs now. The price that
+   rides at the end of a title steps down with it: at the old 26px rung it was
+   19px, which reads as large as a 20px title; 15px is the size the stacked
+   .mg-card__price uses and keeps it a footnote to the name. */
+.md-typeset .mg-card-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.md-typeset .mg-card-grid .mg-card__title {
+  font-size: 20px;
+}
+
+.md-typeset .mg-card-grid .mg-card__title .mg-card__price {
+  font-size: 15px;
+}
+
+/* ---------------------------------------------------------------------------
+   The homepage feed: a smaller title, a fixed copy block on the wide column,
+   and excerpts that run whole everywhere.
+
+   Same recipe as /gear/ above, scoped to the guide cards alone (.mg-card--
+   guide) because the twenty-two cards in that recipe need up to 222px of copy
+   and would lose text if this height reached them. It used to be scoped to
+   the .mg-guides wrapper; since the feed's cards joined the setup cards in one
+   grid (2026-11-04, see index.md), the wrapper no longer surrounds a grid and
+   a class on the card is what tells the two kinds apart in there.
+
+   1. The title is the grid's own 20px (it was 26px here too until 2026-11-04,
+      when /gear/ moved to acebase.cc's 20px rung for titles). At 26px the
+      longest titles ("Butterfly Ovtcharov Innerforce ALC Review, Price &
+      Specs") ran to three lines in the wide column and five in the narrow
+      one, which is most of the block. The rule that said so here is gone: the
+      grid's own 20px rule above is what every title in the grid gets now.
+
+   2. On the two-column rung the copy is a fixed 164px, so a row of cards is
+      one height top to bottom instead of stretching to whichever neighbour
+      wrote the most. It is fixed only there.
+
+      2026-11-06 (user: 「卡片行内的空白太多了，需要减少至少二行」): the block
+      was 200px, and most of the 200 was air. Measured on the built page, the
+      tallest guide card's copy — a two-line title, a three-line excerpt and
+      the action line — is 138px of text, and its gaps (16px of headroom,
+      12px under the title, 12px under the excerpt) bring it to 178, so the
+      block left 22px spare in every guide card. The setup cards, whose gear
+      lists run two lines shorter, carried 38px of it, as a gap above their
+      action line. So the gaps are trimmed here as well as the block: 8px
+      each, and the card's own bottom padding 20px to 12px. A card comes from
+      534px to 490 — two lines — and the tallest copy still clears the block
+      by a pixel. The grid is grid-auto-rows: 1fr, so the block sets every
+      card's height, not just the guide cards', and this is a change to the
+      whole page, made deliberately.
+
+   3. The excerpt is never folded. The wide column fits every excerpt in the
+      164px block whole, so "Read more" is a plain link to the guide. The narrow
+      column is a different case — the same paragraph needs four to six lines
+      there and no 164px block can hold it — and it used to fold the text at
+      two lines and turn that link into a disclosure opening the paragraph
+      over the card. A card should read the same on a phone as on a desktop,
+      so below 1100 the copy block gives the height up instead: auto height,
+      whole excerpt, the same plain link. card-read-more.js is told which rung
+      it is on by --mg-read-more: off, set with the column rule below rather
+      than by a breakpoint of its own.
+--------------------------------------------------------------------------- */
+/* The grid states its budget with data-mg-clamp-fixed (the rule beside
+   --mg-clamp-lines above), which is where the 3 lives; the duplicate that
+   used to sit here went with the wrapper. */
+.md-typeset .mg-card--guide .mg-card__copy {
+  /* Border-box, or the 20px of side padding .mg-card__copy carries would ride
+     on top of the 164 and the block would be 164 only for the one card whose
+     text happens to fit. */
+  box-sizing: border-box;
+  height: 164px;
+}
+
+/* The gaps this grid's cards read with (point 2 above). They are trimmed here
+   rather than on .mg-card__title and friends because those rules are the whole
+   site's, and the trim is about the feed: the same attribute that states this
+   grid's clamp budget is what scopes it. The setup cards are static markup and
+   the guide cards are built by guide-grid.js, but both are in this grid, so
+   both read these. */
+.md-typeset .mg-card-grid[data-mg-clamp-fixed] .mg-card {
+  padding-bottom: 12px;
+}
+
+.md-typeset .mg-card-grid[data-mg-clamp-fixed] .mg-card__copy > :first-child {
+  margin-top: 8px;
+}
+
+.md-typeset .mg-card-grid[data-mg-clamp-fixed] .mg-card__title {
+  margin-bottom: 8px;
+}
+
+.md-typeset .mg-card-grid[data-mg-clamp-fixed] .mg-card__desc {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 1099.98px) {
+  .md-typeset .mg-card-grid[data-mg-clamp-fixed] {
+    /* The switch card-read-more.js reads. Off means no card in this grid is
+       clipped and "Read more" stays the article link. Only .mg-card--guide
+       cards are collected there, so the setup cards are untouched by it. */
+    --mg-read-more: off;
+  }
+
+  .md-typeset .mg-card--guide .mg-card__copy {
+    height: auto;
+  }
+}
+
+/* pre-owned / blades / rubbers: 3 up */
+.mg-preowned-grid,
+.mg-preowned-grid--blades,
+.mg-preowned-grid--rubbers {
+  gap: 20px;
+}
+
+/* brand wall: 4 up */
+.md-typeset .mg-brand-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 1099.98px) {
+  .md-typeset .mg-brand-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 759.98px) {
+  .md-typeset .mg-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .mg-brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mg-preowned-grid,
+  .mg-preowned-grid--blades,
+  .mg-preowned-grid--rubbers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   5. .mg-preowned-card — the shop grids, built by preowned-grid.js.
+
+   The script appends media / title / price / action straight onto the
+   <article>, with no copy wrapper and no way to add one from CSS. So the side
+   padding the recipe puts on the copy wrapper goes on the text children
+   instead, and the card itself keeps only the bottom 20px — which is exactly
+   ab-card's own split, and means the media band needs no negative margins to
+   reach the card's edges (it is `width: 100%` in extra.css already).
+--------------------------------------------------------------------------- */
+
+.mg-preowned-card {
+  padding: 0 0 20px;
+}
+
+/* Everything that is text, plus the spec picker. The centred links size
+   themselves to fit and do not need it. The picker's inset goes on its wrapper
+   rather than on the <select> itself, so the control's own box starts where the
+   name's first letter does — the select then fills it, and keeps the small
+   inner padding extra.css gives it for the option text. */
+.md-typeset .mg-preowned-card__title,
+.md-typeset .mg-preowned-card__price,
+.md-typeset .mg-preowned-card__opts {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.mg-preowned-card__media {
+  border-bottom: 1px solid var(--ab-line);
+  background: var(--ab-panel);
+  border-radius: 0.55rem 0.55rem 0 0;
+}
+
+.md-typeset .mg-preowned-card__media,
+.md-typeset .mg-preowned-card .mg-price-slides {
+  background: var(--ab-panel);
+}
+
+/* The listings' shape — /pre-owned/, and /add-ons/ with it. A listing's photo
+   is one board face among eight, and the card reads better as a 240px square
+   with its name, price and action under it than as a 305px band with a strip
+   of thumbnails taking the height of the copy again. The square is centred, so
+   the 305px card leaves it a gutter each side, and capped at the card's own
+   width so the two-up phone grid still fills. The --shop grids buildShopGrid
+   makes keep the full-width band instead. */
+.mg-preowned-grid:not(.mg-preowned-grid--shop) .mg-preowned-card__media {
+  width: 240px;
+  max-width: 100%;
+  margin: 16px auto 0;
+  border-bottom: 0;
+  border-radius: 0.55rem;
+}
+
+/* Add-ons are bottles, boxes and tools photographed whole on white, several of
+   them taller than they are wide, so the square is a frame rather than a crop:
+   the picture fits inside it. Every other image on the page is already square
+   to within a pixel or two, and the panel behind the photo is white, so this
+   costs the ones that fill the square nothing. */
+.md-typeset .mg-preowned-grid--addons .mg-preowned-card__media > img {
+  object-fit: contain;
+}
+
+/* The rubber photographs are the packets themselves, full bleed — a table, a
+   bag, a hand — so they crop rather than sit in a white frame, and the square
+   crops the tall ones. Anchored at the top the crop takes the table off the
+   bottom; centred it would cut the brand off the top of the packet, which is
+   the one line on it a buyer reads first. The images that are already square
+   to within a pixel or two have nothing to crop either way. */
+.md-typeset .mg-preowned-grid--rubbers .mg-preowned-card__media > img {
+  object-position: top;
+}
+
+/* The blades take the default, which is the middle of the picture — and that
+   was decided, not overlooked. A blade is shot held up or lying on its box,
+   and what identifies it is the face and the print on it, which sits around
+   the middle of the frame; a portrait shot then gives up the empty table above
+   the blade and the hand below it. An anchor at the top was measured against
+   this: it keeps the print but takes the whole handle off, and a handle says
+   less about a blade than the face does. Told off the built page, ten of the
+   grid's fifty-five photos are portrait and the other forty-five are square
+   or landscape, which a square crops across rather than down — a vertical
+   anchor never moves those at all. */
+
+/* Some of those landscape photos are not blades "lying on a box" but the blade
+   laid corner to corner across the whole frame — the DHS Q968 (King) and S968
+   (Sun), Xiom Chrome XAXi, DHS Hurricane Long 5, Stiga Cybershape CWT Truls
+   and LOKI W81 Zhou Yu. (Fan Zhendong ALC was on this list until 2026-10-31,
+   when its cover became the square studio shot from the price list; a square
+   photo in the square frame has nothing to crop, so it went back to the
+   default.) The centred square crop takes the
+   round head off the left edge and the end of the handle off the right, so
+   neither end of the blade survives. Those cards carry --fit: the photo sits in
+   the square like the add-ons do, and the blade reads whole (the ones shot on
+   white meet the white panel edge to edge; the two on a grey wall or a box are
+   inset, which is the price of keeping the whole picture). The rest of the
+   page's photos keep the crop. The class sits on the media div and not on the
+   article: product_schema.py reads the cards with an exact
+   `class="mg-preowned-card"` match, and a second class there would drop the
+   card out of the ItemList. */
+.md-typeset .mg-preowned-card__media--fit > img {
+  object-fit: contain;
+}
+
+/* How many photos there are, written on the picture — the count the thumbnail
+   strip used to demonstrate by showing them. Flat and square like the other
+   pre-owned tags, and click-through so the picture stays the click target. */
+.md-typeset .mg-preowned-card__count {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 2;
+  min-width: 1.5rem;
+  padding: 0.18rem 0.35rem;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-family: var(--ab-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* The rule and caption that split the sold run off the available one. It is a
+   grid item, so `1 / -1` spans every column of the two- and three-up grid; the
+   hairlines are generated either side so the caption stands on the line rather
+   than next to it. preowned-grid.js reveals it with the first sold card — a
+   caption over nothing would be a lie — and so restates [hidden], because the
+   display here would otherwise out-rank the user agent's own rule. */
+.md-typeset .mg-preowned-divider {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 10px 0 0;
+}
+
+.md-typeset .mg-preowned-divider[hidden] {
+  display: none !important;
+}
+
+/* The same rule, authored rather than built, to split the two runs of cards on
+   /blades/: the price list above, the eleven blades that have no price below.
+   It is the only divider on a page that is not a grid item, which is what the
+   margin is for — the recipe's own 10px is a gap *inside* a grid, where the
+   20px of `gap` is doing the spacing, and between two grids it left the caption
+   10px under the priced cards and 5px over the ones below. Margins collapse
+   here, so these two numbers are the gaps: 28px and 24px, measured off the
+   built page. Slightly more above than below, because the caption belongs to
+   the run it introduces. */
+.md-typeset .mg-preowned-divider--lead {
+  margin: 28px 0 24px;
+}
+
+.mg-preowned-divider::before,
+.mg-preowned-divider::after {
+  content: "";
+  flex: 1 1 24px;
+  min-width: 12px;
+  height: 1px;
+  background: var(--ab-line);
+}
+
+.mg-preowned-divider__text {
+  flex: 0 1 auto;
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .mg-preowned-divider__label {
+  display: block;
+  color: var(--ab-text);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mg-preowned-divider__note {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+/* The door to that record, which is its own page now.
+
+   It replaced a rule that used to cut the sold run off the bottom of the same
+   grid; the sentence the rule carried moved up to the "Recently sold" divider
+   that now heads the six-card preview, so nothing it said is lost. Centred
+   under that preview, and drawn as a button rather than a text link because it
+   is the way off the page — the shop's links are all small and inline. */
+.md-typeset .mg-sold-link {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 10px;
+}
+
+.md-typeset .mg-sold-link__btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0.55rem;
+  background: var(--ab-panel);
+  text-align: center;
+  text-decoration: none !important;
+  transition: border-color 0.12s, box-shadow 0.12s, transform 0.12s;
+}
+
+.md-typeset .mg-sold-link__btn:hover,
+.md-typeset .mg-sold-link__btn:focus {
+  border-color: var(--ab-accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.md-typeset .mg-sold-link__label {
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--ab-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .mg-sold-link__btn {
+    transition: none;
+  }
+
+  .md-typeset .mg-sold-link__btn:hover,
+  .md-typeset .mg-sold-link__btn:focus {
+    transform: none;
+  }
+}
+
+.md-typeset .mg-preowned-card__title {
+  margin: 16px 0 8px !important;
+  color: var(--ab-text);
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-preowned-card__price,
+.md-typeset .mg-preowned-card__price-value {
+  color: var(--ab-red);
+}
+
+.md-typeset .mg-preowned-card__price {
+  margin: 0 0 12px !important;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.md-typeset .mg-preowned-card__price-value {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.md-typeset .mg-preowned-card--sold .mg-preowned-card__price,
+.md-typeset .mg-preowned-card--sold .mg-preowned-card__price del,
+.md-typeset .mg-preowned-card--sold .mg-preowned-card__price-value {
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .mg-preowned-card--sold .mg-preowned-card__title {
+  color: var(--ab-text-muted);
+}
+
+/* The price ends the name, a size down from it — the same move the shop cards
+   make in .mg-card__title .mg-card__price above, and preowned-grid.js now puts
+   the span inside the <h3> for us. What is left here is undoing the block
+   treatment extra.css gave it: the 20px of side padding that lined it up under
+   the title, the bottom margin that spaced it from the action line, and the
+   15px size. */
+.md-typeset .mg-preowned-card__title .mg-preowned-card__price {
+  display: inline;
+  margin: 0 0 0 8px !important;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* No narrow-viewport step for the price: the title it rides on is pinned at
+   17px by the rule above at every width (extra.css steps it to 0.72rem at
+   600px, but that rule is the earlier file at equal specificity and loses), so
+   the price holding 14px stays in the same ratio. */
+
+/* The card's action line: underlined, uppercase, one in the accent (add to
+   cart) and one in the green (WhatsApp). What were full-width pills stop being
+   any such thing.
+
+   `__quote` is the same line with different words: the eleven blades under the
+   price list on /blades/ have no price, so where the card above them says
+   "+Add to cart" they say "Contact for Price" and the link goes to WhatsApp
+   instead of the cart. It borrows `__cart`'s ink rather than `__wa`'s green on
+   purpose — the caption over that run is what says these are the quote-only
+   ones, and two runs of one list read as one list when their action lines are
+   drawn the same. It is an <a>, not a <button>: the cart script binds buttons,
+   and this one leaves the page. */
+.md-typeset .mg-preowned-card__cart,
+.md-typeset .mg-preowned-card__quote,
+.md-typeset .mg-preowned-card__wa,
+.md-typeset .mg-preowned-card__ae-link {
+  display: inline-block;
+  width: auto;
+  margin: 12px auto 0;
+  padding: 0 0 2px;
+  border: 0;
+  border-bottom: 1px solid var(--ab-accent);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--ab-accent-deep) !important;
+  cursor: pointer;
+}
+
+.md-typeset .mg-preowned-card__wa {
+  border-bottom-color: var(--ab-green);
+  color: var(--ab-green) !important;
+}
+
+.md-typeset .mg-preowned-card__cart:hover,
+.md-typeset .mg-preowned-card__cart:focus,
+.md-typeset .mg-preowned-card__quote:hover,
+.md-typeset .mg-preowned-card__quote:focus,
+.md-typeset .mg-preowned-card__ae-link:hover,
+.md-typeset .mg-preowned-card__ae-link:focus {
+  border-bottom-color: var(--ab-text);
+  color: var(--ab-text) !important;
+  background: none;
+}
+
+.md-typeset .mg-preowned-card__wa:hover,
+.md-typeset .mg-preowned-card__wa:focus {
+  border-bottom-color: var(--ab-green-deep);
+  color: var(--ab-green-deep) !important;
+  background: none;
+}
+
+.md-typeset .mg-preowned-card__cart.mg-cart-add--done {
+  border-bottom-color: var(--ab-green);
+  color: var(--ab-green) !important;
+}
+
+/* The spec <select> is part of the copy, not a card action. */
+.md-typeset .mg-preowned-card__opts-select,
+.md-typeset .mg-price-table table .mg-cart-row-options {
+  border: 1px solid var(--ab-line);
+  border-radius: 0;
+  background: var(--ab-panel);
+  color: var(--ab-text);
+}
+
+/* Badges and tags: square, flat, and never the only thing carrying meaning. */
+.md-typeset .mg-preowned-card__badge,
+.md-typeset .mg-preowned-card__new,
+.mg-price-sold-tag,
+.md-typeset .mg-preowned-card__oos {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.md-typeset .mg-preowned-card__new {
+  background: var(--ab-red);
+}
+
+.mg-price-sold-tag {
+  background: var(--ab-red);
+}
+
+/* ---------------------------------------------------------------------------
+   7. .mg-brand-item — the equipment gallery's brand wall. An index of 20-odd
+   logos, not a card flow, so it keeps its smaller block and takes the lift
+   without the padding.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-brand-item {
+  border-radius: 0;
+  background: var(--ab-panel);
+  box-shadow: none;
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+
+.md-typeset .mg-brand-item:hover {
+  /* Not var(--md-primary-fg-color): with `primary: custom` that resolves to
+     black, which would make every hover a hard black box. */
+  border-color: var(--ab-accent-deep);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.md-typeset .mg-brand-name {
+  color: var(--ab-text-muted);
+}
+
+/* ---------------------------------------------------------------------------
+   9. Info panels — not products, so they take the panel half of the recipe:
+   a hairline, a flat fill, square corners, no shadow, no media, no action.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-product-meta,
+.md-typeset .mg-unit,
+.md-typeset .mg-listing,
+.md-typeset .mg-prod-specs,
+.md-typeset .mg-prod-radar,
+.md-typeset .mg-home-help,
+.md-typeset .admonition.mg-page-note,
+.mg-cta,
+.mg-cta-card {
+  border: 1px solid var(--ab-line);
+  border-radius: 0;
+  background: var(--ab-panel-2);
+  box-shadow: none;
+}
+
+.md-typeset .mg-prod-radar,
+.md-typeset .mg-home-help {
+  background: var(--ab-panel);
+}
+
+.md-typeset .mg-product-meta {
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .admonition.mg-page-note > .admonition-title {
+  background-color: rgba(174, 158, 133, 0.16) !important;
+  border-bottom: 1px solid var(--ab-line);
+  color: var(--ab-text);
+}
+
+.md-typeset .mg-glance__label {
+  color: var(--ab-accent-deep);
+}
+
+.md-typeset .mg-cta-card__title {
+  color: var(--ab-text) !important;
+}
+
+.md-typeset .mg-cta-card__outline {
+  border: 1px solid var(--ab-accent-deep);
+  border-radius: 0 !important;
+  color: var(--ab-accent-deep);
+}
+
+.md-typeset .mg-cta-card__outline:hover {
+  background: var(--ab-accent-deep) !important;
+  color: #ffffff !important;
+}
+
+/* ---------------------------------------------------------------------------
+   10. Controls — square. Only the things that are circles by nature keep a
+   radius: the lightbox dots and its round close/arrow buttons. (The cart's
+   count bubble and the WhatsApp float are outside .md-typeset too, so this
+   rule never reached them — see §13 and header.css.)
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-bio__toggle,
+.md-typeset .mg-pager__btn,
+.md-typeset .mg-list-meta,
+.md-typeset .mg-list-badge,
+.md-typeset .mg-price-legend__blade,
+.md-typeset .mg-price-legend__rubber,
+.md-typeset .mg-price-legend__stock,
+.md-typeset .mg-price-legend__sold,
+.md-typeset .mg-price-thumb-count,
+.md-typeset .mg-copy-wa,
+.md-typeset .mg-wa-btn,
+.md-typeset .mg-cta-card__outline,
+.md-typeset .mg-home-hero__btn {
+  border-radius: 0 !important;
+}
+
+.md-typeset .mg-pager__btn {
+  border-color: var(--ab-line);
+  color: var(--ab-accent-deep);
+  background: var(--ab-panel);
+}
+
+.md-typeset .mg-pager__btn--active {
+  background: var(--ab-accent-deep);
+  border-color: var(--ab-accent-deep);
+  color: #ffffff;
+}
+
+.md-typeset .mg-home-hero__btn--primary {
+  background: var(--ab-green) !important;
+}
+
+.md-typeset .mg-home-hero__btn--primary:hover {
+  background: var(--ab-green-deep) !important;
+}
+
+.md-typeset .mg-home-hero__title {
+  font-weight: 900 !important;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset .mg-home-hero__brand {
+  color: var(--ab-accent) !important;
+}
+
+/* The hero banner is a photograph, not a card: square, no radius, no glow. */
+.md-typeset .mg-home-hero {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ---------------------------------------------------------------------------
+   11. Tables.
+--------------------------------------------------------------------------- */
+
+.md-typeset table th {
+  background-color: var(--ab-panel-2);
+  color: var(--ab-text);
+}
+
+.md-typeset .mg-price-table th.mg-sortable:hover {
+  /* Not var(--md-primary-fg-color) — that is black under `primary: custom`. */
+  color: var(--ab-accent-deep);
+}
+
+.md-typeset .mg-price-table--all tbody tr:nth-child(odd) > td {
+  background-color: rgba(174, 158, 133, 0.07) !important;
+}
+
+.md-typeset .mg-price-table tbody tr.mg-price-row--sold > td {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .mg-price-table--all tbody tr.mg-price-row--sold > td {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+.md-typeset .mg-price-inline--sold,
+.md-typeset .mg-price-inline--sold del {
+  color: var(--ab-text-muted);
+}
+
+/* ---------------------------------------------------------------------------
+   12. Floating chrome. The WhatsApp float is an <img>, so its green is the
+   brand's own and stays.
+--------------------------------------------------------------------------- */
+
+/* The cart drawer is appended to <body> by price-cart.js, so it sits outside
+   .md-typeset — these three have to stay unscoped to reach it. Each already
+   carries an !important radius in extra.css, hence the flag here too. */
+.mg-cart-drawer__wa,
+.mg-cart-qty,
+.mg-cart-remove {
+  border-radius: 0 !important;
+}
+
+/* The three controls are round on purpose — a close button, an arrow and a dot
+   read as controls because of the shape. The image is not one of them: 999px on
+   a square product shot is clipped to half its height, so the photo itself was
+   drawn as a circle. Squares stay squares. */
+.mg-lightbox__close,
+.mg-lightbox__nav,
+.mg-lightbox__dot {
+  border-radius: 999px;
+}
+
+.mg-lightbox__img {
+  border-radius: 0;
+}
+
+.mg-lightbox__img {
+  background: var(--ab-text);
+}
+
+/* A lightbox can carry a spec sheet under the photo. /gear/'s player card uses
+   it to put a pro's whole equipment list under his portrait, where the card
+   itself has room for only the two rubbers. The sheet's markup sits in a
+   <template> in the card and gallery-lightbox.js clones it in here, so it
+   needs no script to exist on the page and every other gallery leaves this
+   panel hidden. The photo gives up some height while it is showing so the two
+   still fit the stage together.
+
+   The same card's gear photos carry a short note instead — one line saying
+   which part of the setup the picture is. gallery-lightbox.js marks a sheet
+   is-sheet and a note is-note, because the two want different room: a sheet
+   takes the stage down to 46vh, a note only enough to pay for its own height. */
+.mg-lightbox__caption {
+  box-sizing: border-box;
+  width: min(90vw, 620px);
+  max-height: 40vh;
+  overflow-y: auto;
+  margin: 0.7rem auto 0;
+  padding: 16px 20px 18px;
+  background: var(--ab-bg);
+  color: var(--ab-text);
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.mg-lightbox__caption[hidden] {
+  display: none;
+}
+
+.mg-lightbox__stage:has(.mg-lightbox__caption.is-sheet) .mg-lightbox__img {
+  max-height: 46vh;
+  margin: 0 auto;
+}
+
+.mg-lightbox__stage:has(.mg-lightbox__caption.is-note) .mg-lightbox__img {
+  max-height: 66vh;
+  margin: 0 auto;
+}
+
+.mg-lightbox__caption.is-note {
+  width: min(90vw, 520px);
+  padding: 14px 18px 15px;
+}
+
+.mg-lightbox__caption.is-note .mg-lightbox__spec-title {
+  margin-bottom: 6px;
+}
+
+.mg-lightbox__caption.is-note .mg-lightbox__spec-note {
+  margin: 0;
+}
+
+.mg-lightbox__spec-title {
+  margin: 0 0 12px;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.mg-lightbox__spec {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin: 0;
+}
+
+.mg-lightbox__spec > div {
+  margin: 0;
+}
+
+.mg-lightbox__spec dt {
+  margin: 0;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.mg-lightbox__spec dd {
+  margin: 3px 0 0;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.mg-lightbox__spec-note,
+.mg-lightbox__spec-src {
+  margin: 12px 0 0;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mg-lightbox__spec-src {
+  margin-top: 8px;
+}
+
+.mg-lightbox__spec-src a {
+  color: var(--ab-accent-deep);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ab-accent);
+}
+
+/* On a phone the sheet is one column and a size down, which is what lets all of
+   it — five rows, the note and the source — sit under the photo on a 390x844
+   screen without the panel having to scroll. Anything narrower scrolls it. */
+@media (max-width: 600px) {
+  .mg-lightbox__caption {
+    max-height: 46vh;
+    padding: 12px 14px 14px;
+  }
+
+  .mg-lightbox__stage:has(.mg-lightbox__caption.is-sheet) .mg-lightbox__img {
+    max-height: 38vh;
+  }
+
+  .mg-lightbox__stage:has(.mg-lightbox__caption.is-note) .mg-lightbox__img {
+    max-height: 52vh;
+  }
+
+  .mg-lightbox__caption.is-note {
+    padding: 11px 14px 12px;
+  }
+
+  /* The arrows hang at the middle of the screen (extra.css), which a full
+     sheet reaches past on a phone — it lands across the sheet's own title.
+     While one is up they move onto the photo, which is the only thing they act
+     on; a one-line note does not reach that far and leaves them alone. */
+  .mg-lightbox.has-sheet .mg-lightbox__nav {
+    top: 27%;
+  }
+
+  .mg-lightbox__spec-title {
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
+
+  .mg-lightbox__spec {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+
+  .mg-lightbox__spec dt {
+    font-size: 10px;
+  }
+
+  .mg-lightbox__spec dd {
+    margin-top: 2px;
+    font-size: 14px;
+  }
+
+  .mg-lightbox__spec-note,
+  .mg-lightbox__spec-src {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   13. The guide index — docs/guide/index.md.
+
+   This page is the nav's "Guide" target and the whole point of it is to carry
+   the eighteen articles that no longer sit in the sidebar, so it has to read
+   as an index rather than as prose.
+
+   2026-10-27: it is now the news list acebase.cc/blog/ uses (user: 「将
+   http://127.0.0.1:8001/guide/ 的样式 更换成https://acebase.cc/blog/ 的样式」).
+   One column of rows — a 16:9 thumbnail on the left, and beside it the
+   headline, a date · category kicker, two or three lines of standfirst and
+   "Read more".
+
+   The reference's page head (uppercase h1 on a black rule, then the serif
+   lead) was tried and rejected the same day — the user quoted those two
+   lines back and said 这段不要. So there is no head: the hub opens on the
+   first row. The page hides Material's title, so it has no h1, as before.
+
+   The card is still .mg-card, plus `.mg-card--row` — the same shape of change
+   /blog/ made to .ab-card. It undoes the tile's centred column (a two-column
+   grid, text left) and leaves the frame, the radius and the hover lift alone.
+   The grid is 1fr : 1.9fr rather than a fixed thumbnail width, so the picture
+   keeps its proportion at every content width.
+
+   The picture is 16:9 `cover`, cropped from covers whose own ratios run from
+   2.36:1 to portrait; that was a choice put to the reader, and it is the
+   reference list's shape. It takes its own 1px frame instead of the tile's
+   border-bottom, because it no longer runs the card's full width.
+
+   The title drops the uppercase (`text-transform: none`): these are nine- to
+   fourteen-word headlines, and "HOW TO CHOOSE A BLADE: ALL-WOOD, OUTER &
+   INNER FIBER" at 900 weight is a wall. This is the only guide card that does
+   it, exactly as on /blog/.
+
+   No .mg-card__zoom, so card-read-more.js leaves every row whole: the earlier
+   grid's data-mg-clamp-fixed fold is gone, and `.mg-guides`' 200px copy block
+   is overridden back to auto height for the same reason.
+
+   Before 2026-10-22 the entries were a bare <ul>; for half a day before that,
+   four group headings. Neither survives. The order is by date now, newest
+   first — see make_guide_hub.py.
+
+   Since 2026-11-12 this recipe also lays out the twelve /gear/ reviews at the
+   foot of the page (see the note under it): the selectors read
+   `.mg-card--row` rather than being scoped to .mg-guide-hub, so one rule set
+   covers both lists and the page reads as one column of rows.
+--------------------------------------------------------------------------- */
+
+.md-guide-hub {
+  margin: 1.25rem 0 0;
+}
+
+.md-typeset .mg-guide-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.md-typeset .mg-card--row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+  align-items: start;
+  gap: 24px;
+  padding: 16px;
+  text-align: left;
+}
+
+.md-typeset .mg-card--row .mg-card__media img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--ab-line);
+  /* A row is not a gallery: gallery-lightbox.js never binds these, so the
+     shop card's zoom cursor would promise a click that does nothing. */
+  cursor: default;
+}
+
+/* The shop card's copy is a centred wrapping row (the price rides at the end
+   of the name); a row card's copy is a plain left-handed column, so the
+   kicker and "Read more" start where the headline does instead of centring. */
+.md-typeset .mg-card--row .mg-card__copy {
+  display: block;
+  height: auto;
+  padding: 0;
+  text-align: left;
+}
+
+/* No kicker above the headline here, so the shop card's 16px of headroom
+   under the picture rule is not needed. */
+.md-typeset .mg-card--row .mg-card__copy > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .mg-card--row .mg-card__title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.28;
+  letter-spacing: 0.2px;
+  text-transform: none;
+}
+
+/* Date and category as a kicker under the headline: a stamp, not copy, so it
+   stays well under the headline's weight. */
+.md-typeset .mg-card--row .mg-card__meta {
+  margin: 0 0 12px;
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .mg-card--row .mg-card__desc {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+/* A row is as tall as its own text, so the action line needs no pinning. */
+.md-typeset .mg-card--row .mg-card__more {
+  margin: 0;
+}
+
+/* A row's action line starts where its headline does. The guide cards' split
+   line (a video link and "Read more" side by side) centres itself for the
+   tiles; in a row it takes the row's left edge, like the articles' lone link. */
+.md-typeset .mg-card--row .mg-card__more--split {
+  justify-content: flex-start;
+}
+
+.md-typeset .mg-card--row .mg-card__more a {
+  display: inline-block;
+  padding: 0 0 2px;
+  border: 0;
+  border-bottom: 1px solid var(--ab-accent);
+  border-radius: 0;
+  background: none;
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--ab-accent-deep);
+  text-decoration: none;
+}
+
+.md-typeset .mg-card--row .mg-card__more a:hover,
+.md-typeset .mg-card--row .mg-card__more a:focus {
+  color: var(--ab-text);
+  border-bottom-color: var(--ab-text);
+}
+
+/* Phone: the row stacks, picture over text, at the breakpoint Material drops
+   the content column to one; the action goes back to the site's 16px there. */
+@media screen and (max-width: 767px) {
+  .md-typeset .mg-card--row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .md-typeset .mg-card--row .mg-card__more a {
+    font-size: 16px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   The twelve /gear/ reviews at the foot of this page.
+
+   2026-11-12, third turn (user: 「将Popular gear的内容都移到
+   http://127.0.0.1:8001/guide/」): the shelf that same day had been built as
+   the home page's second band moved here whole — heading, lead and the feed
+   guide-grid.js draws. Fourth turn, same day (user: 「将 http://127.0.0.1:8001/
+   guide/ 的 Popular gear 的排版和 <列表里的行卡> 等保持一致，且删除Popular
+   gear / 导语文字及分割符」): the heading, the lead and the hairline that opened
+   the shelf are gone, and its cards are drawn with the articles' own
+   .mg-card--row recipe above — picture left, copy right, and the same 16px
+   between one row and the next on either side of the seam. What is left of the
+   section shows nothing: it is where the lazy feed keeps its grid, sentinel and
+   status line.
+
+   One card a row: the feed's grid is a stack here, not the tile grid
+   .mg-card-grid lays out elsewhere, and its rows are auto-height — a row is as
+   tall as its own text, and 1fr rows would level every row to the tallest.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-guide-gear {
+  margin: 16px 0 0;
+}
+
+.md-typeset .mg-guide-gear .mg-card-grid {
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: auto;
+  gap: 16px;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .mg-card,
+  .md-typeset .mg-brand-item,
+  .md-typeset .mg-preowned-card {
+    transition: none;
+  }
+
+  .md-typeset .mg-card:hover,
+  .md-typeset .mg-preowned-card:hover {
+    transform: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   14. The footer.
+
+   Material builds .md-footer-meta__inner as a space-between flex row — a
+   copyright on the left, the social icons on the right. This site has no
+   social block (mkdocs.yml's `extra:` explains why), so the copyright was left
+   holding the left end of a row with nothing at the other end of it.
+
+   justify-content centres the single child; text-align covers the widths where
+   the sentence wraps onto a second line, since a flex child that fills the row
+   ignores the row's own packing.
+--------------------------------------------------------------------------- */
+
+.md-footer-meta__inner {
+  justify-content: center;
+}
+
+.md-copyright {
+  text-align: center;
+}
+
+/* Trustpilot review collector (2026-11-27, overrides/main.html). The band sits
+   directly above <footer class="md-footer"> and repeats its black, so the
+   widget reads as part of the footer rather than a strip floating on the page.
+   The iframe is 52px tall and fills the band inside the shop's 1200px measure;
+   the padding keeps it off the edges on phones. */
+.mg-trustpilot {
+  padding: 24px 16px 8px;
+  background-color: var(--md-footer-bg-color);
+}
+
+.mg-trustpilot .trustpilot-widget {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ---------------------------------------------------------------------------
+   15. Landing on a card.
+
+   Every product card carries an id, so a search hit can link straight to it —
+   see hooks/search_card_anchors.py. The browser scrolls an anchor target flush
+   to the top of the viewport, which for a card means its image rule sits hard
+   against the edge with nothing above it. The page header is position: static,
+   so this is breathing room, not clearance for an overlay.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-card,
+.md-typeset .mg-preowned-card {
+  scroll-margin-top: 16px;
+}
+
+/* ---------------------------------------------------------------------------
+   16. /FAQ/: the question list.
+
+   The page set each question as a bold line inside an ordinary paragraph, so
+   four answers ran together as one block of body text with no edges to them.
+   Each group now carries a label over a hairline, and every question is a
+   block of its own — question in the display face, answer under it, one tan
+   rule down the left tying the pair together. The tan is the system's own
+   marker for "what this block is about" (the card's category label uses the
+   same one), and at 3px it carries no text, so --ab-accent is allowed here;
+   the label itself is --ab-accent-deep, which passes on white.
+--------------------------------------------------------------------------- */
+
+.md-typeset .mg-faq {
+  margin: 0 0 4px;
+}
+
+.md-typeset .mg-faq__label {
+  margin: 32px 0 0;
+  padding: 0 0 8px;
+  border-bottom: 1px solid var(--ab-line);
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--ab-accent-deep);
+}
+
+/* The first label sits under the "FAQ" h2, whose own margin already separates
+   it from the section above. */
+.md-typeset .mg-faq__label:first-child {
+  margin-top: 18px;
+}
+
+.md-typeset .mg-faq__item {
+  margin: 18px 0 0;
+  padding: 0 0 0 18px;
+  border-left: 3px solid var(--ab-accent);
+}
+
+.md-typeset .mg-faq .mg-faq__q {
+  margin: 0 0 6px;
+  font-family: var(--ab-sans);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ab-text);
+}
+
+.md-typeset .mg-faq .mg-faq__a {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--md-default-fg-color);
+}
+
+@media screen and (max-width: 767px) {
+  .md-typeset .mg-faq__label {
+    margin-top: 28px;
+    font-size: 11px;
+  }
+
+  .md-typeset .mg-faq__item {
+    margin-top: 16px;
+    padding-left: 14px;
+    border-left-width: 2px;
+  }
+
+  .md-typeset .mg-faq .mg-faq__q {
+    font-size: 16px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   17. /pre-owned/: the pre-order form.
+
+   2026-11-28 (user: 「将 /pre-owned/ 模仿 / 页面中的 Racket Advice 功能，为
+   用户提供二手球拍的预定」, then 「像首页的 Racket Advice 一样分几步提问让
+   用户进交，以减少网页的空间」). The home page's advisor is a white card
+   floating on a photo band; this one sits between the hero and the brand pills
+   as the same white card without the photo — the page already has its hero.
+   The steps themselves use the advisor's .mg-adv-* flow classes (loaded
+   site-wide by home-superbuy.css), so this section only draws the frame and
+   the text above the questions; the handle has no field because FL is the only
+   one we take and the intro says so. docs/javascripts/used-preorder.js holds
+   the flow and the message.
+--------------------------------------------------------------------------- */
+
+.mg-preorder {
+  max-width: 1040px;
+  margin: 18px auto 20px;
+  padding: 0 16px;
+}
+
+/* Inside the All grid the module is a full-width row (preowned-grid.js moves
+   it in after the twelfth blade); a brand filter hides it. */
+.mg-preorder--inline {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin: 2px 0 10px;
+  padding: 0;
+}
+
+.mg-preorder--inline[hidden] {
+  display: none;
+}
+
+/* Two columns on desktop: the intro on the left and the questions on the
+   right. Stacking them cost three rows of height for no gain; side by side the
+   block is barely taller than its box. */
+.mg-preorder__card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 16px 28px;
+  padding: 18px 24px 20px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0.55rem;
+  background: var(--ab-bg);
+}
+
+.mg-preorder__intro {
+  max-width: 420px;
+}
+
+.mg-preorder__eyebrow {
+  margin: 0;
+  color: var(--ab-accent-deep);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-preorder__title {
+  margin: 4px 0 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: clamp(18px, 1.6vw, 21px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+}
+
+.mg-preorder__lead {
+  margin: 6px 0 0;
+  color: var(--ab-text-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* The advisor's flow is tuned for a full-width card. In this right-hand
+   column the box, its controls and its rhythm step down a size. */
+.mg-preorder .mg-adv-form {
+  gap: 10px;
+  margin-top: 0;
+}
+
+.mg-preorder .mg-adv-box {
+  padding: 12px 14px 10px;
+}
+
+.mg-preorder .mg-adv-question {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.mg-preorder .mg-adv-progress__track {
+  flex-basis: 72px;
+}
+
+.mg-preorder .mg-adv-progress__text {
+  font-size: 11px;
+}
+
+.mg-preorder .mg-adv-select,
+.mg-preorder .mg-adv-notes input {
+  height: 44px;
+  font-size: 14px;
+}
+
+.mg-preorder .mg-adv-box__foot {
+  margin-top: 10px;
+}
+
+.mg-preorder .mg-adv-submit {
+  height: 40px;
+  padding: 0 20px;
+}
+
+/* The result replaces the form in the same column, so it needs no rule of its
+   own above it. The green chat button is the advisor's. */
+.mg-preorder .mg-adv-result {
+  margin-top: 0;
+  padding: 8px 0 0;
+  border-top: 0;
+}
+
+/* The advisor's last question is a single-line input; this one takes a short
+   paragraph, so the textarea borrows the same shell. */
+.md-typeset .mg-adv-notes textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 96px;
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0.65rem;
+  background: #fff;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  resize: vertical;
+}
+
+.md-typeset .mg-adv-notes textarea::placeholder {
+  color: var(--ab-text-muted);
+}
+
+.md-typeset .mg-adv-notes textarea:focus {
+  border-color: var(--ab-green);
+  outline: 2px solid var(--ab-green-deep);
+  outline-offset: 1px;
+}
+
+/* Continue is disabled on the model step until something is typed. */
+.mg-preorder .mg-adv-next:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+@media screen and (max-width: 767px) {
+  .mg-preorder {
+    margin: 14px auto 18px;
+  }
+
+  .mg-preorder__card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 16px 16px 18px;
+  }
+
+  .mg-preorder__intro {
+    max-width: none;
+  }
+}

@@ -1,0 +1,127 @@
+/* ============================================================
+   MyLure.Top — brand layer on top of the original MyGear.Top template.
+
+   The design system (tokens.css, header.css, uncrate.css,
+   home-superbuy.css) is carried over unchanged; this file only
+
+     1. swaps the home band's table-tennis photograph for water,
+     2. adds the shop pages' intro block, and
+     3. gives the "why us" band its three-up rhythm.
+
+   Loaded last so its plain rules win ties on the elements they share.
+   ============================================================ */
+
+/* ---------- 1. the home band ---------- */
+
+.md-typeset .mg-sb-advisor {
+  background-color: #0d2026;
+  background-image:
+    linear-gradient(105deg, rgba(6, 18, 22, 0.9) 0%,
+      rgba(6, 18, 22, 0.66) 46%, rgba(13, 32, 38, 0.38) 100%),
+    url("../images/home-hero/hero-water.svg");
+  background-position: 0 0, 50% 55%;
+  background-size: auto, cover;
+  background-repeat: no-repeat;
+}
+
+/* The card stays white; on a dark band the tan eyebrow needs a little more
+   contrast, so it deepens to the site's text-safe accent. */
+.md-typeset .mg-sb-advisor .mg-sb-advisor__eyebrow {
+  color: var(--ab-accent-deep);
+}
+
+/* ---------- 2. shop-page intro ---------- */
+
+.mg-shop-intro {
+  max-width: 960px;
+  margin: 26px auto 16px;
+  padding: 0 20px;
+}
+
+.md-typeset .mg-shop-intro__eyebrow {
+  margin: 0;
+  color: var(--ab-accent-deep);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-shop-intro h1 {
+  margin: 6px 0 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: clamp(24px, 2.4vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+.mg-shop-intro__lead {
+  max-width: 720px;
+  margin: 10px 0 0;
+  color: var(--ab-text-muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* ---------- 3. the "why us" band ---------- */
+
+.mg-why {
+  max-width: 960px;
+  margin: 34px auto 8px;
+  padding: 0 20px;
+}
+
+.mg-why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mg-why__item {
+  padding: 20px 20px 22px;
+  border: 1px solid var(--ab-line);
+  border-radius: 0.55rem;
+  background: #fff;
+}
+
+.md-typeset .mg-why__title {
+  margin: 0;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mg-why__text {
+  margin: 8px 0 0;
+  color: var(--ab-text-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+@media screen and (max-width: 767px) {
+  .mg-shop-intro {
+    margin: 18px auto 12px;
+    padding: 0 16px;
+  }
+
+  .mg-why {
+    margin: 26px auto 4px;
+    padding: 0 16px;
+  }
+
+  .mg-why__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .mg-why__item {
+    padding: 16px 16px 18px;
+  }
+}

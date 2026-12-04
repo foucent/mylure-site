@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+---
+<section id="gear" class="max-w-[1440px] mx-auto px-4 sm:px-6 pt-8 pb-16">
+  <div class="max-w-3xl">
+    <h1 class="font-serif-brand text-3xl sm:text-4xl font-bold text-zinc-900 leading-tight">Reaching the Top of Lure Fishing.</h1>
+    <p class="text-sm sm:text-base text-zinc-500 leading-relaxed mt-3 max-w-2xl">My Top Lure Gear &amp; Tackle — Your ultimate hub for top-tier lure equipment.</p>
+  </div>
+
+  <form id="product-search-form" class="flex items-center gap-2.5 bg-white border border-[#e4e4e7] rounded-xl px-4 h-11 w-full max-w-xs focus-within:border-zinc-900 transition-colors mt-7" role="search">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="text-zinc-400 shrink-0"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="product-search" type="search" name="q" autocomplete="off" class="w-full h-full bg-transparent text-sm text-zinc-900 outline-none placeholder:text-zinc-400" placeholder="" aria-label="Search the catalogue">
+  </form>
+
+  <div class="masonry-grid mt-6" id="product-grid">
+    {% for item in products %}
+      {% include "partials/product-card.njk" %}
+    {% endfor %}
+  </div>
+
+  <p id="product-empty" class="hidden py-16 text-center text-sm text-zinc-500">Nothing matches that search yet — ask in the online chat.</p>
+</section>
