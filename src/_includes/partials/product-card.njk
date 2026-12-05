@@ -22,7 +22,7 @@
       <button type="button"
               class="ab-crisp-open inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
               data-crisp-msg="Hello, I'm interested in: {{ item.name }} ({{ item.price }}). Please tell me about availability, options and the final total.">
-        <span>Ask online</span><span aria-hidden="true">&rarr;</span>
+        <span>{{ item.actionLabel }}</span><span aria-hidden="true">&rarr;</span>
       </button>
       {% else %}
       <button type="button"

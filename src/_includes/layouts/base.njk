@@ -29,8 +29,7 @@
       <nav aria-label="Sections" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 lg:pb-0">
         <a href="/" class="nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
         <a href="/category/custom/" class="nav-link{% if '/category/custom/' in page.url %} is-active{% endif %}">Custom</a>
-        <a href="/category/sourcing/" class="nav-link{% if '/category/sourcing/' in page.url %} is-active{% endif %}">Sourcing</a>
-        <a href="/about/" class="nav-link{% if '/about/' in page.url %} is-active{% endif %}">About</a>
+        <a href="/category/catalog/" class="nav-link{% if '/category/catalog/' in page.url %} is-active{% endif %}">Catalog</a>
         <a href="/order/" class="nav-link{% if '/order/' in page.url %} is-active{% endif %}">Order</a>
         <a href="/FAQ/" class="nav-link{% if '/FAQ/' in page.url %} is-active{% endif %}">FAQ</a>
       </nav>
@@ -50,7 +49,6 @@
     <p class="font-serif-brand text-base font-bold text-zinc-900">{{ site.brand }}</p>
     <p class="text-xs text-zinc-500 mt-1.5">&copy; {{ site.year }} {{ site.brand }}. {{ site.footer }}</p>
     <p class="text-[11px] text-zinc-400 mt-3">
-      <a href="/about/" class="underline">About</a> ·
       <a href="/order/" class="underline">Order</a> ·
       <a href="/FAQ/" class="underline">FAQ</a> ·
       <a href="/updates/" class="underline">Updates</a>
@@ -85,7 +83,7 @@
             <span id="pmPrice" class="text-xl font-bold text-zinc-900">$0</span>
           </div>
           <button id="pmCart" type="button" class="ab-crisp-open w-full inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 text-white font-semibold text-sm py-3.5 px-5 rounded-xl transition-all shadow-sm" data-crisp-msg="Hi, I'd like to ask about a product in your catalogue.">
-            <span>Ask online</span><span aria-hidden="true">&rarr;</span>
+            <span>Chat to Order</span><span aria-hidden="true">&rarr;</span>
           </button>
         </div>
       </div>

@@ -12,6 +12,7 @@ Ordering is a conversation, not a checkout form. Nothing is charged until you ha
 
 | | |
 | :--- | :--- |
+| Prices | In USD — shipping is quoted with your order. |
 | Payment | Wise / Alipay (SEA) — instant. Bank transfer (1–3 days). |
 | Delivery time | About 7–15 days after payment. |
 | Shipping | Quoted with your order — tracked where the route allows. |
@@ -34,9 +35,23 @@ Ordering is a conversation, not a checkout form. Nothing is charged until you ha
 
 PayPal is not accepted: the fees and withdrawal process make it impractical for small orders.
 
+## Builds and options
+
+BFS reels commonly come in both right- and left-hand retrieve. If a card does not show the hand you want, ask — I can usually source it. The same goes for colours, finishes and other build options.
+
 ## Shipping and duties
 
-Shipping is quoted per order and depends on the destination and parcel size. Most orders arrive in about 7–15 days after payment. Import duties, where they apply, are the buyer's responsibility; I will tell you what to expect before the parcel ships.
+I ship worldwide, with a few exceptions where carriers will not take tackle. Send your city and postal code and I will confirm the route and cost before you pay.
+
+Shipping is quoted per order and depends on the destination and parcel size. Most orders arrive in about 7–15 days after payment; if a route is slower I will say so in the quote. Import duties, where they apply, are the buyer's responsibility; I will tell you what to expect before the parcel ships.
+
+## Pre-orders
+
+Current-season reels and rods between shipments can be pre-ordered. Tell me the model and the weight or gear ratio you want, and I will confirm the lead time before anything is paid.
+
+## Can you get something that is not on the site?
+
+Usually, yes. Send a photo or link of the item, and once I find it I will send you a quote.
 
 ## Condition and returns
 

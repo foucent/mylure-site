@@ -148,7 +148,7 @@
         el.cart.removeAttribute("data-name");
         el.cart.removeAttribute("data-price");
         el.cart.setAttribute("data-crisp-msg", "Hello, I'm interested in: " + item.name + " (" + item.price + "). Please tell me about availability, options and the final total.");
-        el.cart.innerHTML = '<span>Ask online</span><span aria-hidden="true">&rarr;</span>';
+        el.cart.innerHTML = '<span>' + (item.actionLabel || "Get a Quote") + '</span><span aria-hidden="true">&rarr;</span>';
       } else {
         el.cart.classList.add("mg-cart-add");
         el.cart.classList.remove("ab-crisp-open");
