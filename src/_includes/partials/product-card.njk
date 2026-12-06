@@ -20,8 +20,8 @@
       <span class="text-sm font-bold text-zinc-900">{{ item.price }}</span>
       {% if item.inquiry %}
       <button type="button"
-              class="ab-crisp-open inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
-              data-crisp-msg="Hello, I'm interested in: {{ item.name }} ({{ item.price }}). Please tell me about availability, options and the final total.">
+              class="ab-crisp-open shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
+              data-crisp-msg="{% if item.category == 'custom' %}Hello, I'd like a quote for: {{ item.name }}. Please confirm availability, left/right hand specs, build scope and the final total.{% else %}Hello, I'm interested in: {{ item.name }} ({{ item.price }}). Please tell me about availability, options and the final total.{% endif %}">
         <span>{{ item.actionLabel }}</span><span aria-hidden="true">&rarr;</span>
       </button>
       {% else %}

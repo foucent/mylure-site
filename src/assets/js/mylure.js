@@ -96,7 +96,12 @@
       image: document.getElementById("pmImage"),
       category: document.getElementById("pmCategory"),
       title: document.getElementById("pmTitle"),
+      desc: document.getElementById("pmDesc"),
+      facts: document.getElementById("pmFacts"),
       price: document.getElementById("pmPrice"),
+      priceLabel: document.getElementById("pmPriceLabel"),
+      emailNote: document.getElementById("pmEmailNote"),
+      emailLink: document.getElementById("pmEmailLink"),
       cart: document.getElementById("pmCart"),
       prev: document.getElementById("pmPrev"),
       next: document.getElementById("pmNext"),
@@ -141,14 +146,30 @@
       el.title.textContent = item.name;
       el.price.textContent = item.price;
 
+      var custom = item.category === "custom";
+      el.desc.textContent = custom
+        ? "Built to order with custom finish and tuning options. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
+        : "Ask in the online chat for availability, available options and the final total.";
+      el.facts.classList.toggle("hidden", !custom);
+      el.priceLabel.textContent = custom ? "QUOTE" : "Price";
+      if (el.emailLink) {
+        el.emailLink.href =
+          "mailto:support@mylure.top?subject=" +
+          encodeURIComponent("Quote Request - " + item.name);
+      }
+
       el.cart.classList.remove("mg-cart-add--done");
       if (item.inquiry) {
         el.cart.classList.remove("mg-cart-add");
         el.cart.classList.add("ab-crisp-open");
         el.cart.removeAttribute("data-name");
         el.cart.removeAttribute("data-price");
-        el.cart.setAttribute("data-crisp-msg", "Hello, I'm interested in: " + item.name + " (" + item.price + "). Please tell me about availability, options and the final total.");
-        el.cart.innerHTML = '<span>' + (item.actionLabel || "Chat to Order") + '</span><span aria-hidden="true">&rarr;</span>';
+        var actionLabel = custom ? "Start Live Chat" : (item.actionLabel || "Check Stock");
+        var message = custom
+          ? "Hello, I'd like a quote for: " + item.name + ". Please confirm availability, left/right hand specs, build scope and the final total."
+          : "Hello, I'm interested in: " + item.name + " (" + item.price + "). Please tell me about availability, options and the final total.";
+        el.cart.setAttribute("data-crisp-msg", message);
+        el.cart.innerHTML = '<span>' + actionLabel + '</span><span aria-hidden="true">&rarr;</span>';
       } else {
         el.cart.classList.add("mg-cart-add");
         el.cart.classList.remove("ab-crisp-open");

@@ -29,3 +29,12 @@ Braided line offers superior strength-to-diameter ratio, casting distance, and n
 ### What are the core components of a fly fishing setup compared to conventional lure tackle?
 
 Unlike conventional lure fishing where lure weight pulls thin line off the spool, fly fishing uses the weight of a thick, coated fly line to cast a nearly weightless artificial fly, with tackle matched by standardized line weights (#). A complete setup consists of a carbon-fiber fly rod (e.g., 7'0"–8'0" in #3–#4 for small streams, or 8'6"–9'0" in #6 for larger rivers and lakes), a balanced fly reel primarily for line storage and drag, a floating or sinking fly line, a tapered leader connected to a fine fluorocarbon or monofilament tippet (graded by "X" sizes, where higher numbers indicate thinner diameters), and dry flies or subsurface nymphs/streamers alongside stream tools like precision nippers and a lightweight fish gripper.
+
+<div class="mt-10 rounded-2xl border border-[#e4e4e7] bg-zinc-50 p-5">
+  <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400">Contact</p>
+  <p class="mt-2 text-sm text-zinc-700 leading-relaxed">
+    Live Chat for quick replies, or email
+    <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
+    — typically replies within 12 hours.
+  </p>
+</div>

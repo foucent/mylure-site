@@ -56,3 +56,12 @@ Usually, yes. Send a photo or link of the item, and once I find it I will send y
 ## Condition and returns
 
 New items are shipped as received from the manufacturer or distributor and checked before packing. If something arrives damaged, send me a photo within 48 hours of delivery and I will sort it out — replacement, repair or refund, whichever fits the case.
+
+<div class="mt-10 rounded-2xl border border-[#e4e4e7] bg-zinc-50 p-5">
+  <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400">Contact</p>
+  <p class="mt-2 text-sm text-zinc-700 leading-relaxed">
+    Live Chat for quick replies, or email
+    <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
+    — typically replies within 12 hours.
+  </p>
+</div>

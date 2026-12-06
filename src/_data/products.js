@@ -11,7 +11,7 @@ export default [
     "alt": "26CQ BFS LTD — Matte Metal",
     "cartName": "26CQ BFS LTD — Matte Metal",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/26cq-bfs-ltd-matte-metal/01.jpg",
@@ -22,7 +22,7 @@ export default [
       "/assets/custom/26cq-bfs-ltd-matte-metal/06.jpg",
       "/assets/custom/26cq-bfs-ltd-matte-metal/07.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "steez-a-ii-purple-black",
@@ -35,7 +35,7 @@ export default [
     "alt": "STEEZ A II — Purple/Black",
     "cartName": "STEEZ A II — Purple/Black",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/steez-a-ii-purple-black/01.jpg",
@@ -45,7 +45,7 @@ export default [
       "/assets/custom/steez-a-ii-purple-black/05.jpg",
       "/assets/custom/steez-a-ii-purple-black/06.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "tp-xd-pink",
@@ -58,7 +58,7 @@ export default [
     "alt": "TP XD — Pink",
     "cartName": "TP XD — Pink",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/tp-xd-pink/01.jpg",
@@ -67,7 +67,7 @@ export default [
       "/assets/custom/tp-xd-pink/04.jpg",
       "/assets/custom/tp-xd-pink/05.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "antares-dc-ink-pink",
@@ -80,7 +80,7 @@ export default [
     "alt": "Antares DC — Ink Pink",
     "cartName": "Antares DC — Ink Pink",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/antares-dc-ink-pink/01.jpg",
@@ -90,7 +90,7 @@ export default [
       "/assets/custom/antares-dc-ink-pink/05.jpg",
       "/assets/custom/antares-dc-ink-pink/06.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "doraemon-custom",
@@ -103,7 +103,7 @@ export default [
     "alt": "Doraemon Custom",
     "cartName": "Doraemon Custom",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/doraemon-custom/01.jpg",
@@ -112,7 +112,7 @@ export default [
       "/assets/custom/doraemon-custom/04.jpg",
       "/assets/custom/doraemon-custom/05.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "cq-bfs-matte-metal",
@@ -125,7 +125,7 @@ export default [
     "alt": "CQ BFS — Matte Metal",
     "cartName": "CQ BFS — Matte Metal",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/cq-bfs-matte-metal/01.jpg",
@@ -136,7 +136,7 @@ export default [
       "/assets/custom/cq-bfs-matte-metal/06.jpg",
       "/assets/custom/cq-bfs-matte-metal/07.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "exsence-dc-tiffany-blue",
@@ -149,7 +149,7 @@ export default [
     "alt": "Exsence DC — Tiffany Blue",
     "cartName": "Exsence DC — Tiffany Blue",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/exsence-dc-tiffany-blue/01.jpg",
@@ -160,7 +160,7 @@ export default [
       "/assets/custom/exsence-dc-tiffany-blue/06.jpg",
       "/assets/custom/exsence-dc-tiffany-blue/07.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "ss-air-carrot",
@@ -173,7 +173,7 @@ export default [
     "alt": "SS AIR — Carrot",
     "cartName": "SS AIR — Carrot",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/ss-air-carrot/01.jpg",
@@ -183,7 +183,7 @@ export default [
       "/assets/custom/ss-air-carrot/05.jpg",
       "/assets/custom/ss-air-carrot/06.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "steez-ct-sv-white",
@@ -196,7 +196,7 @@ export default [
     "alt": "Steez CT SV — White",
     "cartName": "Steez CT SV — White",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/steez-ct-sv-white/01.jpg",
@@ -205,7 +205,7 @@ export default [
       "/assets/custom/steez-ct-sv-white/04.jpg",
       "/assets/custom/steez-ct-sv-white/05.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "cq-bfs-purple",
@@ -218,7 +218,7 @@ export default [
     "alt": "CQ BFS — Purple",
     "cartName": "CQ BFS — Purple",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/cq-bfs-purple/01.jpg",
@@ -228,7 +228,7 @@ export default [
       "/assets/custom/cq-bfs-purple/05.jpg",
       "/assets/custom/cq-bfs-purple/06.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "stella-sw14000",
@@ -241,7 +241,7 @@ export default [
     "alt": "Stella SW14000",
     "cartName": "Stella SW14000",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/stella-sw14000/01.jpg",
@@ -250,7 +250,7 @@ export default [
       "/assets/custom/stella-sw14000/04.jpg",
       "/assets/custom/stella-sw14000/05.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "metanium-carrot",
@@ -263,7 +263,7 @@ export default [
     "alt": "Metanium — Carrot",
     "cartName": "Metanium — Carrot",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/metanium-carrot/01.jpg",
@@ -272,7 +272,7 @@ export default [
       "/assets/custom/metanium-carrot/04.jpg",
       "/assets/custom/metanium-carrot/05.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "daiwa-pink-black",
@@ -285,7 +285,7 @@ export default [
     "alt": "Daiwa — Pink/Black",
     "cartName": "Daiwa — Pink/Black",
     "cartPrice": "",
-    "actionLabel": "Chat to Order",
+    "actionLabel": "Get a Quote",
     "inquiry": true,
     "images": [
       "/assets/custom/daiwa-pink-black/01.jpg",
@@ -295,7 +295,7 @@ export default [
       "/assets/custom/daiwa-pink-black/05.jpg",
       "/assets/custom/daiwa-pink-black/06.jpg"
     ],
-    "desc": "Custom-painted BFS reel. Chat to Order for lead time, colours and price."
+    "desc": "Custom-painted BFS reel. Get a Quote for lead time, colours and price."
   },
   {
     "id": "varivas-4-braided-pe-line",
