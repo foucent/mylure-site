@@ -2,7 +2,7 @@ export default [
   {
     "slug": "custom",
     "label": "Custom",
-    "count": 13
+    "count": 32
   },
   {
     "slug": "catalog",

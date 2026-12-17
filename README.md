@@ -29,14 +29,14 @@ C:\1Work\penv\Scripts\python.exe -m http.server 8016 --bind 0.0.0.0
 
 ```
 src/
-  _data/products.js      13 custom-painted BFS reels + 26 fishing lines
+  _data/products.js      32 custom-reel cards + 26 fishing lines
   _data/categories.js    Custom and Sourcing categories
   _data/site.json        brand, title, description, footer
   _includes/layouts/base.njk      header, nav, product modal, footer, scripts
   _includes/layouts/article.njk   about / order / FAQ / updates wrapper
   _includes/partials/product-card.njk
   _includes/partials/filter-pills.njk
-  index.njk              search + 39-card masonry
+  index.njk              search + 58-card masonry
   category.njk           one static page per category
   about.md, order.md, FAQ.md, updates.md
   assets/css             mylure.css (the shared frame)
@@ -54,7 +54,7 @@ legacy-mkdocs/           the previous MkDocs site (source + build)
 - The cart, WhatsApp checkout and on-page advisor were removed with the demo
   catalogue. Advice and orders run through the Crisp online chat (header
   button, product cards and prose links).
-- Thirteen custom-reel cards come from `D:\同步\路亚`: one card per caption,
+- Thirty-two custom-reel cards come from `D:\同步\路亚`: one card per caption,
   each rotating its photo set, with no price and an **Ask online** CTA.
 - Twenty-six fishing-line cards (braid, fluorocarbon, monofilament, copolymer
   and leader line) are BFE best sellers at 20% off list; images are stored under
