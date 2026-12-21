@@ -35,8 +35,8 @@
 
       <nav aria-label="Sections" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 lg:pb-0">
         <a href="/" class="nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
-        <a href="/category/custom/" class="nav-link{% if '/category/custom/' in page.url %} is-active{% endif %}">Custom</a>
-        <a href="/category/catalog/" class="nav-link{% if '/category/catalog/' in page.url %} is-active{% endif %}">Catalog</a>
+        <a href="/custom/" class="nav-link{% if page.url == '/custom/' %} is-active{% endif %}">Custom</a>
+        <a href="/catalog/" class="nav-link{% if page.url == '/catalog/' %} is-active{% endif %}">Catalog</a>
         <a href="/order/" class="nav-link{% if '/order/' in page.url %} is-active{% endif %}">Order</a>
         <a href="/FAQ/" class="nav-link{% if '/FAQ/' in page.url %} is-active{% endif %}">FAQ</a>
       </nav>
@@ -66,7 +66,7 @@
     </p>
   </footer>
 
-  {% if page.url == "/" or "/category/" in page.url %}
+  {% if page.url == "/" or page.url == "/custom/" or page.url == "/catalog/" %}
   <div id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-xs p-3 sm:p-6">
     <div class="relative w-full max-w-4xl bg-white rounded-2xl overflow-hidden shadow-2xl border border-[#e4e4e7] grid grid-cols-1 md:grid-cols-12 max-h-[92vh] md:h-[76vh] md:max-h-[640px]">
       <button type="button" id="pmClose" aria-label="Close" class="absolute top-3.5 right-3.5 z-20 w-9 h-9 rounded-full bg-zinc-900/75 hover:bg-zinc-900 text-white flex items-center justify-center transition-colors">
@@ -108,7 +108,7 @@
   </div>
   {% endif %}
 
-  {% if page.url == "/" or "/category/" in page.url %}
+  {% if page.url == "/" or page.url == "/custom/" or page.url == "/catalog/" %}
   <script type="application/json" id="products-data">{{ products | dump | safe }}</script>
   {% endif %}
   <script src="/assets/js/crisp.js"></script>

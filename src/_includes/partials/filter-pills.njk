@@ -7,7 +7,7 @@
   {% else %}
     <a href="/" class="filter-btn{% if not category %} is-active{% endif %}">All</a>
     {% for cat in categories %}
-      <a href="/category/{{ cat.slug }}/" class="filter-btn{% if category and category.slug == cat.slug %} is-active{% endif %}">{{ cat.label }}</a>
+      <a href="/{{ cat.slug }}/" class="filter-btn{% if category and category.slug == cat.slug %} is-active{% endif %}">{{ cat.label }}</a>
     {% endfor %}
   {% endif %}
 </nav>
