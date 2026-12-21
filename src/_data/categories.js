@@ -1,7 +1,7 @@
 export default [
   {
-    "slug": "custom",
-    "label": "Custom",
+    "slug": "recolor",
+    "label": "Recolor",
     "count": 32
   },
   {

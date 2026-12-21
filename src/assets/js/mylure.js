@@ -146,7 +146,7 @@
       el.title.textContent = item.name;
       el.price.textContent = item.price;
 
-      var custom = item.category === "custom";
+      var custom = item.category === "recolor";
       el.desc.textContent = custom
         ? "Built to order with custom finish and tuning options. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
         : "Ask in the online chat for availability, available options and the final total.";
