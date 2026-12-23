@@ -99,6 +99,7 @@
       desc: document.getElementById("pmDesc"),
       facts: document.getElementById("pmFacts"),
       price: document.getElementById("pmPrice"),
+      priceSuffix: document.getElementById("pmPriceSuffix"),
       priceLabel: document.getElementById("pmPriceLabel"),
       emailNote: document.getElementById("pmEmailNote"),
       emailLink: document.getElementById("pmEmailLink"),
@@ -132,30 +133,63 @@
       var card = document.querySelector('[data-product-id="' + item.id + '"]');
       var shown = card ? card.querySelector("img") : null;
       var idx = shown ? gallery.images.indexOf(shown.getAttribute("src")) : -1;
-      if (idx === -1) idx = gallery.images.length > 1 ? Math.floor(Math.random() * gallery.images.length) : 0;
+      if (typeof item.galleryStartIndex === "number" && gallery.images[item.galleryStartIndex]) {
+        idx = item.galleryStartIndex;
+      } else if (idx === -1) {
+        idx = gallery.images.length > 1 ? Math.floor(Math.random() * gallery.images.length) : 0;
+      }
       gallery.index = idx;
       renderImage();
+    }
+
+    function renderFacts(rows) {
+      el.facts.innerHTML = "";
+      rows.forEach(function (row) {
+        var li = document.createElement("li");
+        var label = document.createElement("span");
+        label.className = "font-semibold text-zinc-900";
+        label.textContent = row[0] + ": ";
+        li.appendChild(label);
+        li.appendChild(document.createTextNode(row[1]));
+        el.facts.appendChild(li);
+      });
+      el.facts.classList.toggle("hidden", !rows.length);
     }
 
     function openProduct(id) {
       var item = byId.get(id);
       if (!item) return;
+      var displayTitle = item.title || item.name;
       startGallery(item);
-      el.image.alt = item.alt;
+      el.image.alt = item.alt || displayTitle;
       el.category.textContent = item.categoryLabel;
-      el.title.textContent = item.name;
-      el.price.textContent = item.price;
+      el.title.textContent = displayTitle;
 
       var custom = item.category === "recolor";
-      el.desc.textContent = custom
+      el.desc.textContent = item.desc || (custom
         ? "Built to order with custom finish and tuning options. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
-        : "Ask in the online chat for availability, available options and the final total.";
-      el.facts.classList.toggle("hidden", !custom);
-      el.priceLabel.textContent = custom ? "QUOTE" : "Price";
+        : "Ask in the online chat for availability, available options and the final total.");
+      el.price.textContent = custom
+        ? (item.priceDisplay || item.quoteLabel || item.price || "$99")
+        : item.price;
+      var priceSuffix = custom
+        ? (item.priceSuffix !== undefined ? item.priceSuffix : "+ reel cost")
+        : "";
+      el.priceSuffix.textContent = priceSuffix;
+      el.priceSuffix.classList.toggle("hidden", !priceSuffix);
+      var facts = [];
+      if (custom) {
+        facts.push(["Specs & Options", item.specs || "Left / Right hand · Custom finish & tuning"]);
+        if (item.serviceType) facts.push(["Service Type", item.serviceType]);
+        if (item.leadTime) facts.push(["Lead Time", item.leadTime]);
+        if (item.usageNote) facts.push(["Usage Note", item.usageNote]);
+      }
+      renderFacts(facts);
+      el.priceLabel.textContent = custom ? (item.pricingLabel || "CUSTOM FEE") : "Price";
       if (el.emailLink) {
         el.emailLink.href =
           "mailto:support@mylure.top?subject=" +
-          encodeURIComponent("Quote Request - " + item.name);
+          encodeURIComponent("Quote Request - " + displayTitle);
       }
 
       el.cart.classList.remove("mg-cart-add--done");
@@ -166,8 +200,8 @@
         el.cart.removeAttribute("data-price");
         var actionLabel = custom ? "Start Live Chat" : (item.actionLabel || "Check Stock");
         var message = custom
-          ? "Hello, I'd like a quote for: " + item.name + ". Please confirm availability, left/right hand specs, build scope and the final total."
-          : "Hello, I'm interested in: " + item.name + " (" + item.price + "). Please tell me about availability, options and the final total.";
+          ? "Hello, I'd like a quote for: " + displayTitle + ". Please confirm availability, left/right hand specs, build scope and the final total."
+          : "Hello, I'm interested in: " + displayTitle + " (" + item.price + "). Please tell me about availability, options and the final total.";
         el.cart.setAttribute("data-crisp-msg", message);
         el.cart.innerHTML = '<span>' + actionLabel + '</span><span aria-hidden="true">&rarr;</span>';
       } else {
