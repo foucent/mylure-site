@@ -33,7 +33,7 @@ Ordering is a conversation, not a checkout form. Nothing is charged until you ha
 - **Alipay** — for Southeast Asia customers
 - **Bank transfer** — 1–3 business days
 
-PayPal is not accepted: the fees and withdrawal process make it impractical for small orders.
+PayPal is not accepted: the fees and withdrawal process make it impractical.
 
 ## Builds and options
 
@@ -60,8 +60,8 @@ New items are shipped as received from the manufacturer or distributor and check
 <div class="mt-10 rounded-2xl border border-[#e4e4e7] bg-zinc-50 p-5">
   <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400">Contact</p>
   <p class="mt-2 text-sm text-zinc-700 leading-relaxed">
-    Live Chat for quick replies, or email
+    Live Chat for a quick reply, or email me at
     <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
-    — typically replies within 12 hours.
+    — I usually reply within 12 hours.
   </p>
 </div>

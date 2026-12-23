@@ -88,6 +88,79 @@
     apply();
   }
 
+  /* ---------- market price help popover ---------- */
+
+  var priceHelpPop = null;
+  var priceHelpBtn = null;
+
+  function closePriceHelp() {
+    if (priceHelpPop) {
+      priceHelpPop.remove();
+      priceHelpPop = null;
+    }
+    if (priceHelpBtn) {
+      priceHelpBtn.setAttribute("aria-expanded", "false");
+      priceHelpBtn = null;
+    }
+  }
+
+  function openPriceHelp(btn) {
+    if (priceHelpBtn === btn && priceHelpPop) {
+      closePriceHelp();
+      return;
+    }
+    closePriceHelp();
+    priceHelpBtn = btn;
+    btn.setAttribute("aria-expanded", "true");
+
+    var pop = document.createElement("div");
+    pop.id = "mlPriceHelpPop";
+    pop.className = "ml-price-help-pop";
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-label", "About market prices");
+    pop.innerHTML =
+      '<p>Prices are based on the Chinese market. For proxy purchasing or real-time pricing, please contact me via Online Chat or email (<a href="mailto:support@mylure.top">support@mylure.top</a>).</p>' +
+      '<div class="ml-price-help-actions">' +
+        '<button type="button" class="ab-crisp-open" data-crisp-msg="Hi, I’d like to ask about current market pricing and proxy purchasing.">Online Chat</button>' +
+        '<a href="mailto:support@mylure.top?subject=Market%20price%20inquiry">Email</a>' +
+      '</div>';
+    document.body.appendChild(pop);
+    priceHelpPop = pop;
+
+    var rect = btn.getBoundingClientRect();
+    var popW = pop.offsetWidth;
+    var popH = pop.offsetHeight;
+    var left = rect.left + rect.width / 2 - popW / 2;
+    left = Math.max(12, Math.min(left, window.innerWidth - popW - 12));
+    var top = rect.bottom + 8;
+    if (top + popH > window.innerHeight - 12 && rect.top - popH - 8 > 12) {
+      top = rect.top - popH - 8;
+    }
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+  }
+
+  document.addEventListener("click", function (event) {
+    var helpBtn = event.target.closest ? event.target.closest("[data-price-help]") : null;
+    if (helpBtn) {
+      event.preventDefault();
+      event.stopPropagation();
+      openPriceHelp(helpBtn);
+      return;
+    }
+    if (priceHelpPop && event.target.closest && event.target.closest("#mlPriceHelpPop")) {
+      if (event.target.closest("a, button")) closePriceHelp();
+      return;
+    }
+    if (priceHelpPop) closePriceHelp();
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && priceHelpPop) closePriceHelp();
+  });
+  window.addEventListener("resize", closePriceHelp);
+  window.addEventListener("scroll", closePriceHelp, true);
+
   /* ---------- quick view ---------- */
 
   var modal = document.getElementById("productModal");
@@ -101,6 +174,7 @@
       price: document.getElementById("pmPrice"),
       priceSuffix: document.getElementById("pmPriceSuffix"),
       priceLabel: document.getElementById("pmPriceLabel"),
+      priceHelp: document.getElementById("pmPriceHelp"),
       emailNote: document.getElementById("pmEmailNote"),
       emailLink: document.getElementById("pmEmailLink"),
       cart: document.getElementById("pmCart"),
@@ -167,7 +241,7 @@
 
       var custom = item.category === "recolor";
       el.desc.textContent = item.desc || (custom
-        ? "Built to order with custom finish and tuning options. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
+        ? "Built to order with a custom finish. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
         : "Ask in the online chat for availability, available options and the final total.");
       el.price.textContent = custom
         ? (item.priceDisplay || item.quoteLabel || item.price || "$99")
@@ -185,7 +259,8 @@
         if (item.usageNote) facts.push(["Usage Note", item.usageNote]);
       }
       renderFacts(facts);
-      el.priceLabel.textContent = custom ? (item.pricingLabel || "CUSTOM FEE") : "Price";
+      el.priceLabel.textContent = custom ? (item.pricingLabel || "CUSTOM FEE") : "Market Price";
+      if (el.priceHelp) el.priceHelp.classList.toggle("hidden", custom);
       if (el.emailLink) {
         el.emailLink.href =
           "mailto:support@mylure.top?subject=" +
@@ -198,10 +273,10 @@
         el.cart.classList.add("ab-crisp-open");
         el.cart.removeAttribute("data-name");
         el.cart.removeAttribute("data-price");
-        var actionLabel = custom ? "Start Live Chat" : (item.actionLabel || "Check Stock");
+        var actionLabel = custom ? "Start Live Chat" : (item.actionLabel || "I Want to Buy");
         var message = custom
           ? "Hello, I'd like a quote for: " + displayTitle + ". Please confirm availability, left/right hand specs, build scope and the final total."
-          : "Hello, I'm interested in: " + displayTitle + " (" + item.price + "). Please tell me about availability, options and the final total.";
+          : "Hello, I'd like to buy: " + displayTitle + " (market price " + (item.priceEstimate || item.price) + "). Please tell me about availability, options and the final total.";
         el.cart.setAttribute("data-crisp-msg", message);
         el.cart.innerHTML = '<span>' + actionLabel + '</span><span aria-hidden="true">&rarr;</span>';
       } else {
@@ -213,6 +288,7 @@
         el.cart.setAttribute("aria-label", "Add " + item.cartName + " to cart");
         el.cart.innerHTML = '<span aria-hidden="true">+</span><span>Add to cart</span>';
       }
+      closePriceHelp();
       modal.classList.remove("hidden");
       modal.classList.add("flex");
       document.body.style.overflow = "hidden";

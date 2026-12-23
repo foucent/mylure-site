@@ -1,10 +1,10 @@
 ---
 layout: layouts/article.njk
-title: "Lure Gear FAQ — Reels, Handles, Baits and Fly Fishing | MyLure.Top"
-description: "Answers to common questions about spinning reels, aftermarket handles, glide baits, leaders and fly fishing setups from MyLure.Top."
+title: "Lure Gear Guide — Reels, Handles, Baits and Fly Fishing | MyLure.Top"
+description: "Lure gear guide and answers to common questions about spinning reels, aftermarket handles, glide baits, leaders and fly fishing setups from MyLure.Top."
 ---
 
-# FAQ
+# Guide
 
 ### What are the risks of placing a spinning reel directly on the ground when bank or surf fishing, and how does a reel stand help?
 
@@ -33,8 +33,8 @@ Unlike conventional lure fishing where lure weight pulls thin line off the spool
 <div class="mt-10 rounded-2xl border border-[#e4e4e7] bg-zinc-50 p-5">
   <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400">Contact</p>
   <p class="mt-2 text-sm text-zinc-700 leading-relaxed">
-    Live Chat for quick replies, or email
+    Live Chat for a quick reply, or email me at
     <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
-    — typically replies within 12 hours.
+    — I usually reply within 12 hours.
   </p>
 </div>

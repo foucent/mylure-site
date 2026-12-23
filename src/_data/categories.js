@@ -5,8 +5,8 @@ export default [
     "count": 32
   },
   {
-    "slug": "catalog",
-    "label": "Catalog",
+    "slug": "gear",
+    "label": "Gear",
     "count": 26
   }
 ];
