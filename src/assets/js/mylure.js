@@ -6,6 +6,18 @@
 (function () {
   "use strict";
 
+  /* Keep sticky page controls clear of the sticky site header. */
+  var siteHeader = document.querySelector("body > header");
+  if (siteHeader) {
+    var syncHeaderHeight = function () {
+      document.documentElement.style.setProperty("--ml-header-h", siteHeader.offsetHeight + "px");
+    };
+    syncHeaderHeight();
+    window.addEventListener("resize", syncHeaderHeight);
+    window.addEventListener("load", syncHeaderHeight);
+    if (window.ResizeObserver) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
+  }
+
   var dataEl = document.getElementById("products-data");
   var products = [];
   try {
@@ -42,8 +54,60 @@
   if (grid) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-product-id]"));
     var buttons = pills ? Array.prototype.slice.call(pills.querySelectorAll(".filter-btn[data-category]")) : [];
+    var typeSelect = document.getElementById("gear-type");
+    var brandSelect = document.getElementById("gear-brand");
+    var clearBtn = document.getElementById("gear-clear");
+    var topBtn = document.getElementById("gear-top");
     var category = "all";
     var terms = [];
+    var gearType = "all";
+    var gearBrand = "all";
+
+    function cardTags(card) {
+      return (card.getAttribute("data-tags") || "").split("|").filter(Boolean);
+    }
+
+    /* Build the gear type/brand menus from the cards so the options and counts
+       stay in step with the catalogue. */
+    if (typeSelect) {
+      var TYPE_ORDER = ["Spinning", "Baitcast", "Low-Profile", "Round", "Lever Brake", "Surfcasting", "Conventional", "Electric", "Saltwater"];
+      var typeCounts = {};
+      cards.forEach(function (card) {
+        cardTags(card).forEach(function (tag) {
+          typeCounts[tag] = (typeCounts[tag] || 0) + 1;
+        });
+      });
+      Object.keys(typeCounts)
+        .sort(function (a, b) {
+          var ai = TYPE_ORDER.indexOf(a);
+          var bi = TYPE_ORDER.indexOf(b);
+          if (ai === -1) ai = TYPE_ORDER.length;
+          if (bi === -1) bi = TYPE_ORDER.length;
+          return ai - bi || a.localeCompare(b);
+        })
+        .forEach(function (name) {
+          var option = document.createElement("option");
+          option.value = name.toLowerCase();
+          option.textContent = name + " (" + typeCounts[name] + ")";
+          typeSelect.appendChild(option);
+        });
+    }
+
+    if (brandSelect) {
+      var brandCounts = {};
+      cards.forEach(function (card) {
+        var brand = card.getAttribute("data-brand") || "";
+        if (brand) brandCounts[brand] = (brandCounts[brand] || 0) + 1;
+      });
+      Object.keys(brandCounts)
+        .sort(function (a, b) { return brandCounts[b] - brandCounts[a] || a.localeCompare(b); })
+        .forEach(function (name) {
+          var option = document.createElement("option");
+          option.value = name.toLowerCase();
+          option.textContent = name + " (" + brandCounts[name] + ")";
+          brandSelect.appendChild(option);
+        });
+    }
 
     function apply() {
       var shown = 0;
@@ -51,11 +115,14 @@
         var inCategory = category === "all" || card.getAttribute("data-category") === category;
         var hay = (card.getAttribute("data-search") || "").toLowerCase();
         var matches = terms.every(function (term) { return hay.indexOf(term) !== -1; });
-        var show = inCategory && matches;
+        var tags = cardTags(card).map(function (tag) { return tag.toLowerCase(); });
+        var typeOK = gearType === "all" || tags.indexOf(gearType) !== -1;
+        var brandOK = gearBrand === "all" || (card.getAttribute("data-brand") || "").toLowerCase() === gearBrand;
+        var show = inCategory && matches && typeOK && brandOK;
         card.hidden = !show;
         if (show) shown += 1;
       });
-      if (countEl) countEl.textContent = String(shown);
+      if (countEl) countEl.textContent = shown.toLocaleString() + (shown === 1 ? " item" : " items");
       if (emptyEl) emptyEl.hidden = shown !== 0;
       buttons.forEach(function (button) {
         var on = button.getAttribute("data-category") === category;
@@ -70,6 +137,37 @@
         apply();
       });
     });
+
+    if (typeSelect) {
+      typeSelect.addEventListener("change", function () {
+        gearType = typeSelect.value;
+        apply();
+      });
+    }
+    if (brandSelect) {
+      brandSelect.addEventListener("change", function () {
+        gearBrand = brandSelect.value;
+        apply();
+      });
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        if (searchInput) searchInput.value = "";
+        terms = [];
+        category = "all";
+        gearType = "all";
+        gearBrand = "all";
+        if (typeSelect) typeSelect.value = "all";
+        if (brandSelect) brandSelect.value = "all";
+        apply();
+        if (searchInput) searchInput.focus();
+      });
+    }
+    if (topBtn) {
+      topBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
 
     if (searchForm) {
       searchForm.addEventListener("submit", function (event) {
@@ -119,7 +217,7 @@
     pop.setAttribute("role", "dialog");
     pop.setAttribute("aria-label", "About market prices");
     pop.innerHTML =
-      '<p>Prices are based on the Chinese market. For proxy purchasing or real-time pricing, please contact me via Online Chat or email (<a href="mailto:support@mylure.top">support@mylure.top</a>).</p>' +
+      '<p>All prices reflect the Chinese market purchase price, inclusive of taxes, packaging, and handling/service fees. For proxy purchasing or real-time quotes, feel free to reach out via Online Chat or Email.</p>' +
       '<div class="ml-price-help-actions">' +
         '<button type="button" class="ab-crisp-open" data-crisp-msg="Hi, I’d like to ask about current market pricing and proxy purchasing.">Online Chat</button>' +
         '<a href="mailto:support@mylure.top?subject=Market%20price%20inquiry">Email</a>' +

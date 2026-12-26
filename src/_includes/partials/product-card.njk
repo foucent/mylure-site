@@ -2,6 +2,8 @@
 <article class="masonry-item bg-white rounded-2xl border border-[#e4e4e7] overflow-hidden shadow-2xs hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 flex flex-col{% if isGear %} ml-gear-card{% endif %}"
          data-product-id="{{ item.id }}"
          data-category="{{ item.category }}"
+         data-brand="{{ item.brand or '' }}"
+         data-tags="{{ (item.tags or []) | join('|') }}"
          data-search="{{ (item.name ~ ' ' ~ (item.shortTitle or '') ~ ' ' ~ (item.brand or '') ~ ' ' ~ item.categoryLabel ~ ' ' ~ ((item.tags or []) | join(' '))) | lower }}"
          {% if item.images %}data-rotate-images='{{ item.images | dump | safe }}'{% endif %}>
   <div class="relative overflow-hidden bg-zinc-100 cursor-zoom-in group{% if isGear %} ml-gear-cover{% endif %}"

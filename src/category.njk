@@ -10,7 +10,38 @@ eleventyComputed:
   description: "{{ category.label }} — lure gear I source and quote in the online chat."
 ---
 <section class="max-w-[1440px] mx-auto px-4 sm:px-6 {% if category.slug == 'gear' %}ml-gear-category pt-8 sm:pt-10{% else %}pt-10{% endif %}">
-  {% if category.slug == 'gear' %}<h1 class="sr-only">{{ category.label }}</h1>{% endif %}
+  {% if category.slug == 'gear' %}
+  <h1 class="sr-only">{{ category.label }}</h1>
+
+  <div class="ml-toolbar" id="gear-toolbar">
+    <label class="ml-toolbar__search" for="product-search">
+      <span class="ml-toolbar__sr">Search gear</span>
+      <input type="search" id="product-search" placeholder="Search gear..." autocomplete="off">
+    </label>
+    <label class="ml-toolbar__type" for="gear-type">
+      <span>Type</span>
+      <select id="gear-type" aria-label="Filter by type">
+        <option value="all">All types</option>
+      </select>
+    </label>
+    <label class="ml-toolbar__brand" for="gear-brand">
+      <span>Brand</span>
+      <select id="gear-brand" aria-label="Filter by brand">
+        <option value="all">All brands</option>
+      </select>
+    </label>
+    <span class="ml-toolbar__count" id="product-count" aria-live="polite">{{ category.count }} items</span>
+    <button type="button" class="ml-toolbar__clear" id="gear-clear">Clear</button>
+    <button type="button" class="ml-toolbar__top" id="gear-top" aria-label="Back to top">&uarr;</button>
+  </div>
+
+  <div class="ml-tip" role="note">
+    <p class="ml-tip__title">Tip</p>
+    <p>Tap a card to see its details, then use <strong>I Want to Buy</strong> to ask in the online chat, where I confirm availability, options, shipping and the final total.</p>
+    <p><strong>Market prices:</strong> prices are shown in USD. Final pricing is confirmed in chat before you pay. If you spot an error or have a suggestion, please <a href="mailto:support@mylure.top">let me know</a> &mdash; your feedback is very welcome.</p>
+  </div>
+  {% endif %}
+
   <div class="masonry-grid mt-0" id="product-grid">
     {% for item in products %}
       {% if item.category == category.slug %}
@@ -18,4 +49,8 @@ eleventyComputed:
       {% endif %}
     {% endfor %}
   </div>
+
+  {% if category.slug == 'gear' %}
+  <p id="product-empty" class="py-16 text-center text-sm text-zinc-500" hidden>Nothing matches those filters yet &mdash; clear the filters or ask in the online chat.</p>
+  {% endif %}
 </section>
