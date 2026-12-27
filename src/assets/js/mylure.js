@@ -341,14 +341,21 @@
       el.desc.textContent = item.desc || (custom
         ? "Built to order with a custom finish. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
         : "Ask in the online chat for availability, available options and the final total.");
-      el.price.textContent = custom
-        ? (item.priceDisplay || item.quoteLabel || item.price || "$99")
-        : item.price;
-      var priceSuffix = custom
-        ? (item.priceSuffix !== undefined ? item.priceSuffix : "+ reel cost")
-        : "";
-      el.priceSuffix.textContent = priceSuffix;
-      el.priceSuffix.classList.toggle("hidden", !priceSuffix);
+      var priceBlock = document.getElementById("pmPriceBlock");
+      if (priceBlock) priceBlock.classList.toggle("hidden", custom);
+      if (custom) {
+        el.price.textContent = "";
+        el.priceSuffix.textContent = "";
+        el.priceSuffix.classList.add("hidden");
+        el.priceLabel.textContent = "";
+        if (el.priceHelp) el.priceHelp.classList.add("hidden");
+      } else {
+        el.price.textContent = item.price;
+        el.priceSuffix.textContent = "";
+        el.priceSuffix.classList.add("hidden");
+        el.priceLabel.textContent = "Market Price";
+        if (el.priceHelp) el.priceHelp.classList.remove("hidden");
+      }
       var facts = [];
       if (custom) {
         facts.push(["Specs & Options", item.specs || "Left / Right hand · Custom finish & tuning"]);
@@ -357,8 +364,6 @@
         if (item.usageNote) facts.push(["Usage Note", item.usageNote]);
       }
       renderFacts(facts);
-      el.priceLabel.textContent = custom ? (item.pricingLabel || "CUSTOM FEE") : "Market Price";
-      if (el.priceHelp) el.priceHelp.classList.toggle("hidden", custom);
       if (el.emailLink) {
         el.emailLink.href =
           "mailto:support@mylure.top?subject=" +

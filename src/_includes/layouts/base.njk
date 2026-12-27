@@ -51,18 +51,38 @@
     {{ content | safe }}
   </main>
 
-  <footer class="border-t border-[#e4e4e7] bg-white py-10 px-4 text-center mt-16">
-    <p class="font-serif-brand text-base font-bold text-zinc-900">{{ site.brand }}</p>
-    <p class="text-xs text-zinc-500 mt-1.5">&copy; {{ site.year }} {{ site.brand }}. Operated by Wuhan Lure Science Studio.</p>
-    <p class="text-xs text-zinc-500 mt-2">
-      <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
-      <span class="text-zinc-400"> · I typically reply within 12 hours</span>
-    </p>
-    <p class="text-[11px] text-zinc-400 mt-3">
-      <a href="/guide/" class="underline">Guide</a> ·
-      <a href="/order/" class="underline">Order</a> ·
-      <a href="/updates/" class="underline">Updates</a>
-    </p>
+  <footer class="border-t border-[#e4e4e7] bg-white pt-10 pb-9 px-4 mt-16">
+    <div class="max-w-[1080px] mx-auto">
+      <div class="text-center">
+        <p class="font-serif-brand text-base font-bold text-zinc-900">{{ site.brand }}</p>
+        <p class="text-xs text-zinc-500 mt-1.5">&copy; {{ site.year }} {{ site.brand }}. Operated by Wuhan Lure Science Studio.</p>
+      </div>
+
+      <div class="mt-7 pt-6 border-t border-[#f0f0f1] grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-9 text-center sm:text-left">
+        <div>
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-400">Office</p>
+          <address class="mt-2 text-xs not-italic leading-relaxed text-zinc-600">Room 402, Building B, No. 188 Taizi Lake North Road, Caidian District, Wuhan, Hubei, 430056, China</address>
+          <p class="mt-2 text-xs leading-relaxed text-zinc-500">Holiday: Sunday</p>
+        </div>
+        <div>
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-400">Warehouse</p>
+          <address class="mt-2 text-xs not-italic leading-relaxed text-zinc-600">Floor 4, Building 36, Cuigang 5th Industrial Zone, Huaide Community, Fuyong Street, Bao'an District, Shenzhen, Guangdong, 518103, China</address>
+        </div>
+        <div>
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-400">Email</p>
+          <p class="mt-2 text-xs leading-relaxed">
+            <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
+          </p>
+          <p class="mt-2 text-xs leading-relaxed text-zinc-500">I typically reply within 12 hours</p>
+        </div>
+      </div>
+
+      <p class="text-[11px] text-zinc-400 mt-7 text-center">
+        <a href="/guide/" class="underline">Guide</a> ·
+        <a href="/order/" class="underline">Order</a> ·
+        <a href="/updates/" class="underline">Updates</a>
+      </p>
+    </div>
   </footer>
 
   {% if page.url == "/" or page.url == "/recolor/" or page.url == "/gear/" %}
@@ -89,7 +109,7 @@
           <ul id="pmFacts" class="mt-4 space-y-2 text-[13px] text-zinc-600 leading-relaxed hidden"></ul>
         </div>
         <div class="mt-5 pt-4 border-t border-[#e4e4e7]">
-          <div class="flex items-center justify-between gap-3 mb-3">
+          <div id="pmPriceBlock" class="flex items-center justify-between gap-3 mb-3">
             <span class="inline-flex items-center gap-1.5 min-w-0">
               <span id="pmPriceLabel" class="text-xs uppercase tracking-wider text-zinc-400 font-semibold shrink-0">Market Price</span>
               <button id="pmPriceHelp" type="button" class="ml-price-help" data-price-help aria-label="About market prices" aria-expanded="false">?</button>
