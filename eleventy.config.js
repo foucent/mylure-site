@@ -4,6 +4,10 @@
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/images");
+  /* Keep internal supply source URLs out of the public page data. */
+  eleventyConfig.addFilter("withoutSourceUrls", (items) =>
+    (items || []).map(({ sourceUrl, ...rest }) => rest)
+  );
 
   return {
     dir: {

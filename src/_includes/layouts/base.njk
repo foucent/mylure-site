@@ -85,7 +85,7 @@
     </div>
   </footer>
 
-  {% if page.url == "/" or page.url == "/recolor/" or page.url == "/gear/" %}
+  {% if page.url == "/" or page.url == "/gear/" %}
   <div id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-xs p-3 sm:p-6">
     <div class="relative w-full max-w-4xl bg-white rounded-2xl overflow-hidden shadow-2xl border border-[#e4e4e7] flex flex-col md:grid md:grid-cols-12 max-h-[92vh] md:h-[82vh] md:max-h-[720px]">
       <button type="button" id="pmClose" aria-label="Close" class="absolute top-3.5 right-3.5 z-20 w-9 h-9 rounded-full bg-zinc-900/75 hover:bg-zinc-900 text-white flex items-center justify-center transition-colors">
@@ -119,8 +119,8 @@
               <span id="pmPriceSuffix" class="text-[11px] font-medium text-zinc-400 hidden"></span>
             </span>
           </div>
-          <button id="pmCart" type="button" class="ab-crisp-open w-full inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 text-white font-semibold text-sm py-3.5 px-5 rounded-xl transition-all shadow-sm" data-crisp-msg="Hi, I'd like to ask about a product in your catalogue.">
-            <span>Chat to Order</span><span aria-hidden="true">&rarr;</span>
+          <button id="pmCart" type="button" class="w-full inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 text-white font-semibold text-sm py-3.5 px-5 rounded-xl transition-all shadow-sm">
+            <span>I Want to Buy</span><span aria-hidden="true">&rarr;</span>
           </button>
           <p id="pmEmailNote" class="mt-2.5 text-[11px] text-zinc-400 leading-relaxed text-center">Prefer email? Email me at <a id="pmEmailLink" href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-600">support@mylure.top</a></p>
         </div>
@@ -129,10 +129,28 @@
   </div>
   {% endif %}
 
+  {% if page.url == "/" or page.url == "/recolor/" %}
+  <div id="mlLightbox" class="ml-lightbox" hidden role="dialog" aria-modal="true" aria-label="Image gallery">
+    <button type="button" id="mlLightboxClose" class="ml-lightbox__close" aria-label="Close">&times;</button>
+    <button type="button" id="mlLightboxPrev" class="ml-lightbox__arrow ml-lightbox__arrow--prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 6l-6 6 6 6" /></svg>
+    </button>
+    <figure class="ml-lightbox__stage">
+      <img id="mlLightboxImage" src="" alt="" />
+      <figcaption id="mlLightboxCaption" class="ml-lightbox__caption"></figcaption>
+    </figure>
+    <button type="button" id="mlLightboxNext" class="ml-lightbox__arrow ml-lightbox__arrow--next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" /></svg>
+    </button>
+    <span id="mlLightboxCounter" class="ml-lightbox__counter" aria-live="polite"></span>
+  </div>
+  {% endif %}
+
   {% if page.url == "/" or page.url == "/recolor/" or page.url == "/gear/" %}
-  <script type="application/json" id="products-data">{{ products | dump | safe }}</script>
+  <script type="application/json" id="products-data">{{ products | withoutSourceUrls | dump | safe }}</script>
   {% endif %}
   <script src="/assets/js/crisp.js"></script>
+  <script src="/assets/js/inquiry.js" defer></script>
   <script src="/assets/js/mylure.js" defer></script>
 </body>
 </html>

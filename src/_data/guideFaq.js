@@ -20,12 +20,6 @@ const groups = [
           "Check the manufacturer's model code (not just the series name), the gear ratio and line retrieved per crank, the spool's stated capacity in the line you plan to use (look at both mm/m and lb/yd ratings), and whether the reel is left- or right-hand retrieve—some models are offered in both, others only one. Compare the exact code with the listing and, if anything is unclear, ask before paying; small differences in code often mean a different gear ratio, spool depth or handle side."
       },
       {
-        id: "faq-jigging-reels-us",
-        question: "Which jigging reels are worth considering in the US market heading into late 2026?",
-        answer:
-          "Match slow-pitch or high-speed vertical models to your target species (such as snapper, grouper, or tuna) and line-retrieval needs rather than chasing peak drag ratings alone."
-      },
-      {
         id: "faq-reel-gift",
         question: "How do you pick fishing reel gear as a gift without guessing sizes?",
         answer:
@@ -108,12 +102,36 @@ const groups = [
         question: "How do you check a reel's parts diagram or manual before servicing?",
         answer:
           "Match the exact model code, year, and retrieve side to the official schematic or user manual so bearings, washers, and fasteners go back in their original order."
+      }
+    ]
+  },
+  {
+    id: "ordering",
+    title: "Inquiries, quotes and payment",
+    items: [
+      {
+        id: "faq-no-online-payment",
+        question: "Why is there no online payment or instant checkout?",
+        answer:
+          "Every order is checked by hand before payment. Stock, hand retrieve, options, shipping and the final price are confirmed in chat first, so the site does not take card details or charge you instantly. After you approve the quote, you pay by Wise, Alipay (Southeast Asia) or bank transfer using the payment details sent to you, then share the receipt or transaction reference for verification."
       },
       {
-        id: "faq-support-details",
-        question: "What details should you prepare when asking for sizing, care, or order support?",
+        id: "faq-check-quote",
+        question: "How do I check that the final quote is correct?",
         answer:
-          "Share the exact reel model, production year, left/right retrieve, and operating environment (freshwater vs. saltwater) so recommendations stay accurate."
+          "Compare the quote with your inquiry number (for example ML-20261227-01) and check the item model, brand and type, hand retrieve (LH or RH), quantity, unit price, shipping cost, any payment fees and the final total. The market price on a card is a reference guide only; the quote sent in chat is what applies, and it is valid for 24–48 hours. If any line differs from what you asked for, tell me before paying."
+      },
+      {
+        id: "faq-stock-price-change",
+        question: "What happens if an item is out of stock or the price changes?",
+        answer:
+          "Quotes are valid for 24–48 hours because stock and market prices move. If the item is unavailable or the price changes before payment, I tell you first and offer the updated quote, a comparable alternative, a wait for restock or cancellation. Nothing is charged without your approval, and if payment has already been made and the order cannot be fulfilled, you receive a full refund."
+      },
+      {
+        id: "faq-real-photo-confirm",
+        question: "How does real-photo confirmation work before shipping?",
+        answer:
+          "For recolor and custom builds, and on request for in-stock gear, I send real photos of the actual reel and its options in chat or email before dispatch. You confirm the model, hand retrieve, color and hardware, finish condition and included accessories; the parcel ships only after you approve the photos, and tracking is shared where the route supports it."
       }
     ]
   }

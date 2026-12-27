@@ -1,7 +1,8 @@
 /* MyLure.Top — shelf search/filter and product quick view.
  *
- * Cart behaviour lives in price-cart.js; the advisor in bfs-advisor.js. This
- * file only hides cards for the search/category filter and fills the modal.
+ * Inquiry templates and the no-checkout flow live in inquiry.js; the advisor
+ * in bfs-advisor.js. This file only hides cards for the search/category
+ * filter, fills the modal and keeps the market-price popover in step.
  */
 (function () {
   "use strict";
@@ -370,27 +371,31 @@
           encodeURIComponent("Quote Request - " + displayTitle);
       }
 
-      el.cart.classList.remove("mg-cart-add--done");
-      if (item.inquiry) {
-        el.cart.classList.remove("mg-cart-add");
-        el.cart.classList.add("ab-crisp-open");
-        el.cart.removeAttribute("data-name");
-        el.cart.removeAttribute("data-price");
-        var actionLabel = custom ? "Start Live Chat" : (item.actionLabel || "I Want to Buy");
-        var message = custom
-          ? "Hello, I'd like a quote for: " + displayTitle + ". Please confirm availability, left/right hand specs, build scope and the final total."
-          : "Hello, I'd like to buy: " + displayTitle + " (market price " + (item.priceEstimate || item.price) + "). Please tell me about availability, options and the final total.";
-        el.cart.setAttribute("data-crisp-msg", message);
-        el.cart.innerHTML = '<span>' + actionLabel + '</span><span aria-hidden="true">&rarr;</span>';
+      el.cart.classList.remove("mg-cart-add", "mg-cart-add--done", "ab-crisp-open");
+      el.cart.removeAttribute("data-crisp-msg");
+      el.cart.removeAttribute("data-name");
+      el.cart.removeAttribute("data-price");
+      el.cart.setAttribute("data-item-name", displayTitle);
+      var actionLabel;
+      if (custom) {
+        el.cart.setAttribute("data-inquiry", "recolor");
+        el.cart.removeAttribute("data-brand");
+        el.cart.removeAttribute("data-type");
+        el.cart.removeAttribute("data-ref-price");
+        el.cart.removeAttribute("data-source-url");
+        actionLabel = item.actionLabel || "Get a Quote";
       } else {
-        el.cart.classList.add("mg-cart-add");
-        el.cart.classList.remove("ab-crisp-open");
-        el.cart.removeAttribute("data-crisp-msg");
-        el.cart.setAttribute("data-name", item.cartName);
-        el.cart.setAttribute("data-price", item.cartPrice);
-        el.cart.setAttribute("aria-label", "Add " + item.cartName + " to cart");
-        el.cart.innerHTML = '<span aria-hidden="true">+</span><span>Add to cart</span>';
+        el.cart.setAttribute("data-inquiry", "gear");
+        el.cart.setAttribute("data-brand", item.brand || "");
+        el.cart.setAttribute(
+          "data-type",
+          item.tags && item.tags.length ? item.tags.join(" / ") : item.categoryLabel || ""
+        );
+        el.cart.setAttribute("data-ref-price", item.priceEstimate || item.price || "");
+        el.cart.removeAttribute("data-source-url");
+        actionLabel = item.actionLabel || "I Want to Buy";
       }
+      el.cart.innerHTML = '<span>' + actionLabel + '</span><span aria-hidden="true">&rarr;</span>';
       closePriceHelp();
       modal.classList.remove("hidden");
       modal.classList.add("flex");
@@ -444,5 +449,103 @@
 
     var initial = new URLSearchParams(window.location.search).get("item");
     if (initial && byId.has(initial)) openProduct(initial);
+  }
+  /* ---------- recolor image lightbox ---------- */
+
+  var lightbox = document.getElementById("mlLightbox");
+  if (lightbox) {
+    var lbImage = document.getElementById("mlLightboxImage");
+    var lbCaption = document.getElementById("mlLightboxCaption");
+    var lbCounter = document.getElementById("mlLightboxCounter");
+    var lbPrev = document.getElementById("mlLightboxPrev");
+    var lbNext = document.getElementById("mlLightboxNext");
+    var lbClose = document.getElementById("mlLightboxClose");
+    var lbState = { images: [], index: 0, title: "" };
+    var lbTouchX = null;
+
+    function renderLightbox() {
+      if (!lbState.images.length) return;
+      lbImage.src = lbState.images[lbState.index];
+      lbImage.alt = lbState.title || "";
+      var multi = lbState.images.length > 1;
+      lbPrev.hidden = !multi;
+      lbNext.hidden = !multi;
+      lbCounter.hidden = !multi;
+      if (multi) lbCounter.textContent = lbState.index + 1 + " / " + lbState.images.length;
+    }
+
+    function stepLightbox(delta) {
+      if (lbState.images.length < 2) return;
+      lbState.index = (lbState.index + delta + lbState.images.length) % lbState.images.length;
+      renderLightbox();
+    }
+
+    function openLightbox(id, shownSrc) {
+      var item = byId.get(id);
+      if (!item) return;
+      lbState.images = item.images && item.images.length ? item.images.slice() : [item.image];
+      var idx = shownSrc ? lbState.images.indexOf(shownSrc) : -1;
+      lbState.index = idx === -1 ? 0 : idx;
+      lbState.title = item.name || item.title || "";
+      if (lbCaption) lbCaption.textContent = lbState.title;
+      renderLightbox();
+      lightbox.hidden = false;
+      document.body.classList.add("ml-lightbox-open");
+    }
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      document.body.classList.remove("ml-lightbox-open");
+    }
+
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest) return;
+      if (event.target.closest("[data-inquiry]")) return;
+      var trigger = event.target.closest("[data-lightbox-product]");
+      if (trigger) {
+        var card = trigger.closest(".masonry-item");
+        var img = card ? card.querySelector("img") : null;
+        openLightbox(trigger.getAttribute("data-lightbox-product"), img ? img.getAttribute("src") : null);
+        return;
+      }
+      var cardEl = event.target.closest('.masonry-item[data-category="recolor"]');
+      if (cardEl && !event.target.closest("button, a, .ml-price-help")) {
+        var cardImg = cardEl.querySelector("img");
+        openLightbox(cardEl.getAttribute("data-product-id"), cardImg ? cardImg.getAttribute("src") : null);
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (lightbox.hidden) {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        if (!event.target.closest) return;
+        var trigger = event.target.closest("[data-lightbox-product]");
+        if (!trigger) return;
+        event.preventDefault();
+        var card = trigger.closest(".masonry-item");
+        var img = card ? card.querySelector("img") : null;
+        openLightbox(trigger.getAttribute("data-lightbox-product"), img ? img.getAttribute("src") : null);
+        return;
+      }
+      if (event.key === "Escape") closeLightbox();
+      else if (event.key === "ArrowRight") stepLightbox(1);
+      else if (event.key === "ArrowLeft") stepLightbox(-1);
+    });
+
+    lbPrev.addEventListener("click", function () { stepLightbox(-1); });
+    lbNext.addEventListener("click", function () { stepLightbox(1); });
+    lbClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) closeLightbox();
+    });
+    lightbox.addEventListener("touchstart", function (event) {
+      if (event.touches.length === 1) lbTouchX = event.touches[0].clientX;
+    }, { passive: true });
+    lightbox.addEventListener("touchend", function (event) {
+      if (lbTouchX === null) return;
+      var dx = event.changedTouches[0].clientX - lbTouchX;
+      lbTouchX = null;
+      if (Math.abs(dx) > 40) stepLightbox(dx < 0 ? 1 : -1);
+    }, { passive: true });
   }
 })();

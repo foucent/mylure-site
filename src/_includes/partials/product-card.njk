@@ -8,7 +8,7 @@
          {% if item.images %}data-rotate-images='{{ item.images | dump | safe }}'{% endif %}>
   <div class="relative overflow-hidden bg-zinc-100 cursor-zoom-in group{% if isGear %} ml-gear-cover{% endif %}"
        style="aspect-ratio: 1 / 1;"
-       data-open-product="{{ item.id }}" role="button" tabindex="0"
+       {% if isGear %}data-open-product="{{ item.id }}"{% else %}data-lightbox-product="{{ item.id }}"{% endif %} role="button" tabindex="0"
        aria-label="Open {{ item.name }}">
     <span class="absolute top-3 left-3 z-10 bg-zinc-900/80 backdrop-blur-xs text-white text-[11px] font-semibold px-3 py-1 rounded-full tracking-wide">{{ item.brand or item.categoryLabel }}</span>
     <img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy" decoding="async"
@@ -18,7 +18,7 @@
 
   <div class="p-4 flex flex-col flex-1{% if isGear %} ml-gear-body{% endif %}">
     <h3 class="text-[15px] font-semibold text-zinc-900 leading-snug cursor-pointer hover:text-zinc-600 transition-colors{% if isGear %} ml-gear-title{% endif %}"
-        data-open-product="{{ item.id }}">{% if isGear %}{{ item.shortTitle or item.name }}{% else %}{{ item.name }}{% endif %}</h3>
+        {% if isGear %}data-open-product="{{ item.id }}"{% else %}data-lightbox-product="{{ item.id }}"{% endif %}>{% if isGear %}{{ item.shortTitle or item.name }}{% else %}{{ item.name }}{% endif %}</h3>
     {% if isGear and item.tags %}
     <div class="ml-gear-tags">
       {% for tag in item.tags %}<span class="ml-gear-tag">{{ tag }}</span>{% endfor %}
@@ -32,28 +32,28 @@
         <span class="ml-price-value">{{ item.priceEstimate or item.price }}</span>
       </div>
       <button type="button"
-              class="ab-crisp-open ml-gear-btn"
+              class="ml-gear-btn"
+              data-inquiry="gear"
+              data-item-name="{{ item.name }}"
+              data-brand="{{ item.brand or '' }}"
+              data-type="{{ (item.tags or []) | join(' / ') or item.categoryLabel }}"
+              data-ref-price="{{ item.priceEstimate or item.price }}"
               data-crisp-msg="Hello, I'd like to buy: {{ item.name }} (market price {{ item.priceEstimate or item.price }}). Please tell me about availability, options and the final total.">
         <span>{{ item.actionLabel or "I Want to Buy" }}</span><span aria-hidden="true">&rarr;</span>
       </button>
     </div>
     {% else %}
     <div class="mt-auto pt-3 border-t border-zinc-100 flex items-center justify-end gap-2">
-      {% if item.inquiry %}
       <button type="button"
-              class="ab-crisp-open shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
-              data-crisp-msg="Hello, I'd like a quote for: {{ item.name }}. Please confirm availability, left/right hand specs, build scope and the final total.">
-        <span>{{ item.actionLabel }}</span><span aria-hidden="true">&rarr;</span>
+              class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
+              data-inquiry="item"
+              data-inquiry-type="Recolor / custom build"
+              data-item-name="{{ item.name }}"
+              data-brand="{{ item.brand or '' }}"
+              data-type="Recolor"
+              data-ref-price="Quote required">
+        <span>{{ item.actionLabel or "Get a Quote" }}</span><span aria-hidden="true">&rarr;</span>
       </button>
-      {% else %}
-      <button type="button"
-              class="mg-cart-add inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors"
-              aria-label="Add {{ item.cartName }} to cart"
-              data-name="{{ item.cartName }}"
-              data-price="{{ item.cartPrice }}">
-        <span aria-hidden="true">+</span><span>Add to cart</span>
-      </button>
-      {% endif %}
     </div>
     {% endif %}
   </div>

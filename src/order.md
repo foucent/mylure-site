@@ -1,19 +1,21 @@
 ---
 layout: layouts/article.njk
-title: "How to Order | MyLure.Top"
-description: "How to order lure gear and custom builds from MyLure.Top — ask in the online chat, confirm the lead time and total, then pay by Wise, Alipay or bank transfer."
+title: "How to Order, Track an Inquiry & Pay | MyLure.Top"
+description: "How inquiries and quotes work at MyLure.Top — no instant online checkout; confirm the final quote in chat, pay by Wise, Alipay or bank transfer, and track your inquiry status."
 ---
 
 # How to Order
 
-Ordering is a conversation, not a checkout form. Nothing is charged until you have confirmed the items, the shipping cost and the final total in chat.
+Ordering is a conversation, not a checkout form. There is no cart and no online card payment on this site. Start an inquiry to get an inquiry number (for example `ML-20261227-01`), confirm the item, shipping and final total in the online chat, then pay by Wise, Alipay or bank transfer after you approve the quote.
 
 ## At a glance
 
 | | |
 | :--- | :--- |
+| Checkout | No instant online checkout — the final quote is confirmed in chat first. |
+| Quotes | Valid for 24–48 hours from issue. |
 | Prices | In USD — shipping is quoted with your order. |
-| Payment | Wise / Alipay (SEA) — instant. Bank transfer (1–3 days). |
+| Payment | Wise / Alipay (SEA) — instant. Bank transfer (1–3 days). No card payments online. |
 | Delivery time | About 7–15 days after payment. |
 | Shipping | Quoted with your order — tracked where the route allows. |
 | Cancellation | Free before payment; once shipped, an order cannot be cancelled. |
@@ -21,21 +23,49 @@ Ordering is a conversation, not a checkout form. Nothing is charged until you ha
 
 ## The process
 
-1. **Open a reel card** — or the online chat — and tell me the build, colour and finish you want.
-2. **I confirm the lead time and the total** in chat, including shipping; nothing is charged before that.
-3. **Confirm and pay.** Wise, Alipay (Southeast Asia), or bank transfer.
-4. **I paint and build the reel**, then send photos before it ships.
-5. **I pack and ship**, then send tracking when the parcel is on its way.
+1. **Start an inquiry** — tap **I Want to Buy** on a gear card or **Get a Quote** on a recolor card, or open the online chat. A pre-filled inquiry is created with a number like `ML-20261227-01`.
+2. **Review the quote** — I confirm availability, options, hand retrieve, shipping and the final total in chat. Quotes are valid for 24–48 hours.
+3. **Confirm and pay** — after you approve the quote, pay by Wise, Alipay (Southeast Asia) or bank transfer using the payment details I send in chat. Send the payment receipt or transaction reference so I can verify it.
+4. **Sourcing / recoloring** — I source, check, paint or build the reel and send real photos before it ships.
+5. **Shipped** — I pack and ship, then send tracking when the parcel is on its way.
 
-> **Tip:** unsure about a pairing — rod rating, reel spool, line size? Ask before you order. [Message me on the online chat](https://go.crisp.chat/chat/embed/?website_id=7e271486-98c1-4394-a6be-b323024b43cb) for a straight answer.
+> **Tip:** unsure about a pairing — rod rating, reel spool, line size? Ask before you order. <a href="#chat" class="ab-crisp-open underline underline-offset-2" data-crisp-msg="Hi, I'd like some help before ordering.">Message me on the online chat</a> for a straight answer.
 
-## Payment
+## Track an inquiry
 
-- **Wise** — recommended; usually instant
-- **Alipay** — for Southeast Asia customers
-- **Bank transfer** — 1–3 business days
+<div class="ml-track" data-inquiry-track>
+  <form id="inquiry-track-form" class="ml-track__form" novalidate>
+    <label class="ml-track__label" for="inquiry-track-input">Inquiry number</label>
+    <div class="ml-track__row">
+      <input id="inquiry-track-input" name="inquiry" type="text" inputmode="text" autocomplete="off" placeholder="ML-YYYYMMDD-XX" aria-describedby="inquiry-track-help">
+      <button type="submit" class="ml-btn ml-btn--dark">Check status</button>
+    </div>
+    <p id="inquiry-track-help" class="ml-track__help">Use the inquiry number you received when you started the inquiry, for example <code>ML-20261227-01</code>. Status lookup reads inquiries created on this device; for anything else, ask in the Online chat.</p>
+  </form>
+  <div id="inquiry-track-result" class="ml-track__result" hidden aria-live="polite"></div>
+</div>
 
-PayPal is not accepted: the fees and withdrawal process make it impractical.
+## Quote validity
+
+Quotes are valid for **24–48 hours** from the time they are issued, because stock and market prices move. After that window I re-confirm the price and availability before you pay. The market price shown on a product card is a reference guide only; the final quote sent in chat — item, hand retrieve, shipping and payment terms — is what applies. Check the inquiry number, model, hand retrieve, quantity, shipping and final total before paying, and tell me if anything differs from your request.
+
+## Payment and receipt verification
+
+- **No online card payment.** This site collects no card details and has no checkout button. Payment instructions are sent in chat or email only after you approve the quote.
+- **Wise** — recommended; usually instant.
+- **Alipay** — for Southeast Asia customers.
+- **Bank transfer** — 1–3 business days.
+- **Receipt verification.** After paying, send the payment screenshot or transaction reference. I match it to the inquiry number and quote, and the inquiry stays at **Payment Pending** until the funds are received. It then moves to **Sourcing / Recoloring**; nothing is shipped before payment is verified.
+- PayPal is not accepted: the fees and withdrawal process make it impractical.
+
+## Status timeline
+
+<ol class="ml-timeline ml-timeline--static">
+  <li class="ml-timeline__step"><span class="ml-timeline__name">Quoted</span><span class="ml-timeline__desc">Final price, stock, shipping and payment terms are sent in chat. The quote is valid for 24–48 hours.</span></li>
+  <li class="ml-timeline__step"><span class="ml-timeline__name">Payment Pending</span><span class="ml-timeline__desc">Waiting for payment, or for your payment receipt / transaction reference to be verified.</span></li>
+  <li class="ml-timeline__step"><span class="ml-timeline__name">Sourcing / Recoloring</span><span class="ml-timeline__desc">Item sourced, checked or custom-finished; real photos are shared before dispatch.</span></li>
+  <li class="ml-timeline__step"><span class="ml-timeline__name">Shipped</span><span class="ml-timeline__desc">Parcel handed to the carrier; tracking is shared where the route supports it.</span></li>
+</ol>
 
 ## Builds and options
 
