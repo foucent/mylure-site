@@ -372,6 +372,49 @@ body {
 
 .prose-mylure img { max-width: 100%; height: auto; border-radius: 12px; }
 
+/* Guide FAQ accordion */
+.ml-faq__item {
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.ml-faq__item:first-of-type {
+  border-top: 1px solid #e4e4e7;
+}
+
+.ml-faq__q {
+  position: relative;
+  display: block;
+  padding: 16px 36px 16px 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: #18181b;
+}
+
+.ml-faq__q::-webkit-details-marker { display: none; }
+
+.ml-faq__q::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  color: #71717a;
+}
+
+.ml-faq__item[open] .ml-faq__q::after { content: "–"; }
+
+.ml-faq__a {
+  padding: 0 0 18px;
+}
+
+.ml-faq__a p { margin: 0; }
+
 @media (max-width: 767px) {
   .prose-mylure table { display: block; overflow-x: auto; }
 }

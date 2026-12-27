@@ -1,0 +1,46 @@
+---
+layout: layouts/article.njk
+title: "Fishing Reel Guide — Selection, Care and Storage FAQ | MyLure.Top"
+description: "Practical answers on choosing spinning, baitcasting, BFS, baitrunner and offshore reels, plus saltwater rinsing, drag care, off-season storage and support details."
+---
+
+<h1>Guide</h1>
+
+<p>Short, practical answers on choosing a reel for your water and target species, caring for it after saltwater sessions, and storing it through the off-season.</p>
+
+{% for group in guideFaq.groups %}
+<section class="ml-faq" aria-labelledby="{{ group.id }}">
+  <h2 id="{{ group.id }}">{{ group.title }}</h2>
+  {% for item in group.items %}
+  <details id="{{ item.id }}" class="ml-faq__item">
+    <summary class="ml-faq__q">{{ item.question }}</summary>
+    <div class="ml-faq__a">
+      <p>{{ item.answer }}</p>
+    </div>
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<div class="mt-10 rounded-2xl border border-[#e4e4e7] bg-zinc-50 p-5">
+  <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400">Contact</p>
+  <p class="mt-2 text-sm text-zinc-700 leading-relaxed">
+    Live Chat for a quick reply, or email me at
+    <a href="mailto:support@mylure.top" class="underline underline-offset-2 hover:text-zinc-900">support@mylure.top</a>
+    — I usually reply within 12 hours.
+  </p>
+</div>
+
+<script type="application/ld+json">{{ guideFaq.faqJsonLd | safe }}</script>
+<script>
+  (function () {
+    function openFromHash() {
+      var id = window.location.hash.slice(1);
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (el && el.tagName === "DETAILS" && !el.open) el.open = true;
+    }
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+  })();
+</script>
