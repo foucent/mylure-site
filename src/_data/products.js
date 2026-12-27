@@ -1019,6 +1019,1731 @@ export default [
     "galleryStartIndex": 0
   },
   {
+    "id": "tr-rite-okuma-salina-8000-spinning-541",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Salina 8000",
+    "title": "Okuma Salina 8000",
+    "shortTitle": "Salina 8000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$196",
+    "priceValue": "196",
+    "image": "/assets/gear/triturus/rite-okuma-salina-8000-spinning-541/01.jpg",
+    "alt": "Okuma Salina 8000 fishing reel",
+    "cartName": "Okuma Salina 8000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/rite-okuma-salina-8000-spinning-541/01.jpg"
+    ],
+    "priceEstimate": "$196",
+    "sourceUrl": "https://www.triturus-fishing.com/en/rite-okuma-salina-8000-spinning-541"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-sakura-pink",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS A51 MC XG — Sakura Pink",
+    "title": "Loongze Airlite BFS A51 MC XG — Sakura Pink",
+    "shortTitle": "Airlite BFS A51 MC XG — Sakura Pink",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$247",
+    "priceValue": "247",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-sakura-pink/01.jpg",
+    "alt": "Loongze Airlite BFS A51 MC XG — Sakura Pink fishing reel",
+    "cartName": "Loongze Airlite BFS A51 MC XG — Sakura Pink",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-sakura-pink/01.jpg"
+    ],
+    "priceEstimate": "$247",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-sakura-pink"
+  },
+  {
+    "id": "tr-loongze-feilong-fl101-dbc-silver-711-166g-max-drag-8kg-lh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Feilong FL101 DBC — Silver",
+    "title": "Loongze Feilong FL101 DBC — Silver",
+    "shortTitle": "Feilong FL101 DBC — Silver",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$330",
+    "priceValue": "330",
+    "image": "/assets/gear/triturus/loongze-feilong-fl101-dbc-silver-711-166g-max-drag-8kg-lh/01.jpg",
+    "alt": "Loongze Feilong FL101 DBC — Silver fishing reel",
+    "cartName": "Loongze Feilong FL101 DBC — Silver",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-feilong-fl101-dbc-silver-711-166g-max-drag-8kg-lh/01.jpg"
+    ],
+    "priceEstimate": "$330",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-feilong-fl101-dbc-silver-711-166g-max-drag-8kg-lh"
+  },
+  {
+    "id": "tr-loongze-feilong-fl101-dbc-matte-black-711-166g-max-drag-8kg-lh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Feilong FL101 DBC — Matte Black",
+    "title": "Loongze Feilong FL101 DBC — Matte Black",
+    "shortTitle": "Feilong FL101 DBC — Matte Black",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$330",
+    "priceValue": "330",
+    "image": "/assets/gear/triturus/loongze-feilong-fl101-dbc-matte-black-711-166g-max-drag-8kg-lh/01.jpg",
+    "alt": "Loongze Feilong FL101 DBC — Matte Black fishing reel",
+    "cartName": "Loongze Feilong FL101 DBC — Matte Black",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-feilong-fl101-dbc-matte-black-711-166g-max-drag-8kg-lh/01.jpg"
+    ],
+    "priceEstimate": "$330",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-feilong-fl101-dbc-matte-black-711-166g-max-drag-8kg-lh"
+  },
+  {
+    "id": "tr-loongze-feilong-fl101-dbc-bone-white-711-166g-max-drag-8kg-lh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Feilong FL101 DBC — Bone White",
+    "title": "Loongze Feilong FL101 DBC — Bone White",
+    "shortTitle": "Feilong FL101 DBC — Bone White",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$330",
+    "priceValue": "330",
+    "image": "/assets/gear/triturus/loongze-feilong-fl101-dbc-bone-white-711-166g-max-drag-8kg-lh/01.jpg",
+    "alt": "Loongze Feilong FL101 DBC — Bone White fishing reel",
+    "cartName": "Loongze Feilong FL101 DBC — Bone White",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-feilong-fl101-dbc-bone-white-711-166g-max-drag-8kg-lh/01.jpg"
+    ],
+    "priceEstimate": "$330",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-feilong-fl101-dbc-bone-white-711-166g-max-drag-8kg-lh"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-rose-gold",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS A51 MC XG — Rose Gold",
+    "title": "Loongze Airlite BFS A51 MC XG — Rose Gold",
+    "shortTitle": "Airlite BFS A51 MC XG — Rose Gold",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$247",
+    "priceValue": "247",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-rose-gold/01.jpg",
+    "alt": "Loongze Airlite BFS A51 MC XG — Rose Gold fishing reel",
+    "cartName": "Loongze Airlite BFS A51 MC XG — Rose Gold",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-rose-gold/01.jpg"
+    ],
+    "priceEstimate": "$247",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-rose-gold"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-ice-blue",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS A51 MC XG — Ice Blue",
+    "title": "Loongze Airlite BFS A51 MC XG — Ice Blue",
+    "shortTitle": "Airlite BFS A51 MC XG — Ice Blue",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$247",
+    "priceValue": "247",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-ice-blue/01.jpg",
+    "alt": "Loongze Airlite BFS A51 MC XG — Ice Blue fishing reel",
+    "cartName": "Loongze Airlite BFS A51 MC XG — Ice Blue",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-ice-blue/01.jpg"
+    ],
+    "priceEstimate": "$247",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-ice-blue"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-black",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS A51 MC XG — Black",
+    "title": "Loongze Airlite BFS A51 MC XG — Black",
+    "shortTitle": "Airlite BFS A51 MC XG — Black",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$247",
+    "priceValue": "247",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-black/01.jpg",
+    "alt": "Loongze Airlite BFS A51 MC XG — Black fishing reel",
+    "cartName": "Loongze Airlite BFS A51 MC XG — Black",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-black/01.jpg"
+    ],
+    "priceEstimate": "$247",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-a51-mc-xg-811-128g-max-drag-38kg-black"
+  },
+  {
+    "id": "tr-loongze-airlite-b201-mc-1-711-175g-max-drag-9kg-gunsmoke",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite B201 MC-1 — Gunsmoke",
+    "title": "Loongze Airlite B201 MC-1 — Gunsmoke",
+    "shortTitle": "Airlite B201 MC-1 — Gunsmoke",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$247",
+    "priceValue": "247",
+    "image": "/assets/gear/triturus/loongze-airlite-b201-mc-1-711-175g-max-drag-9kg-gunsmoke/01.jpg",
+    "alt": "Loongze Airlite B201 MC-1 — Gunsmoke fishing reel",
+    "cartName": "Loongze Airlite B201 MC-1 — Gunsmoke",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-b201-mc-1-711-175g-max-drag-9kg-gunsmoke/01.jpg"
+    ],
+    "priceEstimate": "$247",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-b201-mc-1-711-175g-max-drag-9kg-gunsmoke"
+  },
+  {
+    "id": "tr-shimano-baitrunner-st-6000-rb-461-550g-max-drag-6kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Shimano",
+    "name": "Shimano Baitrunner ST 6000 RB",
+    "title": "Shimano Baitrunner ST 6000 RB",
+    "shortTitle": "Baitrunner ST 6000 RB",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$79",
+    "priceValue": "79",
+    "image": "/assets/gear/triturus/shimano-baitrunner-st-6000-rb-461-550g-max-drag-6kg/01.jpg",
+    "alt": "Shimano Baitrunner ST 6000 RB fishing reel",
+    "cartName": "Shimano Baitrunner ST 6000 RB",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/shimano-baitrunner-st-6000-rb-461-550g-max-drag-6kg/01.jpg"
+    ],
+    "priceEstimate": "$79",
+    "sourceUrl": "https://www.triturus-fishing.com/en/shimano-baitrunner-st-6000-rb-461-550g-max-drag-6kg"
+  },
+  {
+    "id": "tr-gx-casting-gxc173-r-731-200g-max-drag-8kg-rh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "SEVIIN",
+    "name": "SEVIIN GX Casting GXC173-R",
+    "title": "SEVIIN GX Casting GXC173-R",
+    "shortTitle": "GX Casting GXC173-R",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$216",
+    "priceValue": "216",
+    "image": "/assets/gear/triturus/gx-casting-gxc173-r-731-200g-max-drag-8kg-rh/01.jpg",
+    "alt": "SEVIIN GX Casting GXC173-R fishing reel",
+    "cartName": "SEVIIN GX Casting GXC173-R",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/gx-casting-gxc173-r-731-200g-max-drag-8kg-rh/01.jpg"
+    ],
+    "priceEstimate": "$216",
+    "sourceUrl": "https://www.triturus-fishing.com/en/gx-casting-gxc173-r-731-200g-max-drag-8kg-rh"
+  },
+  {
+    "id": "tr-gx-casting-gxc173-l-731-200g-max-drag-8kg-lh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "SEVIIN",
+    "name": "SEVIIN GX Casting GXC173-L",
+    "title": "SEVIIN GX Casting GXC173-L",
+    "shortTitle": "GX Casting GXC173-L",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$216",
+    "priceValue": "216",
+    "image": "/assets/gear/triturus/gx-casting-gxc173-l-731-200g-max-drag-8kg-lh/01.jpg",
+    "alt": "SEVIIN GX Casting GXC173-L fishing reel",
+    "cartName": "SEVIIN GX Casting GXC173-L",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/gx-casting-gxc173-l-731-200g-max-drag-8kg-lh/01.jpg"
+    ],
+    "priceEstimate": "$216",
+    "sourceUrl": "https://www.triturus-fishing.com/en/gx-casting-gxc173-l-731-200g-max-drag-8kg-lh"
+  },
+  {
+    "id": "tr-loongze-airlite-a101-dbc-1-711-168g-max-drag-7kg-grey",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite A101 DBC-1 — Grey",
+    "title": "Loongze Airlite A101 DBC-1 — Grey",
+    "shortTitle": "Airlite A101 DBC-1 — Grey",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$293",
+    "priceValue": "293",
+    "image": "/assets/gear/triturus/loongze-airlite-a101-dbc-1-711-168g-max-drag-7kg-grey/01.jpg",
+    "alt": "Loongze Airlite A101 DBC-1 — Grey fishing reel",
+    "cartName": "Loongze Airlite A101 DBC-1 — Grey",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-a101-dbc-1-711-168g-max-drag-7kg-grey/01.jpg"
+    ],
+    "priceEstimate": "$293",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-a101-dbc-1-711-168g-max-drag-7kg-grey"
+  },
+  {
+    "id": "tr-loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-grey",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite A101 MBS — Grey (LH)",
+    "title": "Loongze Airlite A101 MBS — Grey (LH)",
+    "shortTitle": "Airlite A101 MBS — Grey (LH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$266",
+    "priceValue": "266",
+    "image": "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-grey/01.jpg",
+    "alt": "Loongze Airlite A101 MBS — Grey (LH) fishing reel",
+    "cartName": "Loongze Airlite A101 MBS — Grey (LH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-grey/01.jpg"
+    ],
+    "priceEstimate": "$266",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-grey"
+  },
+  {
+    "id": "tr-loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-silver",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite A100 MBS — Silver (RH)",
+    "title": "Loongze Airlite A100 MBS — Silver (RH)",
+    "shortTitle": "Airlite A100 MBS — Silver (RH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$266",
+    "priceValue": "266",
+    "image": "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-silver/01.jpg",
+    "alt": "Loongze Airlite A100 MBS — Silver (RH) fishing reel",
+    "cartName": "Loongze Airlite A100 MBS — Silver (RH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-silver/01.jpg"
+    ],
+    "priceEstimate": "$266",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-a101-mbs-mechanic-brake-711-169g-max-drag-7kg-silver"
+  },
+  {
+    "id": "tr-loongze-airlite-b101-dbc-2-711-148g-max-drag-4kg-gold",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite B101 DBC-2 — Gold",
+    "title": "Loongze Airlite B101 DBC-2 — Gold",
+    "shortTitle": "Airlite B101 DBC-2 — Gold",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$367",
+    "priceValue": "367",
+    "image": "/assets/gear/triturus/loongze-airlite-b101-dbc-2-711-148g-max-drag-4kg-gold/01.jpg",
+    "alt": "Loongze Airlite B101 DBC-2 — Gold fishing reel",
+    "cartName": "Loongze Airlite B101 DBC-2 — Gold",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-b101-dbc-2-711-148g-max-drag-4kg-gold/01.jpg"
+    ],
+    "priceEstimate": "$367",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-b101-dbc-2-711-148g-max-drag-4kg-gold"
+  },
+  {
+    "id": "tr-loongze-airlite-b71-mbs-811-137g-max-drag-4kg-gusmoke",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite B71 MBS — Gunsmoke (LH)",
+    "title": "Loongze Airlite B71 MBS — Gunsmoke (LH)",
+    "shortTitle": "Airlite B71 MBS — Gunsmoke (LH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$229",
+    "priceValue": "229",
+    "image": "/assets/gear/triturus/loongze-airlite-b71-mbs-811-137g-max-drag-4kg-gusmoke/01.jpg",
+    "alt": "Loongze Airlite B71 MBS — Gunsmoke (LH) fishing reel",
+    "cartName": "Loongze Airlite B71 MBS — Gunsmoke (LH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-b71-mbs-811-137g-max-drag-4kg-gusmoke/01.jpg"
+    ],
+    "priceEstimate": "$229",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-b71-mbs-811-137g-max-drag-4kg-gusmoke"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-b51-dbc-1-811-141g-max-drag-4kg-gunsmoke",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS B51 DBC-1 — Gunsmoke (LH)",
+    "title": "Loongze Airlite BFS B51 DBC-1 — Gunsmoke (LH)",
+    "shortTitle": "Airlite BFS B51 DBC-1 — Gunsmoke (LH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$275",
+    "priceValue": "275",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-b51-dbc-1-811-141g-max-drag-4kg-gunsmoke/01.jpg",
+    "alt": "Loongze Airlite BFS B51 DBC-1 — Gunsmoke (LH) fishing reel",
+    "cartName": "Loongze Airlite BFS B51 DBC-1 — Gunsmoke (LH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-b51-dbc-1-811-141g-max-drag-4kg-gunsmoke/01.jpg"
+    ],
+    "priceEstimate": "$275",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-b51-dbc-1-811-141g-max-drag-4kg-gunsmoke"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-b51-mc-xg-811-130g-max-drag-4kg-black",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS B51 MC XG — Black",
+    "title": "Loongze Airlite BFS B51 MC XG — Black",
+    "shortTitle": "Airlite BFS B51 MC XG — Black",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$183",
+    "priceValue": "183",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-b51-mc-xg-811-130g-max-drag-4kg-black/01.jpg",
+    "alt": "Loongze Airlite BFS B51 MC XG — Black fishing reel",
+    "cartName": "Loongze Airlite BFS B51 MC XG — Black",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-b51-mc-xg-811-130g-max-drag-4kg-black/01.jpg"
+    ],
+    "priceEstimate": "$183",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-b51-mc-xg-811-130g-max-drag-4kg-black"
+  },
+  {
+    "id": "tr-loongze-airlite-bfs-b51-mc-hg-711-130g-max-drag-4kg-gunsmoke",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite BFS B51 MC HG — Gunsmoke (LH)",
+    "title": "Loongze Airlite BFS B51 MC HG — Gunsmoke (LH)",
+    "shortTitle": "Airlite BFS B51 MC HG — Gunsmoke (LH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$183",
+    "priceValue": "183",
+    "image": "/assets/gear/triturus/loongze-airlite-bfs-b51-mc-hg-711-130g-max-drag-4kg-gunsmoke/01.jpg",
+    "alt": "Loongze Airlite BFS B51 MC HG — Gunsmoke (LH) fishing reel",
+    "cartName": "Loongze Airlite BFS B51 MC HG — Gunsmoke (LH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-bfs-b51-mc-hg-711-130g-max-drag-4kg-gunsmoke/01.jpg"
+    ],
+    "priceEstimate": "$183",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-bfs-b51-mc-hg-711-130g-max-drag-4kg-gunsmoke"
+  },
+  {
+    "id": "tr-okuma-tesoro-tsr-5s",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Okuma",
+    "name": "Okuma Tesoro TSR-5S",
+    "title": "Okuma Tesoro TSR-5S",
+    "shortTitle": "Tesoro TSR-5S",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$367",
+    "priceValue": "367",
+    "image": "/assets/gear/triturus/okuma-tesoro-tsr-5s/01.jpg",
+    "alt": "Okuma Tesoro TSR-5S fishing reel",
+    "cartName": "Okuma Tesoro TSR-5S",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-tesoro-tsr-5s/01.jpg"
+    ],
+    "priceEstimate": "$367",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-tesoro-tsr-5s"
+  },
+  {
+    "id": "tr-okuma-solterra-b-slx-20-llb-381-171-991g-max-drag-118kg-15kg-right-hand-trolling",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Okuma",
+    "name": "Okuma Solterra B SLX-20 LLB",
+    "title": "Okuma Solterra B SLX-20 LLB",
+    "shortTitle": "Solterra B SLX-20 LLB",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$266",
+    "priceValue": "266",
+    "image": "/assets/gear/triturus/okuma-solterra-b-slx-20-llb-381-171-991g-max-drag-118kg-15kg-right-hand-trolling/01.jpg",
+    "alt": "Okuma Solterra B SLX-20 LLB fishing reel",
+    "cartName": "Okuma Solterra B SLX-20 LLB",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-solterra-b-slx-20-llb-381-171-991g-max-drag-118kg-15kg-right-hand-trolling/01.jpg"
+    ],
+    "priceEstimate": "$266",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-solterra-b-slx-20-llb-381-171-991g-max-drag-118kg-15kg-right-hand-trolling"
+  },
+  {
+    "id": "tr-okuma-new-magda-dt-ma-30dt-401-490g-max-drag-8kg-rh-counter-49701",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Okuma",
+    "name": "Okuma New Magda DT MA-30DT",
+    "title": "Okuma New Magda DT MA-30DT",
+    "shortTitle": "New Magda DT MA-30DT",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$55",
+    "priceValue": "55",
+    "image": "/assets/gear/triturus/okuma-new-magda-dt-ma-30dt-401-490g-max-drag-8kg-rh-counter-49701/01.jpg",
+    "alt": "Okuma New Magda DT MA-30DT fishing reel",
+    "cartName": "Okuma New Magda DT MA-30DT",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-new-magda-dt-ma-30dt-401-490g-max-drag-8kg-rh-counter-49701/01.jpg"
+    ],
+    "priceEstimate": "$55",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-new-magda-dt-ma-30dt-401-490g-max-drag-8kg-rh-counter-49701"
+  },
+  {
+    "id": "tr-okuma-magnetix-mg-45ls-621-700g-ma-drag-9kg-right-hand",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Okuma",
+    "name": "Okuma Magnetix MG-45LS",
+    "title": "Okuma Magnetix MG-45LS",
+    "shortTitle": "Magnetix MG-45LS",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$109",
+    "priceValue": "109",
+    "image": "/assets/gear/triturus/okuma-magnetix-mg-45ls-621-700g-ma-drag-9kg-right-hand/01.jpg",
+    "alt": "Okuma Magnetix MG-45LS fishing reel",
+    "cartName": "Okuma Magnetix MG-45LS",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-magnetix-mg-45ls-621-700g-ma-drag-9kg-right-hand/01.jpg"
+    ],
+    "priceEstimate": "$109",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-magnetix-mg-45ls-621-700g-ma-drag-9kg-right-hand"
+  },
+  {
+    "id": "tr-okuma-cortez-cz-5csa-471-396g-max-drag-62kg",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Okuma",
+    "name": "Okuma Cortez CZ-5CSA",
+    "title": "Okuma Cortez CZ-5CSA",
+    "shortTitle": "Cortez CZ-5CSA",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$91",
+    "priceValue": "91",
+    "image": "/assets/gear/triturus/okuma-cortez-cz-5csa-471-396g-max-drag-62kg/01.jpg",
+    "alt": "Okuma Cortez CZ-5CSA fishing reel",
+    "cartName": "Okuma Cortez CZ-5CSA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-cortez-cz-5csa-471-396g-max-drag-62kg/01.jpg"
+    ],
+    "priceEstimate": "$91",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-cortez-cz-5csa-471-396g-max-drag-62kg"
+  },
+  {
+    "id": "tr-okuma-tesoro-tsr-8000pa-491-697g-max-drag-25kg-low-speed",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Tesoro TSR-8000PA",
+    "title": "Okuma Tesoro TSR-8000PA",
+    "shortTitle": "Tesoro TSR-8000PA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$358",
+    "priceValue": "358",
+    "image": "/assets/gear/triturus/okuma-tesoro-tsr-8000pa-491-697g-max-drag-25kg-low-speed/01.jpg",
+    "alt": "Okuma Tesoro TSR-8000PA fishing reel",
+    "cartName": "Okuma Tesoro TSR-8000PA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-tesoro-tsr-8000pa-491-697g-max-drag-25kg-low-speed/01.jpg"
+    ],
+    "priceEstimate": "$358",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-tesoro-tsr-8000pa-491-697g-max-drag-25kg-low-speed"
+  },
+  {
+    "id": "tr-okuma-tesoro-tsr-6000pa-471-450g-max-drag-15kg-low-speed",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Tesoro TSR-6000PA",
+    "title": "Okuma Tesoro TSR-6000PA",
+    "shortTitle": "Tesoro TSR-6000PA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$313",
+    "priceValue": "313",
+    "image": "/assets/gear/triturus/okuma-tesoro-tsr-6000pa-471-450g-max-drag-15kg-low-speed/01.jpg",
+    "alt": "Okuma Tesoro TSR-6000PA fishing reel",
+    "cartName": "Okuma Tesoro TSR-6000PA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-tesoro-tsr-6000pa-471-450g-max-drag-15kg-low-speed/01.jpg"
+    ],
+    "priceEstimate": "$313",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-tesoro-tsr-6000pa-471-450g-max-drag-15kg-low-speed"
+  },
+  {
+    "id": "tr-okuma-tesoro-tsr-5000pa-471-449g-max-drag-15kg-low-speed",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Tesoro TSR-5000PA",
+    "title": "Okuma Tesoro TSR-5000PA",
+    "shortTitle": "Tesoro TSR-5000PA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$313",
+    "priceValue": "313",
+    "image": "/assets/gear/triturus/okuma-tesoro-tsr-5000pa-471-449g-max-drag-15kg-low-speed/01.jpg",
+    "alt": "Okuma Tesoro TSR-5000PA fishing reel",
+    "cartName": "Okuma Tesoro TSR-5000PA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-tesoro-tsr-5000pa-471-449g-max-drag-15kg-low-speed/01.jpg"
+    ],
+    "priceEstimate": "$313",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-tesoro-tsr-5000pa-471-449g-max-drag-15kg-low-speed"
+  },
+  {
+    "id": "tr-okuma-tesoro-tsr-4000pa-471-386g-max-drag-12kg-low-speed",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Tesoro TSR-4000PA",
+    "title": "Okuma Tesoro TSR-4000PA",
+    "shortTitle": "Tesoro TSR-4000PA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$267",
+    "priceValue": "267",
+    "image": "/assets/gear/triturus/okuma-tesoro-tsr-4000pa-471-386g-max-drag-12kg-low-speed/01.jpg",
+    "alt": "Okuma Tesoro TSR-4000PA fishing reel",
+    "cartName": "Okuma Tesoro TSR-4000PA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-tesoro-tsr-4000pa-471-386g-max-drag-12kg-low-speed/01.jpg"
+    ],
+    "priceEstimate": "$267",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-tesoro-tsr-4000pa-471-386g-max-drag-12kg-low-speed"
+  },
+  {
+    "id": "tr-okuma-t-rex-tr-7000-451-616g-max-drag-12kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma T-Rex TR-7000",
+    "title": "Okuma T-Rex TR-7000",
+    "shortTitle": "T-Rex TR-7000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$91",
+    "priceValue": "91",
+    "image": "/assets/gear/triturus/okuma-t-rex-tr-7000-451-616g-max-drag-12kg/01.jpg",
+    "alt": "Okuma T-Rex TR-7000 fishing reel",
+    "cartName": "Okuma T-Rex TR-7000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-t-rex-tr-7000-451-616g-max-drag-12kg/01.jpg"
+    ],
+    "priceEstimate": "$91",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-t-rex-tr-7000-451-616g-max-drag-12kg"
+  },
+  {
+    "id": "tr-okuma-revenger-rv-40-501-250g-max-drag-5kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Revenger RV-40",
+    "title": "Okuma Revenger RV-40",
+    "shortTitle": "Revenger RV-40",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$12",
+    "priceValue": "12",
+    "image": "/assets/gear/triturus/okuma-revenger-rv-40-501-250g-max-drag-5kg/01.jpg",
+    "alt": "Okuma Revenger RV-40 fishing reel",
+    "cartName": "Okuma Revenger RV-40",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-revenger-rv-40-501-250g-max-drag-5kg/01.jpg"
+    ],
+    "priceEstimate": "$12",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-revenger-rv-40-501-250g-max-drag-5kg"
+  },
+  {
+    "id": "tr-okuma-revenger-rv-30-501-215g-max-drag-5kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Revenger RV-30",
+    "title": "Okuma Revenger RV-30",
+    "shortTitle": "Revenger RV-30",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$12",
+    "priceValue": "12",
+    "image": "/assets/gear/triturus/okuma-revenger-rv-30-501-215g-max-drag-5kg/01.jpg",
+    "alt": "Okuma Revenger RV-30 fishing reel",
+    "cartName": "Okuma Revenger RV-30",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-revenger-rv-30-501-215g-max-drag-5kg/01.jpg"
+    ],
+    "priceEstimate": "$12",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-revenger-rv-30-501-215g-max-drag-5kg"
+  },
+  {
+    "id": "tr-okuma-itx-carbon-itx-1000-501-200g-max-drag",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma ITX Carbon ITX-1000",
+    "title": "Okuma ITX Carbon ITX-1000",
+    "shortTitle": "ITX Carbon ITX-1000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$91",
+    "priceValue": "91",
+    "image": "/assets/gear/triturus/okuma-itx-carbon-itx-1000-501-200g-max-drag/01.jpg",
+    "alt": "Okuma ITX Carbon ITX-1000 fishing reel",
+    "cartName": "Okuma ITX Carbon ITX-1000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-itx-carbon-itx-1000-501-200g-max-drag/01.jpg"
+    ],
+    "priceEstimate": "$91",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-itx-carbon-itx-1000-501-200g-max-drag"
+  },
+  {
+    "id": "tr-okuma-inspira-isx-c2000sha-601-202g-max-drag-5kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Inspira ISX-C2000SHA",
+    "title": "Okuma Inspira ISX-C2000SHA",
+    "shortTitle": "Inspira ISX-C2000SHA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$97",
+    "priceValue": "97",
+    "image": "/assets/gear/triturus/okuma-inspira-isx-c2000sha-601-202g-max-drag-5kg/01.jpg",
+    "alt": "Okuma Inspira ISX-C2000SHA fishing reel",
+    "cartName": "Okuma Inspira ISX-C2000SHA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-inspira-isx-c2000sha-601-202g-max-drag-5kg/01.jpg"
+    ],
+    "priceEstimate": "$97",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-inspira-isx-c2000sha-601-202g-max-drag-5kg"
+  },
+  {
+    "id": "tr-okuma-inspira-isx-c2000sa-521-202g-max-drag-5kg-shallow-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Inspira ISX-C2000SA",
+    "title": "Okuma Inspira ISX-C2000SA",
+    "shortTitle": "Inspira ISX-C2000SA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$97",
+    "priceValue": "97",
+    "image": "/assets/gear/triturus/okuma-inspira-isx-c2000sa-521-202g-max-drag-5kg-shallow-spool/01.jpg",
+    "alt": "Okuma Inspira ISX-C2000SA fishing reel",
+    "cartName": "Okuma Inspira ISX-C2000SA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-inspira-isx-c2000sa-521-202g-max-drag-5kg-shallow-spool/01.jpg"
+    ],
+    "priceEstimate": "$97",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-inspira-isx-c2000sa-521-202g-max-drag-5kg-shallow-spool"
+  },
+  {
+    "id": "tr-okuma-inspira-isx-2500sa-531-243g-max-drag-8kg-shallow-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Inspira ISX-2500SA",
+    "title": "Okuma Inspira ISX-2500SA",
+    "shortTitle": "Inspira ISX-2500SA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$100",
+    "priceValue": "100",
+    "image": "/assets/gear/triturus/okuma-inspira-isx-2500sa-531-243g-max-drag-8kg-shallow-spool/01.jpg",
+    "alt": "Okuma Inspira ISX-2500SA fishing reel",
+    "cartName": "Okuma Inspira ISX-2500SA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-inspira-isx-2500sa-531-243g-max-drag-8kg-shallow-spool/01.jpg"
+    ],
+    "priceEstimate": "$100",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-inspira-isx-2500sa-531-243g-max-drag-8kg-shallow-spool"
+  },
+  {
+    "id": "tr-okuma-inspira-isx-2500ha-601-243g-max-drag-8kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Inspira ISX-2500HA",
+    "title": "Okuma Inspira ISX-2500HA",
+    "shortTitle": "Inspira ISX-2500HA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$100",
+    "priceValue": "100",
+    "image": "/assets/gear/triturus/okuma-inspira-isx-2500ha-601-243g-max-drag-8kg/01.jpg",
+    "alt": "Okuma Inspira ISX-2500HA fishing reel",
+    "cartName": "Okuma Inspira ISX-2500HA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-inspira-isx-2500ha-601-243g-max-drag-8kg/01.jpg"
+    ],
+    "priceEstimate": "$100",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-inspira-isx-2500ha-601-243g-max-drag-8kg"
+  },
+  {
+    "id": "tr-okuma-helios-sx-hsx-30fd-501-202g-max-drag-6kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Helios SX HSX-30FD",
+    "title": "Okuma Helios SX HSX-30FD",
+    "shortTitle": "Helios SX HSX-30FD",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$109",
+    "priceValue": "109",
+    "image": "/assets/gear/triturus/okuma-helios-sx-hsx-30fd-501-202g-max-drag-6kg/01.jpg",
+    "alt": "Okuma Helios SX HSX-30FD fishing reel",
+    "cartName": "Okuma Helios SX HSX-30FD",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-helios-sx-hsx-30fd-501-202g-max-drag-6kg/01.jpg"
+    ],
+    "priceEstimate": "$109",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-helios-sx-hsx-30fd-501-202g-max-drag-6kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-xt-match-cxt-40ms-621-301g-max-drag-8kg-al-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar XT Match CXT-40MS",
+    "title": "Okuma Ceymar XT Match CXT-40MS",
+    "shortTitle": "Ceymar XT Match CXT-40MS",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$66",
+    "priceValue": "66",
+    "image": "/assets/gear/triturus/okuma-ceymar-xt-match-cxt-40ms-621-301g-max-drag-8kg-al-spool/01.jpg",
+    "alt": "Okuma Ceymar XT Match CXT-40MS fishing reel",
+    "cartName": "Okuma Ceymar XT Match CXT-40MS",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-xt-match-cxt-40ms-621-301g-max-drag-8kg-al-spool/01.jpg"
+    ],
+    "priceEstimate": "$66",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-xt-match-cxt-40ms-621-301g-max-drag-8kg-al-spool"
+  },
+  {
+    "id": "tr-okuma-ceymar-xt-cxt-65fd-481-586g-max-drag-154kg-al-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar XT CXT-65FD",
+    "title": "Okuma Ceymar XT CXT-65FD",
+    "shortTitle": "Ceymar XT CXT-65FD",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$85",
+    "priceValue": "85",
+    "image": "/assets/gear/triturus/okuma-ceymar-xt-cxt-65fd-481-586g-max-drag-154kg-al-spool/01.jpg",
+    "alt": "Okuma Ceymar XT CXT-65FD fishing reel",
+    "cartName": "Okuma Ceymar XT CXT-65FD",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-xt-cxt-65fd-481-586g-max-drag-154kg-al-spool/01.jpg"
+    ],
+    "priceEstimate": "$85",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-xt-cxt-65fd-481-586g-max-drag-154kg-al-spool"
+  },
+  {
+    "id": "tr-okuma-ceymar-xt-cxt-55fd-451-403g-max-drag-10kg-al-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar XT CXT-55FD",
+    "title": "Okuma Ceymar XT CXT-55FD",
+    "shortTitle": "Ceymar XT CXT-55FD",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$69",
+    "priceValue": "69",
+    "image": "/assets/gear/triturus/okuma-ceymar-xt-cxt-55fd-451-403g-max-drag-10kg-al-spool/01.jpg",
+    "alt": "Okuma Ceymar XT CXT-55FD fishing reel",
+    "cartName": "Okuma Ceymar XT CXT-55FD",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-xt-cxt-55fd-451-403g-max-drag-10kg-al-spool/01.jpg"
+    ],
+    "priceEstimate": "$69",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-xt-cxt-55fd-451-403g-max-drag-10kg-al-spool"
+  },
+  {
+    "id": "tr-okuma-ceymar-xt-cxt-20fd-501-196g-max-drag-3kg-al-spool",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar XT CXT-20FD",
+    "title": "Okuma Ceymar XT CXT-20FD",
+    "shortTitle": "Ceymar XT CXT-20FD",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$52",
+    "priceValue": "52",
+    "image": "/assets/gear/triturus/okuma-ceymar-xt-cxt-20fd-501-196g-max-drag-3kg-al-spool/01.jpg",
+    "alt": "Okuma Ceymar XT CXT-20FD fishing reel",
+    "cartName": "Okuma Ceymar XT CXT-20FD",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-xt-cxt-20fd-501-196g-max-drag-3kg-al-spool/01.jpg"
+    ],
+    "priceEstimate": "$52",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-xt-cxt-20fd-501-196g-max-drag-3kg-al-spool"
+  },
+  {
+    "id": "tr-okuma-ceymar-tg-4000-501-283g-max-drag-8kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar TG-4000",
+    "title": "Okuma Ceymar TG-4000",
+    "shortTitle": "Ceymar TG-4000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$59",
+    "priceValue": "59",
+    "image": "/assets/gear/triturus/okuma-ceymar-tg-4000-501-283g-max-drag-8kg/01.jpg",
+    "alt": "Okuma Ceymar TG-4000 fishing reel",
+    "cartName": "Okuma Ceymar TG-4000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-tg-4000-501-283g-max-drag-8kg/01.jpg"
+    ],
+    "priceEstimate": "$59",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-tg-4000-501-283g-max-drag-8kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-tg-1000-501-170g-max-drag-26kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar TG-1000",
+    "title": "Okuma Ceymar TG-1000",
+    "shortTitle": "Ceymar TG-1000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$52",
+    "priceValue": "52",
+    "image": "/assets/gear/triturus/okuma-ceymar-tg-1000-501-170g-max-drag-26kg/01.jpg",
+    "alt": "Okuma Ceymar TG-1000 fishing reel",
+    "cartName": "Okuma Ceymar TG-1000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-tg-1000-501-170g-max-drag-26kg/01.jpg"
+    ],
+    "priceEstimate": "$52",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-tg-1000-501-170g-max-drag-26kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-c5000xa-621-276g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD C5000XA",
+    "title": "Okuma Ceymar CHD C5000XA",
+    "shortTitle": "Ceymar CHD C5000XA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$88",
+    "priceValue": "88",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-c5000xa-621-276g-max-drag-9kg/01.jpg",
+    "alt": "Okuma Ceymar CHD C5000XA fishing reel",
+    "cartName": "Okuma Ceymar CHD C5000XA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-c5000xa-621-276g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$88",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-c5000xa-621-276g-max-drag-9kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-c5000a-521-276g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD C5000A",
+    "title": "Okuma Ceymar CHD C5000A",
+    "shortTitle": "Ceymar CHD C5000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$88",
+    "priceValue": "88",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-c5000a-521-276g-max-drag-9kg/01.jpg",
+    "alt": "Okuma Ceymar CHD C5000A fishing reel",
+    "cartName": "Okuma Ceymar CHD C5000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-c5000a-521-276g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$88",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-c5000a-521-276g-max-drag-9kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-4000xa-621-273g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD 4000XA",
+    "title": "Okuma Ceymar CHD 4000XA",
+    "shortTitle": "Ceymar CHD 4000XA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$85",
+    "priceValue": "85",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-4000xa-621-273g-max-drag-9kg/01.jpg",
+    "alt": "Okuma Ceymar CHD 4000XA fishing reel",
+    "cartName": "Okuma Ceymar CHD 4000XA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-4000xa-621-273g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$85",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-4000xa-621-273g-max-drag-9kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-4000a-spinning-521-273g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD 4000A",
+    "title": "Okuma Ceymar CHD 4000A",
+    "shortTitle": "Ceymar CHD 4000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$85",
+    "priceValue": "85",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-4000a-spinning-521-273g-max-drag-9kg/01.jpg",
+    "alt": "Okuma Ceymar CHD 4000A fishing reel",
+    "cartName": "Okuma Ceymar CHD 4000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-4000a-spinning-521-273g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$85",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-4000a-spinning-521-273g-max-drag-9kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-3000sha-601-235g-max-drag-6kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD 3000SHA",
+    "title": "Okuma Ceymar CHD 3000SHA",
+    "shortTitle": "Ceymar CHD 3000SHA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$78",
+    "priceValue": "78",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-3000sha-601-235g-max-drag-6kg/01.jpg",
+    "alt": "Okuma Ceymar CHD 3000SHA fishing reel",
+    "cartName": "Okuma Ceymar CHD 3000SHA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-3000sha-601-235g-max-drag-6kg/01.jpg"
+    ],
+    "priceEstimate": "$78",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-3000sha-601-235g-max-drag-6kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-3000a-531-235g-max-drag-6kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD 3000A",
+    "title": "Okuma Ceymar CHD 3000A",
+    "shortTitle": "Ceymar CHD 3000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$78",
+    "priceValue": "78",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-3000a-531-235g-max-drag-6kg/01.jpg",
+    "alt": "Okuma Ceymar CHD 3000A fishing reel",
+    "cartName": "Okuma Ceymar CHD 3000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-3000a-531-235g-max-drag-6kg/01.jpg"
+    ],
+    "priceEstimate": "$78",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-3000a-531-235g-max-drag-6kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-chd-2500ha-601-235g-max-drag-6kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar CHD 2500HA",
+    "title": "Okuma Ceymar CHD 2500HA",
+    "shortTitle": "Ceymar CHD 2500HA",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$78",
+    "priceValue": "78",
+    "image": "/assets/gear/triturus/okuma-ceymar-chd-2500ha-601-235g-max-drag-6kg/01.jpg",
+    "alt": "Okuma Ceymar CHD 2500HA fishing reel",
+    "cartName": "Okuma Ceymar CHD 2500HA",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-chd-2500ha-601-235g-max-drag-6kg/01.jpg"
+    ],
+    "priceEstimate": "$78",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-chd-2500ha-601-235g-max-drag-6kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-c-6000a-spinning-451-449g-max-drag-15kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar C-6000A",
+    "title": "Okuma Ceymar C-6000A",
+    "shortTitle": "Ceymar C-6000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$69",
+    "priceValue": "69",
+    "image": "/assets/gear/triturus/okuma-ceymar-c-6000a-spinning-451-449g-max-drag-15kg/01.jpg",
+    "alt": "Okuma Ceymar C-6000A fishing reel",
+    "cartName": "Okuma Ceymar C-6000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-c-6000a-spinning-451-449g-max-drag-15kg/01.jpg"
+    ],
+    "priceEstimate": "$69",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-c-6000a-spinning-451-449g-max-drag-15kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-c-4000a-spinning-501-288g-max-drag-8kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar C-4000A",
+    "title": "Okuma Ceymar C-4000A",
+    "shortTitle": "Ceymar C-4000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$60",
+    "priceValue": "60",
+    "image": "/assets/gear/triturus/okuma-ceymar-c-4000a-spinning-501-288g-max-drag-8kg/01.jpg",
+    "alt": "Okuma Ceymar C-4000A fishing reel",
+    "cartName": "Okuma Ceymar C-4000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-c-4000a-spinning-501-288g-max-drag-8kg/01.jpg"
+    ],
+    "priceEstimate": "$60",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-c-4000a-spinning-501-288g-max-drag-8kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-c-3000a-spinning-501-236g-max-drag-7kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar C-3000A",
+    "title": "Okuma Ceymar C-3000A",
+    "shortTitle": "Ceymar C-3000A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$55",
+    "priceValue": "55",
+    "image": "/assets/gear/triturus/okuma-ceymar-c-3000a-spinning-501-236g-max-drag-7kg/01.jpg",
+    "alt": "Okuma Ceymar C-3000A fishing reel",
+    "cartName": "Okuma Ceymar C-3000A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-c-3000a-spinning-501-236g-max-drag-7kg/01.jpg"
+    ],
+    "priceEstimate": "$55",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-c-3000a-spinning-501-236g-max-drag-7kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-c-2500a-spinning-501-236g-max-drag-7kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar C-2500A",
+    "title": "Okuma Ceymar C-2500A",
+    "shortTitle": "Ceymar C-2500A",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$55",
+    "priceValue": "55",
+    "image": "/assets/gear/triturus/okuma-ceymar-c-2500a-spinning-501-236g-max-drag-7kg/01.jpg",
+    "alt": "Okuma Ceymar C-2500A fishing reel",
+    "cartName": "Okuma Ceymar C-2500A",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-c-2500a-spinning-501-236g-max-drag-7kg/01.jpg"
+    ],
+    "priceEstimate": "$55",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-c-2500a-spinning-501-236g-max-drag-7kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-baitfeeder-cmbf-355-451-403g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar Baitfeeder CMBF-355",
+    "title": "Okuma Ceymar Baitfeeder CMBF-355",
+    "shortTitle": "Ceymar Baitfeeder CMBF-355",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$51",
+    "priceValue": "51",
+    "image": "/assets/gear/triturus/okuma-ceymar-baitfeeder-cmbf-355-451-403g-max-drag-9kg/01.jpg",
+    "alt": "Okuma Ceymar Baitfeeder CMBF-355 fishing reel",
+    "cartName": "Okuma Ceymar Baitfeeder CMBF-355",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-baitfeeder-cmbf-355-451-403g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$51",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-baitfeeder-cmbf-355-451-403g-max-drag-9kg"
+  },
+  {
+    "id": "tr-okuma-ceymar-baitfeeder-cbf-1000-501-max-drag-3kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Ceymar Baitfeeder CBF-1000",
+    "title": "Okuma Ceymar Baitfeeder CBF-1000",
+    "shortTitle": "Ceymar Baitfeeder CBF-1000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$68",
+    "priceValue": "68",
+    "image": "/assets/gear/triturus/okuma-ceymar-baitfeeder-cbf-1000-501-max-drag-3kg/01.jpg",
+    "alt": "Okuma Ceymar Baitfeeder CBF-1000 fishing reel",
+    "cartName": "Okuma Ceymar Baitfeeder CBF-1000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-ceymar-baitfeeder-cbf-1000-501-max-drag-3kg/01.jpg"
+    ],
+    "priceEstimate": "$68",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-ceymar-baitfeeder-cbf-1000-501-max-drag-3kg"
+  },
+  {
+    "id": "tr-okuma-cedros-cj-14000-541-646g-max-drag-20kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Cedros CJ-14000",
+    "title": "Okuma Cedros CJ-14000",
+    "shortTitle": "Cedros CJ-14000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$161",
+    "priceValue": "161",
+    "image": "/assets/gear/triturus/okuma-cedros-cj-14000-541-646g-max-drag-20kg/01.jpg",
+    "alt": "Okuma Cedros CJ-14000 fishing reel",
+    "cartName": "Okuma Cedros CJ-14000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-cedros-cj-14000-541-646g-max-drag-20kg/01.jpg"
+    ],
+    "priceEstimate": "$161",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-cedros-cj-14000-541-646g-max-drag-20kg"
+  },
+  {
+    "id": "tr-okuma-carbonite-feeder-cbv-55f-451-442g-max-drag-15kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Carbonite Feeder CBV-55F",
+    "title": "Okuma Carbonite Feeder CBV-55F",
+    "shortTitle": "Carbonite Feeder CBV-55F",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$53",
+    "priceValue": "53",
+    "image": "/assets/gear/triturus/okuma-carbonite-feeder-cbv-55f-451-442g-max-drag-15kg/01.jpg",
+    "alt": "Okuma Carbonite Feeder CBV-55F fishing reel",
+    "cartName": "Okuma Carbonite Feeder CBV-55F",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-carbonite-feeder-cbv-55f-451-442g-max-drag-15kg/01.jpg"
+    ],
+    "priceEstimate": "$53",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-carbonite-feeder-cbv-55f-451-442g-max-drag-15kg"
+  },
+  {
+    "id": "tr-okuma-carbonite-feeder-cbv-40f-501-291g-max-drag-8kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Carbonite Feeder CBV-40F",
+    "title": "Okuma Carbonite Feeder CBV-40F",
+    "shortTitle": "Carbonite Feeder CBV-40F",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$49",
+    "priceValue": "49",
+    "image": "/assets/gear/triturus/okuma-carbonite-feeder-cbv-40f-501-291g-max-drag-8kg/01.jpg",
+    "alt": "Okuma Carbonite Feeder CBV-40F fishing reel",
+    "cartName": "Okuma Carbonite Feeder CBV-40F",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-carbonite-feeder-cbv-40f-501-291g-max-drag-8kg/01.jpg"
+    ],
+    "priceEstimate": "$49",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-carbonite-feeder-cbv-40f-501-291g-max-drag-8kg"
+  },
+  {
+    "id": "tr-okuma-altera-spinning-ate-20-501-237g-max-drag-72kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Altera ATE-20",
+    "title": "Okuma Altera ATE-20",
+    "shortTitle": "Altera ATE-20",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$31",
+    "priceValue": "31",
+    "image": "/assets/gear/triturus/okuma-altera-spinning-ate-20-501-237g-max-drag-72kg/01.jpg",
+    "alt": "Okuma Altera ATE-20 fishing reel",
+    "cartName": "Okuma Altera ATE-20",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-altera-spinning-ate-20-501-237g-max-drag-72kg/01.jpg"
+    ],
+    "priceEstimate": "$31",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-altera-spinning-ate-20-501-237g-max-drag-72kg"
+  },
+  {
+    "id": "tr-okuma-alaris-spinning-als-40-481-204g-max-drag-54kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Alaris ALS-40",
+    "title": "Okuma Alaris ALS-40",
+    "shortTitle": "Alaris ALS-40",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$40",
+    "priceValue": "40",
+    "image": "/assets/gear/triturus/okuma-alaris-spinning-als-40-481-204g-max-drag-54kg/01.jpg",
+    "alt": "Okuma Alaris ALS-40 fishing reel",
+    "cartName": "Okuma Alaris ALS-40",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/okuma-alaris-spinning-als-40-481-204g-max-drag-54kg/01.jpg"
+    ],
+    "priceEstimate": "$40",
+    "sourceUrl": "https://www.triturus-fishing.com/en/okuma-alaris-spinning-als-40-481-204g-max-drag-54kg"
+  },
+  {
+    "id": "tr-shimano-miravel-c2000s-501-180g-max-drag-3kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Shimano",
+    "name": "Shimano Miravel C2000S",
+    "title": "Shimano Miravel C2000S",
+    "shortTitle": "Miravel C2000S",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$87",
+    "priceValue": "87",
+    "image": "/assets/gear/triturus/shimano-miravel-c2000s-501-180g-max-drag-3kg/01.jpg",
+    "alt": "Shimano Miravel C2000S fishing reel",
+    "cartName": "Shimano Miravel C2000S",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/shimano-miravel-c2000s-501-180g-max-drag-3kg/01.jpg"
+    ],
+    "priceEstimate": "$87",
+    "sourceUrl": "https://www.triturus-fishing.com/en/shimano-miravel-c2000s-501-180g-max-drag-3kg"
+  },
+  {
+    "id": "tr-shimano-miravel-2500-501-205g-max-drag-9kg",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Shimano",
+    "name": "Shimano Miravel 2500",
+    "title": "Shimano Miravel 2500",
+    "shortTitle": "Miravel 2500",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$83",
+    "priceValue": "83",
+    "image": "/assets/gear/triturus/shimano-miravel-2500-501-205g-max-drag-9kg/01.jpg",
+    "alt": "Shimano Miravel 2500 fishing reel",
+    "cartName": "Shimano Miravel 2500",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/shimano-miravel-2500-501-205g-max-drag-9kg/01.jpg"
+    ],
+    "priceEstimate": "$83",
+    "sourceUrl": "https://www.triturus-fishing.com/en/shimano-miravel-2500-501-205g-max-drag-9kg"
+  },
+  {
+    "id": "tr-shimano-curado-k-301-471-300g-max-drag-10kg-lh",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Shimano",
+    "name": "Shimano Curado K 301",
+    "title": "Shimano Curado K 301",
+    "shortTitle": "Curado K 301",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$230",
+    "priceValue": "230",
+    "image": "/assets/gear/triturus/shimano-curado-k-301-471-300g-max-drag-10kg-lh/01.jpg",
+    "alt": "Shimano Curado K 301 fishing reel",
+    "cartName": "Shimano Curado K 301",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/shimano-curado-k-301-471-300g-max-drag-10kg-lh/01.jpg"
+    ],
+    "priceEstimate": "$230",
+    "sourceUrl": "https://www.triturus-fishing.com/en/shimano-curado-k-301-471-300g-max-drag-10kg-lh"
+  },
+  {
+    "id": "tr-rite-okuma-salina-10000-spinning-541",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Salina 10000",
+    "title": "Okuma Salina 10000",
+    "shortTitle": "Salina 10000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$201",
+    "priceValue": "201",
+    "image": "/assets/gear/triturus/rite-okuma-salina-10000-spinning-541/01.jpg",
+    "alt": "Okuma Salina 10000 fishing reel",
+    "cartName": "Okuma Salina 10000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/rite-okuma-salina-10000-spinning-541/01.jpg"
+    ],
+    "priceEstimate": "$201",
+    "sourceUrl": "https://www.triturus-fishing.com/en/rite-okuma-salina-10000-spinning-541"
+  },
+  {
+    "id": "tr-rite-okuma-salina-6000h-spinning-hight-speed-581",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Salina 6000H",
+    "title": "Okuma Salina 6000H",
+    "shortTitle": "Salina 6000H",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$190",
+    "priceValue": "190",
+    "image": "/assets/gear/triturus/rite-okuma-salina-6000h-spinning-hight-speed-581/01.jpg",
+    "alt": "Okuma Salina 6000H fishing reel",
+    "cartName": "Okuma Salina 6000H",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/rite-okuma-salina-6000h-spinning-hight-speed-581/01.jpg"
+    ],
+    "priceEstimate": "$190",
+    "sourceUrl": "https://www.triturus-fishing.com/en/rite-okuma-salina-6000h-spinning-hight-speed-581"
+  },
+  {
+    "id": "tr-rite-okuma-salina-14000-spinning-541",
+    "category": "gear",
+    "categoryLabel": "Spinning",
+    "brand": "Okuma",
+    "name": "Okuma Salina 14000",
+    "title": "Okuma Salina 14000",
+    "shortTitle": "Salina 14000",
+    "tags": [
+      "Spinning"
+    ],
+    "price": "$205",
+    "priceValue": "205",
+    "image": "/assets/gear/triturus/rite-okuma-salina-14000-spinning-541/01.jpg",
+    "alt": "Okuma Salina 14000 fishing reel",
+    "cartName": "Okuma Salina 14000",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/rite-okuma-salina-14000-spinning-541/01.jpg"
+    ],
+    "priceEstimate": "$205",
+    "sourceUrl": "https://www.triturus-fishing.com/en/rite-okuma-salina-14000-spinning-541"
+  },
+  {
+    "id": "tr-loongze-airlite-a101-mbs-mechanic-brake-711-160g-max-drag-7kg-space-grey-left-hand",
+    "category": "gear",
+    "categoryLabel": "Baitcast",
+    "brand": "Loongze",
+    "name": "Loongze Airlite A101 MBS — Space Grey (LH)",
+    "title": "Loongze Airlite A101 MBS — Space Grey (LH)",
+    "shortTitle": "Airlite A101 MBS — Space Grey (LH)",
+    "tags": [
+      "Baitcast"
+    ],
+    "price": "$266",
+    "priceValue": "266",
+    "image": "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-160g-max-drag-7kg-space-grey-left-hand/01.jpg",
+    "alt": "Loongze Airlite A101 MBS — Space Grey (LH) fishing reel",
+    "cartName": "Loongze Airlite A101 MBS — Space Grey (LH)",
+    "cartPrice": "",
+    "actionLabel": "I Want to Buy",
+    "inquiry": true,
+    "images": [
+      "/assets/gear/triturus/loongze-airlite-a101-mbs-mechanic-brake-711-160g-max-drag-7kg-space-grey-left-hand/01.jpg"
+    ],
+    "priceEstimate": "$266",
+    "sourceUrl": "https://www.triturus-fishing.com/en/loongze-airlite-a101-mbs-mechanic-brake-711-160g-max-drag-7kg-space-grey-left-hand"
+  },
+  {
     "id": "bt-23-vanquish",
     "category": "gear",
     "categoryLabel": "Spinning",
@@ -1029,8 +2754,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $299",
-    "priceValue": "299",
+    "price": "From $275",
+    "priceValue": "275",
     "image": "/assets/gear/basstokyo/23-vanquish/01.jpg",
     "alt": "23 Shimano Vanquish fishing reel",
     "cartName": "23 Shimano Vanquish",
@@ -1040,7 +2765,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-vanquish/01.jpg"
     ],
-    "priceEstimate": "from $299",
+    "priceEstimate": "from $275",
     "sourceUrl": "https://basstokyo.com/products/23-vanquish"
   },
   {
@@ -1054,8 +2779,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $452",
-    "priceValue": "452",
+    "price": "From $416",
+    "priceValue": "416",
     "image": "/assets/gear/basstokyo/stella/01.jpg",
     "alt": "22 Shimano Stella fishing reel",
     "cartName": "22 Shimano Stella",
@@ -1065,7 +2790,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/stella/01.jpg"
     ],
-    "priceEstimate": "from $452",
+    "priceEstimate": "from $416",
     "sourceUrl": "https://basstokyo.com/products/stella"
   },
   {
@@ -1079,8 +2804,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $289",
-    "priceValue": "289",
+    "price": "From $266",
+    "priceValue": "266",
     "image": "/assets/gear/basstokyo/24-twinpower/01.jpg",
     "alt": "24 Shimano Twin Power fishing reel",
     "cartName": "24 Shimano Twin Power",
@@ -1090,7 +2815,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-twinpower/01.jpg"
     ],
-    "priceEstimate": "from $289",
+    "priceEstimate": "from $266",
     "sourceUrl": "https://basstokyo.com/products/24-twinpower"
   },
   {
@@ -1104,8 +2829,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $179",
-    "priceValue": "179",
+    "price": "From $165",
+    "priceValue": "165",
     "image": "/assets/gear/basstokyo/24-vanford/01.jpg",
     "alt": "24 Shimano Vanford fishing reel",
     "cartName": "24 Shimano Vanford",
@@ -1115,7 +2840,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-vanford/01.jpg"
     ],
-    "priceEstimate": "from $179",
+    "priceEstimate": "from $165",
     "sourceUrl": "https://basstokyo.com/products/24-vanford"
   },
   {
@@ -1129,8 +2854,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $163",
-    "priceValue": "163",
+    "price": "From $150",
+    "priceValue": "150",
     "image": "/assets/gear/basstokyo/23-stradic/01.jpg",
     "alt": "23 Shimano Stradic fishing reel",
     "cartName": "23 Shimano Stradic",
@@ -1140,7 +2865,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-stradic/01.jpg"
     ],
-    "priceEstimate": "from $163",
+    "priceEstimate": "from $150",
     "sourceUrl": "https://basstokyo.com/products/23-stradic"
   },
   {
@@ -1154,8 +2879,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $328",
-    "priceValue": "328",
+    "price": "From $302",
+    "priceValue": "302",
     "image": "/assets/gear/basstokyo/25-twinpower-sw/01.jpg",
     "alt": "25 Shimano Twin Power XD fishing reel",
     "cartName": "25 Shimano Twin Power XD",
@@ -1165,7 +2890,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-twinpower-sw/01.jpg"
     ],
-    "priceEstimate": "from $328",
+    "priceEstimate": "from $302",
     "sourceUrl": "https://basstokyo.com/products/25-twinpower-sw"
   },
   {
@@ -1179,8 +2904,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $547",
-    "priceValue": "547",
+    "price": "From $503",
+    "priceValue": "503",
     "image": "/assets/gear/basstokyo/exist/01.jpg",
     "alt": "Daiwa Exist fishing reel",
     "cartName": "Daiwa Exist",
@@ -1190,7 +2915,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/exist/01.jpg"
     ],
-    "priceEstimate": "from $547",
+    "priceEstimate": "from $503",
     "sourceUrl": "https://basstokyo.com/products/exist"
   },
   {
@@ -1204,8 +2929,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $314",
-    "priceValue": "314",
+    "price": "From $289",
+    "priceValue": "289",
     "image": "/assets/gear/basstokyo/24-certate/01.jpg",
     "alt": "24 Daiwa Certate fishing reel",
     "cartName": "24 Daiwa Certate",
@@ -1215,7 +2940,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-certate/01.jpg"
     ],
-    "priceEstimate": "from $314",
+    "priceEstimate": "from $289",
     "sourceUrl": "https://basstokyo.com/products/24-certate"
   },
   {
@@ -1229,8 +2954,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $212",
-    "priceValue": "212",
+    "price": "From $195",
+    "priceValue": "195",
     "image": "/assets/gear/basstokyo/23-exsence-xr/01.jpg",
     "alt": "23 Shimano Exsence XR fishing reel",
     "cartName": "23 Shimano Exsence XR",
@@ -1240,7 +2965,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-exsence-xr/01.jpg"
     ],
-    "priceEstimate": "from $212",
+    "priceEstimate": "from $195",
     "sourceUrl": "https://basstokyo.com/products/23-exsence-xr"
   },
   {
@@ -1254,8 +2979,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $327",
-    "priceValue": "327",
+    "price": "From $301",
+    "priceValue": "301",
     "image": "/assets/gear/basstokyo/23-airity/01.jpg",
     "alt": "23 Daiwa Airity fishing reel",
     "cartName": "23 Daiwa Airity",
@@ -1265,7 +2990,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-airity/01.jpg"
     ],
-    "priceEstimate": "from $327",
+    "priceEstimate": "from $301",
     "sourceUrl": "https://basstokyo.com/products/23-airity"
   },
   {
@@ -1279,8 +3004,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $220",
-    "priceValue": "220",
+    "price": "From $202",
+    "priceValue": "202",
     "image": "/assets/gear/basstokyo/24-luvias/01.jpg",
     "alt": "24 Daiwa Luvias fishing reel",
     "cartName": "24 Daiwa Luvias",
@@ -1290,7 +3015,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-luvias/01.jpg"
     ],
-    "priceEstimate": "from $220",
+    "priceEstimate": "from $202",
     "sourceUrl": "https://basstokyo.com/products/24-luvias"
   },
   {
@@ -1304,8 +3029,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $211",
-    "priceValue": "211",
+    "price": "From $194",
+    "priceValue": "194",
     "image": "/assets/gear/basstokyo/23-cardiff-xr/01.jpg",
     "alt": "23 Shimano Cardiff XR fishing reel",
     "cartName": "23 Shimano Cardiff XR",
@@ -1315,7 +3040,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-cardiff-xr/01.jpg"
     ],
-    "priceEstimate": "from $211",
+    "priceEstimate": "from $194",
     "sourceUrl": "https://basstokyo.com/products/23-cardiff-xr"
   },
   {
@@ -1329,8 +3054,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $167",
-    "priceValue": "167",
+    "price": "From $154",
+    "priceValue": "154",
     "image": "/assets/gear/basstokyo/23-tatula/01.jpg",
     "alt": "23 Daiwa Tatula fishing reel",
     "cartName": "23 Daiwa Tatula",
@@ -1340,7 +3065,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-tatula/01.jpg"
     ],
-    "priceEstimate": "from $167",
+    "priceEstimate": "from $154",
     "sourceUrl": "https://basstokyo.com/products/23-tatula"
   },
   {
@@ -1354,8 +3079,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $114",
-    "priceValue": "114",
+    "price": "From $105",
+    "priceValue": "105",
     "image": "/assets/gear/basstokyo/nasci/01.jpg",
     "alt": "21 Shimano Nasci fishing reel",
     "cartName": "21 Shimano Nasci",
@@ -1365,7 +3090,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/nasci/01.jpg"
     ],
-    "priceEstimate": "from $114",
+    "priceEstimate": "from $105",
     "sourceUrl": "https://basstokyo.com/products/nasci"
   },
   {
@@ -1379,8 +3104,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $143",
-    "priceValue": "143",
+    "price": "From $132",
+    "priceValue": "132",
     "image": "/assets/gear/basstokyo/ultegra/01.jpg",
     "alt": "21 Shimano Ultegra fishing reel",
     "cartName": "21 Shimano Ultegra",
@@ -1390,7 +3115,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/ultegra/01.jpg"
     ],
-    "priceEstimate": "from $143",
+    "priceEstimate": "from $132",
     "sourceUrl": "https://basstokyo.com/products/ultegra"
   },
   {
@@ -1404,8 +3129,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $262",
-    "priceValue": "262",
+    "price": "From $241",
+    "priceValue": "241",
     "image": "/assets/gear/basstokyo/21-presso/01.jpg",
     "alt": "21 Daiwa Presso fishing reel",
     "cartName": "21 Daiwa Presso",
@@ -1415,7 +3140,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-presso/01.jpg"
     ],
-    "priceEstimate": "from $262",
+    "priceEstimate": "from $241",
     "sourceUrl": "https://basstokyo.com/products/21-presso"
   },
   {
@@ -1429,8 +3154,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $566",
-    "priceValue": "566",
+    "price": "From $521",
+    "priceValue": "521",
     "image": "/assets/gear/basstokyo/23-exist-sf/01.jpg",
     "alt": "23 Daiwa Exist SF fishing reel",
     "cartName": "23 Daiwa Exist SF",
@@ -1440,7 +3165,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-exist-sf/01.jpg"
     ],
-    "priceEstimate": "from $566",
+    "priceEstimate": "from $521",
     "sourceUrl": "https://basstokyo.com/products/23-exist-sf"
   },
   {
@@ -1454,8 +3179,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $382",
-    "priceValue": "382",
+    "price": "From $351",
+    "priceValue": "351",
     "image": "/assets/gear/basstokyo/26-vanquish-ce/01.jpg",
     "alt": "26 Shimano Vanquish CE fishing reel",
     "cartName": "26 Shimano Vanquish CE",
@@ -1465,7 +3190,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-vanquish-ce/01.jpg"
     ],
-    "priceEstimate": "from $382",
+    "priceEstimate": "from $351",
     "sourceUrl": "https://basstokyo.com/products/26-vanquish-ce"
   },
   {
@@ -1479,8 +3204,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $168",
-    "priceValue": "168",
+    "price": "From $155",
+    "priceValue": "155",
     "image": "/assets/gear/basstokyo/25-caldia/01.jpg",
     "alt": "25 Daiwa Caldia fishing reel",
     "cartName": "25 Daiwa Caldia",
@@ -1490,7 +3215,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-caldia/01.jpg"
     ],
-    "priceEstimate": "from $168",
+    "priceEstimate": "from $155",
     "sourceUrl": "https://basstokyo.com/products/25-caldia"
   },
   {
@@ -1504,8 +3229,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $245",
-    "priceValue": "245",
+    "price": "From $225",
+    "priceValue": "225",
     "image": "/assets/gear/basstokyo/24-luvias-st/01.jpg",
     "alt": "24 Daiwa Luvias ST fishing reel",
     "cartName": "24 Daiwa Luvias ST",
@@ -1515,7 +3240,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-luvias-st/01.jpg"
     ],
-    "priceEstimate": "from $245",
+    "priceEstimate": "from $225",
     "sourceUrl": "https://basstokyo.com/products/24-luvias-st"
   },
   {
@@ -1529,8 +3254,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $432",
-    "priceValue": "432",
+    "price": "From $397",
+    "priceValue": "397",
     "image": "/assets/gear/basstokyo/26-certate-hd/01.jpg",
     "alt": "26 Daiwa Certate HD fishing reel",
     "cartName": "26 Daiwa Certate HD",
@@ -1540,7 +3265,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-certate-hd/01.jpg"
     ],
-    "priceEstimate": "from $432",
+    "priceEstimate": "from $397",
     "sourceUrl": "https://basstokyo.com/products/26-certate-hd"
   },
   {
@@ -1554,8 +3279,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $207",
-    "priceValue": "207",
+    "price": "From $190",
+    "priceValue": "190",
     "image": "/assets/gear/basstokyo/25-complex-xr/01.jpg",
     "alt": "25 Shimano Complex XR fishing reel",
     "cartName": "25 Shimano Complex XR",
@@ -1565,7 +3290,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-complex-xr/01.jpg"
     ],
-    "priceEstimate": "from $207",
+    "priceEstimate": "from $190",
     "sourceUrl": "https://basstokyo.com/products/25-complex-xr"
   },
   {
@@ -1579,8 +3304,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $146",
-    "priceValue": "146",
+    "price": "From $134",
+    "priceValue": "134",
     "image": "/assets/gear/basstokyo/26-sephia-bb/01.jpg",
     "alt": "26 Shimano Sephia BB fishing reel",
     "cartName": "26 Shimano Sephia BB",
@@ -1590,7 +3315,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-sephia-bb/01.jpg"
     ],
-    "priceEstimate": "from $146",
+    "priceEstimate": "from $134",
     "sourceUrl": "https://basstokyo.com/products/26-sephia-bb"
   },
   {
@@ -1604,8 +3329,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $342",
-    "priceValue": "342",
+    "price": "From $315",
+    "priceValue": "315",
     "image": "/assets/gear/basstokyo/23-airity-st/01.jpg",
     "alt": "23 Daiwa Airity ST fishing reel",
     "cartName": "23 Daiwa Airity ST",
@@ -1615,7 +3340,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-airity-st/01.jpg"
     ],
-    "priceEstimate": "from $342",
+    "priceEstimate": "from $315",
     "sourceUrl": "https://basstokyo.com/products/23-airity-st"
   },
   {
@@ -1629,8 +3354,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $146",
-    "priceValue": "146",
+    "price": "From $134",
+    "priceValue": "134",
     "image": "/assets/gear/basstokyo/25-iprimi/01.jpg",
     "alt": "25 Daiwa Iprimi fishing reel",
     "cartName": "25 Daiwa Iprimi",
@@ -1640,7 +3365,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-iprimi/01.jpg"
     ],
-    "priceEstimate": "from $146",
+    "priceEstimate": "from $134",
     "sourceUrl": "https://basstokyo.com/products/25-iprimi"
   },
   {
@@ -1654,8 +3379,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $126",
-    "priceValue": "126",
+    "price": "From $116",
+    "priceValue": "116",
     "image": "/assets/gear/basstokyo/26-freams/01.jpg",
     "alt": "26 Daiwa Freams fishing reel",
     "cartName": "26 Daiwa Freams",
@@ -1665,7 +3390,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-freams/01.jpg"
     ],
-    "priceEstimate": "from $126",
+    "priceEstimate": "from $116",
     "sourceUrl": "https://basstokyo.com/products/26-freams"
   },
   {
@@ -1679,8 +3404,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $212",
-    "priceValue": "212",
+    "price": "From $195",
+    "priceValue": "195",
     "image": "/assets/gear/basstokyo/25-sephia-xr/01.jpg",
     "alt": "25 Shimano Sephia XR fishing reel",
     "cartName": "25 Shimano Sephia XR",
@@ -1690,7 +3415,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-sephia-xr/01.jpg"
     ],
-    "priceEstimate": "from $212",
+    "priceEstimate": "from $195",
     "sourceUrl": "https://basstokyo.com/products/25-sephia-xr"
   },
   {
@@ -1704,8 +3429,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $139",
-    "priceValue": "139",
+    "price": "From $128",
+    "priceValue": "128",
     "image": "/assets/gear/basstokyo/26-soare-bb/01.jpg",
     "alt": "26 Shimano Soare BB fishing reel",
     "cartName": "26 Shimano Soare BB",
@@ -1715,7 +3440,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-soare-bb/01.jpg"
     ],
-    "priceEstimate": "from $139",
+    "priceEstimate": "from $128",
     "sourceUrl": "https://basstokyo.com/products/26-soare-bb"
   },
   {
@@ -1729,8 +3454,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $212",
-    "priceValue": "212",
+    "price": "From $195",
+    "priceValue": "195",
     "image": "/assets/gear/basstokyo/25-soare-xr/01.jpg",
     "alt": "25 Shimano Soare XR fishing reel",
     "cartName": "25 Shimano Soare XR",
@@ -1740,7 +3465,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-soare-xr/01.jpg"
     ],
-    "priceEstimate": "from $212",
+    "priceEstimate": "from $195",
     "sourceUrl": "https://basstokyo.com/products/25-soare-xr"
   },
   {
@@ -1754,8 +3479,8 @@ export default [
     "tags": [
       "Spinning"
     ],
-    "price": "From $425",
-    "priceValue": "425",
+    "price": "From $391",
+    "priceValue": "391",
     "image": "/assets/gear/basstokyo/25-exsence/01.jpg",
     "alt": "25 Shimano Exsence fishing reel",
     "cartName": "25 Shimano Exsence",
@@ -1765,7 +3490,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-exsence/01.jpg"
     ],
-    "priceEstimate": "from $425",
+    "priceEstimate": "from $391",
     "sourceUrl": "https://basstokyo.com/products/25-exsence"
   },
   {
@@ -1780,8 +3505,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $343",
-    "priceValue": "343",
+    "price": "From $316",
+    "priceValue": "316",
     "image": "/assets/gear/basstokyo/21-twinpower-sw/01.jpg",
     "alt": "21 Shimano Twin Power SW fishing reel",
     "cartName": "21 Shimano Twin Power SW",
@@ -1791,7 +3516,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-twinpower-sw/01.jpg"
     ],
-    "priceEstimate": "from $343",
+    "priceEstimate": "from $316",
     "sourceUrl": "https://basstokyo.com/products/21-twinpower-sw"
   },
   {
@@ -1806,8 +3531,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $199",
-    "priceValue": "199",
+    "price": "From $183",
+    "priceValue": "183",
     "image": "/assets/gear/basstokyo/24-stradic-sw/01.jpg",
     "alt": "24 Shimano Stradic SW fishing reel",
     "cartName": "24 Shimano Stradic SW",
@@ -1817,7 +3542,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-stradic-sw/01.jpg"
     ],
-    "priceEstimate": "from $199",
+    "priceEstimate": "from $183",
     "sourceUrl": "https://basstokyo.com/products/24-stradic-sw"
   },
   {
@@ -1832,8 +3557,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $134",
-    "priceValue": "134",
+    "price": "From $123",
+    "priceValue": "123",
     "image": "/assets/gear/basstokyo/23-bg-sw/01.jpg",
     "alt": "23 Daiwa BG SW fishing reel",
     "cartName": "23 Daiwa BG SW",
@@ -1843,7 +3568,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-bg-sw/01.jpg"
     ],
-    "priceEstimate": "from $134",
+    "priceEstimate": "from $123",
     "sourceUrl": "https://basstokyo.com/products/23-bg-sw"
   },
   {
@@ -1858,8 +3583,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $549",
-    "priceValue": "549",
+    "price": "From $505",
+    "priceValue": "505",
     "image": "/assets/gear/basstokyo/23-saltiga/01.jpg",
     "alt": "23 Daiwa Saltiga fishing reel",
     "cartName": "23 Daiwa Saltiga",
@@ -1869,7 +3594,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-saltiga/01.jpg"
     ],
-    "priceEstimate": "from $549",
+    "priceEstimate": "from $505",
     "sourceUrl": "https://basstokyo.com/products/23-saltiga"
   },
   {
@@ -1884,8 +3609,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "$274",
-    "priceValue": "274",
+    "price": "$252",
+    "priceValue": "252",
     "image": "/assets/gear/basstokyo/20-stradic-sw/01.jpg",
     "alt": "20 Shimano Stradic SW fishing reel",
     "cartName": "20 Shimano Stradic SW",
@@ -1895,7 +3620,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-stradic-sw/01.jpg"
     ],
-    "priceEstimate": "$274",
+    "priceEstimate": "$252",
     "sourceUrl": "https://basstokyo.com/products/20-stradic-sw"
   },
   {
@@ -1910,8 +3635,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $371",
-    "priceValue": "371",
+    "price": "From $341",
+    "priceValue": "341",
     "image": "/assets/gear/basstokyo/24-certate-sw/01.jpg",
     "alt": "24 Daiwa Certate SW fishing reel",
     "cartName": "24 Daiwa Certate SW",
@@ -1921,7 +3646,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-certate-sw/01.jpg"
     ],
-    "priceEstimate": "from $371",
+    "priceEstimate": "from $341",
     "sourceUrl": "https://basstokyo.com/products/24-certate-sw"
   },
   {
@@ -1936,8 +3661,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $139",
-    "priceValue": "139",
+    "price": "From $128",
+    "priceValue": "128",
     "image": "/assets/gear/basstokyo/24-exsence-bb/01.jpg",
     "alt": "24 Shimano Exsence BB fishing reel",
     "cartName": "24 Shimano Exsence BB",
@@ -1947,7 +3672,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-exsence-bb/01.jpg"
     ],
-    "priceEstimate": "from $139",
+    "priceEstimate": "from $128",
     "sourceUrl": "https://basstokyo.com/products/24-exsence-bb"
   },
   {
@@ -1962,8 +3687,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $131",
-    "priceValue": "131",
+    "price": "From $121",
+    "priceValue": "121",
     "image": "/assets/gear/basstokyo/21-spheros-sw/01.jpg",
     "alt": "21 Shimano Spheros SW fishing reel",
     "cartName": "21 Shimano Spheros SW",
@@ -1973,7 +3698,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-spheros-sw/01.jpg"
     ],
-    "priceEstimate": "from $131",
+    "priceEstimate": "from $121",
     "sourceUrl": "https://basstokyo.com/products/21-spheros-sw"
   },
   {
@@ -1988,8 +3713,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $197",
-    "priceValue": "197",
+    "price": "From $181",
+    "priceValue": "181",
     "image": "/assets/gear/basstokyo/22-caldia-sw/01.jpg",
     "alt": "22 Daiwa Caldia SW fishing reel",
     "cartName": "22 Daiwa Caldia SW",
@@ -1999,7 +3724,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-caldia-sw/01.jpg"
     ],
-    "priceEstimate": "from $197",
+    "priceEstimate": "from $181",
     "sourceUrl": "https://basstokyo.com/products/22-caldia-sw"
   },
   {
@@ -2014,8 +3739,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $648",
-    "priceValue": "648",
+    "price": "From $596",
+    "priceValue": "596",
     "image": "/assets/gear/basstokyo/25-stella-sw/01.jpg",
     "alt": "25 Shimano Stella SW fishing reel",
     "cartName": "25 Shimano Stella SW",
@@ -2025,7 +3750,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-stella-sw/01.jpg"
     ],
-    "priceEstimate": "from $648",
+    "priceEstimate": "from $596",
     "sourceUrl": "https://basstokyo.com/products/25-stella-sw"
   },
   {
@@ -2040,8 +3765,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $136",
-    "priceValue": "136",
+    "price": "From $125",
+    "priceValue": "125",
     "image": "/assets/gear/basstokyo/24-emeraldas-x/01.jpg",
     "alt": "24 Daiwa Emeraldas X fishing reel",
     "cartName": "24 Daiwa Emeraldas X",
@@ -2051,7 +3776,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-emeraldas-x/01.jpg"
     ],
-    "priceEstimate": "from $136",
+    "priceEstimate": "from $125",
     "sourceUrl": "https://basstokyo.com/products/24-emeraldas-x"
   },
   {
@@ -2066,8 +3791,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $129",
-    "priceValue": "129",
+    "price": "From $119",
+    "priceValue": "119",
     "image": "/assets/gear/basstokyo/19-spheros-sw/01.jpg",
     "alt": "19 Shimano Spheros SW fishing reel",
     "cartName": "19 Shimano Spheros SW",
@@ -2077,7 +3802,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-spheros-sw/01.jpg"
     ],
-    "priceEstimate": "from $129",
+    "priceEstimate": "from $119",
     "sourceUrl": "https://basstokyo.com/products/19-spheros-sw"
   },
   {
@@ -2092,8 +3817,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $141",
-    "priceValue": "141",
+    "price": "From $130",
+    "priceValue": "130",
     "image": "/assets/gear/basstokyo/23-lexa/01.jpg",
     "alt": "23 Daiwa Lexa fishing reel",
     "cartName": "23 Daiwa Lexa",
@@ -2103,7 +3828,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-lexa/01.jpg"
     ],
-    "priceEstimate": "from $141",
+    "priceEstimate": "from $130",
     "sourceUrl": "https://basstokyo.com/products/23-lexa"
   },
   {
@@ -2118,8 +3843,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $172",
-    "priceValue": "172",
+    "price": "From $158",
+    "priceValue": "158",
     "image": "/assets/gear/basstokyo/23-gekkabijin/01.jpg",
     "alt": "23 Daiwa Gekkabijin fishing reel",
     "cartName": "23 Daiwa Gekkabijin",
@@ -2129,7 +3854,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-gekkabijin/01.jpg"
     ],
-    "priceEstimate": "from $172",
+    "priceEstimate": "from $158",
     "sourceUrl": "https://basstokyo.com/products/23-gekkabijin"
   },
   {
@@ -2144,8 +3869,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $189",
-    "priceValue": "189",
+    "price": "From $174",
+    "priceValue": "174",
     "image": "/assets/gear/basstokyo/23-emeraldas-rx/01.jpg",
     "alt": "23 Daiwa Emeraldas RX fishing reel",
     "cartName": "23 Daiwa Emeraldas RX",
@@ -2155,7 +3880,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-emeraldas-rx/01.jpg"
     ],
-    "priceEstimate": "from $189",
+    "priceEstimate": "from $174",
     "sourceUrl": "https://basstokyo.com/products/23-emeraldas-rx"
   },
   {
@@ -2170,8 +3895,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $806",
-    "priceValue": "806",
+    "price": "From $742",
+    "priceValue": "742",
     "image": "/assets/gear/basstokyo/25-saltiga/01.jpg",
     "alt": "25 Daiwa Saltiga fishing reel",
     "cartName": "25 Daiwa Saltiga",
@@ -2181,7 +3906,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-saltiga/01.jpg"
     ],
-    "priceEstimate": "from $806",
+    "priceEstimate": "from $742",
     "sourceUrl": "https://basstokyo.com/products/25-saltiga"
   },
   {
@@ -2196,8 +3921,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $512",
-    "priceValue": "512",
+    "price": "From $471",
+    "priceValue": "471",
     "image": "/assets/gear/basstokyo/26-certate-sw/01.jpg",
     "alt": "26 Daiwa Certate SW fishing reel",
     "cartName": "26 Daiwa Certate SW",
@@ -2207,7 +3932,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-certate-sw/01.jpg"
     ],
-    "priceEstimate": "from $512",
+    "priceEstimate": "from $471",
     "sourceUrl": "https://basstokyo.com/products/26-certate-sw"
   },
   {
@@ -2222,8 +3947,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $296",
-    "priceValue": "296",
+    "price": "From $272",
+    "priceValue": "272",
     "image": "/assets/gear/basstokyo/25-emeraldas-air/01.jpg",
     "alt": "25 Daiwa Emeraldas AIR fishing reel",
     "cartName": "25 Daiwa Emeraldas AIR",
@@ -2233,7 +3958,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-emeraldas-air/01.jpg"
     ],
-    "priceEstimate": "from $296",
+    "priceEstimate": "from $272",
     "sourceUrl": "https://basstokyo.com/products/25-emeraldas-air"
   },
   {
@@ -2248,8 +3973,8 @@ export default [
       "Spinning",
       "Saltwater"
     ],
-    "price": "From $167",
-    "priceValue": "167",
+    "price": "From $154",
+    "priceValue": "154",
     "image": "/assets/gear/basstokyo/23-sephia-ss/01.jpg",
     "alt": "23 Shimano Sephia SS fishing reel",
     "cartName": "23 Shimano Sephia SS",
@@ -2259,7 +3984,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-sephia-ss/01.jpg"
     ],
-    "priceEstimate": "from $167",
+    "priceEstimate": "from $154",
     "sourceUrl": "https://basstokyo.com/products/23-sephia-ss"
   },
   {
@@ -2274,8 +3999,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $178",
-    "priceValue": "178",
+    "price": "From $164",
+    "priceValue": "164",
     "image": "/assets/gear/basstokyo/23-bb-x-larissa/01.jpg",
     "alt": "23 Shimano BB-X Larissa fishing reel",
     "cartName": "23 Shimano BB-X Larissa",
@@ -2285,7 +4010,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-bb-x-larissa/01.jpg"
     ],
-    "priceEstimate": "from $178",
+    "priceEstimate": "from $164",
     "sourceUrl": "https://basstokyo.com/products/23-bb-x-larissa"
   },
   {
@@ -2300,8 +4025,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $303",
-    "priceValue": "303",
+    "price": "From $279",
+    "priceValue": "279",
     "image": "/assets/gear/basstokyo/22-bb-x-hyper-force/01.jpg",
     "alt": "22 Shimano BB-X Hyper Force fishing reel",
     "cartName": "22 Shimano BB-X Hyper Force",
@@ -2311,7 +4036,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-bb-x-hyper-force/01.jpg"
     ],
-    "priceEstimate": "from $303",
+    "priceEstimate": "from $279",
     "sourceUrl": "https://basstokyo.com/products/22-bb-x-hyper-force"
   },
   {
@@ -2326,8 +4051,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $614",
-    "priceValue": "614",
+    "price": "From $565",
+    "priceValue": "565",
     "image": "/assets/gear/basstokyo/24-bb-x-technium-fire-blood/01.jpg",
     "alt": "24 Shimano BB-X Technium Fire Blood fishing reel",
     "cartName": "24 Shimano BB-X Technium Fire Blood",
@@ -2337,7 +4062,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-bb-x-technium-fire-blood/01.jpg"
     ],
-    "priceEstimate": "from $614",
+    "priceEstimate": "from $565",
     "sourceUrl": "https://basstokyo.com/products/24-bb-x-technium-fire-blood"
   },
   {
@@ -2352,8 +4077,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $224",
-    "priceValue": "224",
+    "price": "From $206",
+    "priceValue": "206",
     "image": "/assets/gear/basstokyo/20-bb-x-hyper-force/01.jpg",
     "alt": "20 Shimano BB-X Hyper Force fishing reel",
     "cartName": "20 Shimano BB-X Hyper Force",
@@ -2363,7 +4088,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-bb-x-hyper-force/01.jpg"
     ],
-    "priceEstimate": "from $224",
+    "priceEstimate": "from $206",
     "sourceUrl": "https://basstokyo.com/products/20-bb-x-hyper-force"
   },
   {
@@ -2378,8 +4103,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $192",
-    "priceValue": "192",
+    "price": "From $177",
+    "priceValue": "177",
     "image": "/assets/gear/basstokyo/23-cygnus/01.jpg",
     "alt": "23 Daiwa Cygnus fishing reel",
     "cartName": "23 Daiwa Cygnus",
@@ -2389,7 +4114,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-cygnus/01.jpg"
     ],
-    "priceEstimate": "from $192",
+    "priceEstimate": "from $177",
     "sourceUrl": "https://basstokyo.com/products/23-cygnus"
   },
   {
@@ -2404,8 +4129,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $517",
-    "priceValue": "517",
+    "price": "From $476",
+    "priceValue": "476",
     "image": "/assets/gear/basstokyo/21-bb-x-technium/01.jpg",
     "alt": "21 Shimano BB-X Technium fishing reel",
     "cartName": "21 Shimano BB-X Technium",
@@ -2415,7 +4140,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-bb-x-technium/01.jpg"
     ],
-    "priceEstimate": "from $517",
+    "priceEstimate": "from $476",
     "sourceUrl": "https://basstokyo.com/products/21-bb-x-technium"
   },
   {
@@ -2430,8 +4155,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $243",
-    "priceValue": "243",
+    "price": "From $224",
+    "priceValue": "224",
     "image": "/assets/gear/basstokyo/23-laxus/01.jpg",
     "alt": "23 Daiwa Laxus fishing reel",
     "cartName": "23 Daiwa Laxus",
@@ -2441,7 +4166,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-laxus/01.jpg"
     ],
-    "priceEstimate": "from $243",
+    "priceEstimate": "from $224",
     "sourceUrl": "https://basstokyo.com/products/23-laxus"
   },
   {
@@ -2456,8 +4181,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $350",
-    "priceValue": "350",
+    "price": "From $322",
+    "priceValue": "322",
     "image": "/assets/gear/basstokyo/20-impult-lbd/01.jpg",
     "alt": "20 Daiwa Impult LBD fishing reel",
     "cartName": "20 Daiwa Impult LBD",
@@ -2467,7 +4192,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-impult-lbd/01.jpg"
     ],
-    "priceEstimate": "from $350",
+    "priceEstimate": "from $322",
     "sourceUrl": "https://basstokyo.com/products/20-impult-lbd"
   },
   {
@@ -2482,8 +4207,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "$371",
-    "priceValue": "371",
+    "price": "$341",
+    "priceValue": "341",
     "image": "/assets/gear/basstokyo/21-ginro-lbqd/01.jpg",
     "alt": "21 Daiwa Ginro LBQD fishing reel",
     "cartName": "21 Daiwa Ginro LBQD",
@@ -2493,7 +4218,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-ginro-lbqd/01.jpg"
     ],
-    "priceEstimate": "$371",
+    "priceEstimate": "$341",
     "sourceUrl": "https://basstokyo.com/products/21-ginro-lbqd"
   },
   {
@@ -2508,8 +4233,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $529",
-    "priceValue": "529",
+    "price": "From $487",
+    "priceValue": "487",
     "image": "/assets/gear/basstokyo/22-tournament-iso-lbd/01.jpg",
     "alt": "22 Daiwa Tournament ISO LBD fishing reel",
     "cartName": "22 Daiwa Tournament ISO LBD",
@@ -2519,7 +4244,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-tournament-iso-lbd/01.jpg"
     ],
-    "priceEstimate": "from $529",
+    "priceEstimate": "from $487",
     "sourceUrl": "https://basstokyo.com/products/22-tournament-iso-lbd"
   },
   {
@@ -2534,8 +4259,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $229",
-    "priceValue": "229",
+    "price": "From $211",
+    "priceValue": "211",
     "image": "/assets/gear/basstokyo/23-bb-x-despina/01.jpg",
     "alt": "23 Shimano BB-X Despina fishing reel",
     "cartName": "23 Shimano BB-X Despina",
@@ -2545,7 +4270,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-bb-x-despina/01.jpg"
     ],
-    "priceEstimate": "from $229",
+    "priceEstimate": "from $211",
     "sourceUrl": "https://basstokyo.com/products/23-bb-x-despina"
   },
   {
@@ -2560,8 +4285,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "$286",
-    "priceValue": "286",
+    "price": "$263",
+    "priceValue": "263",
     "image": "/assets/gear/basstokyo/22-bb-x-rinkai-sp/01.jpg",
     "alt": "22 Shimano BB-X Rinkai SP fishing reel",
     "cartName": "22 Shimano BB-X Rinkai SP",
@@ -2571,7 +4296,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-bb-x-rinkai-sp/01.jpg"
     ],
-    "priceEstimate": "$286",
+    "priceEstimate": "$263",
     "sourceUrl": "https://basstokyo.com/products/22-bb-x-rinkai-sp"
   },
   {
@@ -2586,8 +4311,8 @@ export default [
       "Spinning",
       "Lever Brake"
     ],
-    "price": "From $297",
-    "priceValue": "297",
+    "price": "From $273",
+    "priceValue": "273",
     "image": "/assets/gear/basstokyo/23-hyper-force-lb/01.jpg",
     "alt": "23 Shimano Hyper Force LB fishing reel",
     "cartName": "23 Shimano Hyper Force LB",
@@ -2597,7 +4322,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-hyper-force-lb/01.jpg"
     ],
-    "priceEstimate": "from $297",
+    "priceEstimate": "from $273",
     "sourceUrl": "https://basstokyo.com/products/23-hyper-force-lb"
   },
   {
@@ -2612,8 +4337,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $330",
-    "priceValue": "330",
+    "price": "From $304",
+    "priceValue": "304",
     "image": "/assets/gear/basstokyo/23-power-aero-td/01.jpg",
     "alt": "23 Shimano Power Aero TD fishing reel",
     "cartName": "23 Shimano Power Aero TD",
@@ -2623,7 +4348,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-power-aero-td/01.jpg"
     ],
-    "priceEstimate": "from $330",
+    "priceEstimate": "from $304",
     "sourceUrl": "https://basstokyo.com/products/23-power-aero-td"
   },
   {
@@ -2638,8 +4363,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $202",
-    "priceValue": "202",
+    "price": "From $186",
+    "priceValue": "186",
     "image": "/assets/gear/basstokyo/14-bullseye/01.jpg",
     "alt": "14 Shimano Bullseye fishing reel",
     "cartName": "14 Shimano Bullseye",
@@ -2649,7 +4374,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/14-bullseye/01.jpg"
     ],
-    "priceEstimate": "from $202",
+    "priceEstimate": "from $186",
     "sourceUrl": "https://basstokyo.com/products/14-bullseye"
   },
   {
@@ -2664,8 +4389,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $406",
-    "priceValue": "406",
+    "price": "From $374",
+    "priceValue": "374",
     "image": "/assets/gear/basstokyo/21-surf-basia-45/01.jpg",
     "alt": "21 Daiwa Surf Basia 45 fishing reel",
     "cartName": "21 Daiwa Surf Basia 45",
@@ -2675,7 +4400,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-surf-basia-45/01.jpg"
     ],
-    "priceEstimate": "from $406",
+    "priceEstimate": "from $374",
     "sourceUrl": "https://basstokyo.com/products/21-surf-basia-45"
   },
   {
@@ -2690,8 +4415,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $581",
-    "priceValue": "581",
+    "price": "From $535",
+    "priceValue": "535",
     "image": "/assets/gear/basstokyo/22-kisu-special-45/01.jpg",
     "alt": "22 Shimano Kisu Special 45 fishing reel",
     "cartName": "22 Shimano Kisu Special 45",
@@ -2701,7 +4426,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-kisu-special-45/01.jpg"
     ],
-    "priceEstimate": "from $581",
+    "priceEstimate": "from $535",
     "sourceUrl": "https://basstokyo.com/products/22-kisu-special-45"
   },
   {
@@ -2716,8 +4441,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $221",
-    "priceValue": "221",
+    "price": "From $203",
+    "priceValue": "203",
     "image": "/assets/gear/basstokyo/23-longbeam-35/01.jpg",
     "alt": "23 Daiwa Longbeam 35 fishing reel",
     "cartName": "23 Daiwa Longbeam 35",
@@ -2727,7 +4452,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-longbeam-35/01.jpg"
     ],
-    "priceEstimate": "from $221",
+    "priceEstimate": "from $203",
     "sourceUrl": "https://basstokyo.com/products/23-longbeam-35"
   },
   {
@@ -2742,8 +4467,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $308",
-    "priceValue": "308",
+    "price": "From $283",
+    "priceValue": "283",
     "image": "/assets/gear/basstokyo/24-fliegen/01.jpg",
     "alt": "24 Shimano Fliegen fishing reel",
     "cartName": "24 Shimano Fliegen",
@@ -2753,7 +4478,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-fliegen/01.jpg"
     ],
-    "priceEstimate": "from $308",
+    "priceEstimate": "from $283",
     "sourceUrl": "https://basstokyo.com/products/24-fliegen"
   },
   {
@@ -2768,8 +4493,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $218",
-    "priceValue": "218",
+    "price": "From $201",
+    "priceValue": "201",
     "image": "/assets/gear/basstokyo/25-surf-leader/01.jpg",
     "alt": "25 Shimano Surf Leader fishing reel",
     "cartName": "25 Shimano Surf Leader",
@@ -2779,7 +4504,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-surf-leader/01.jpg"
     ],
-    "priceEstimate": "from $218",
+    "priceEstimate": "from $201",
     "sourceUrl": "https://basstokyo.com/products/25-surf-leader"
   },
   {
@@ -2794,8 +4519,8 @@ export default [
       "Spinning",
       "Surfcasting"
     ],
-    "price": "From $262",
-    "priceValue": "262",
+    "price": "From $241",
+    "priceValue": "241",
     "image": "/assets/gear/basstokyo/19-castizm-25/01.jpg",
     "alt": "19 Daiwa Castizm 25 fishing reel",
     "cartName": "19 Daiwa Castizm 25",
@@ -2805,7 +4530,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-castizm-25/01.jpg"
     ],
-    "priceEstimate": "from $262",
+    "priceEstimate": "from $241",
     "sourceUrl": "https://basstokyo.com/products/19-castizm-25"
   },
   {
@@ -2820,8 +4545,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $325",
-    "priceValue": "325",
+    "price": "From $299",
+    "priceValue": "299",
     "image": "/assets/gear/basstokyo/23-calcutta-conquest-bfs/01.jpg",
     "alt": "23 Shimano Calcutta Conquest BFS fishing reel",
     "cartName": "23 Shimano Calcutta Conquest BFS",
@@ -2831,7 +4556,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-calcutta-conquest-bfs/01.jpg"
     ],
-    "priceEstimate": "from $325",
+    "priceEstimate": "from $299",
     "sourceUrl": "https://basstokyo.com/products/23-calcutta-conquest-bfs"
   },
   {
@@ -2846,8 +4571,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $212",
-    "priceValue": "212",
+    "price": "From $195",
+    "priceValue": "195",
     "image": "/assets/gear/basstokyo/scorpion-dc/01.jpg",
     "alt": "21 Shimano Scorpion DC fishing reel",
     "cartName": "21 Shimano Scorpion DC",
@@ -2857,7 +4582,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/scorpion-dc/01.jpg"
     ],
-    "priceEstimate": "from $212",
+    "priceEstimate": "from $195",
     "sourceUrl": "https://basstokyo.com/products/scorpion-dc"
   },
   {
@@ -2872,8 +4597,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $442",
-    "priceValue": "442",
+    "price": "From $407",
+    "priceValue": "407",
     "image": "/assets/gear/basstokyo/23-antares-dc-md/01.jpg",
     "alt": "23 Shimano Antares DC MD fishing reel",
     "cartName": "23 Shimano Antares DC MD",
@@ -2883,7 +4608,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-antares-dc-md/01.jpg"
     ],
-    "priceEstimate": "from $442",
+    "priceEstimate": "from $407",
     "sourceUrl": "https://basstokyo.com/products/23-antares-dc-md"
   },
   {
@@ -2898,8 +4623,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $296",
-    "priceValue": "296",
+    "price": "From $272",
+    "priceValue": "272",
     "image": "/assets/gear/basstokyo/23-calcutta-conquest-md/01.jpg",
     "alt": "23 Shimano Calcutta Conquest MD fishing reel",
     "cartName": "23 Shimano Calcutta Conquest MD",
@@ -2909,7 +4634,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-calcutta-conquest-md/01.jpg"
     ],
-    "priceEstimate": "from $296",
+    "priceEstimate": "from $272",
     "sourceUrl": "https://basstokyo.com/products/23-calcutta-conquest-md"
   },
   {
@@ -2924,8 +4649,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $149",
-    "priceValue": "149",
+    "price": "From $137",
+    "priceValue": "137",
     "image": "/assets/gear/basstokyo/slx-dc-xt/01.jpg",
     "alt": "22 Shimano SLX DC XT fishing reel",
     "cartName": "22 Shimano SLX DC XT",
@@ -2935,7 +4660,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/slx-dc-xt/01.jpg"
     ],
-    "priceEstimate": "from $149",
+    "priceEstimate": "from $137",
     "sourceUrl": "https://basstokyo.com/products/slx-dc-xt"
   },
   {
@@ -2950,8 +4675,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $226",
-    "priceValue": "226",
+    "price": "From $208",
+    "priceValue": "208",
     "image": "/assets/gear/basstokyo/bantam/01.jpg",
     "alt": "22 Shimano Bantam fishing reel",
     "cartName": "22 Shimano Bantam",
@@ -2961,7 +4686,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/bantam/01.jpg"
     ],
-    "priceEstimate": "from $226",
+    "priceEstimate": "from $208",
     "sourceUrl": "https://basstokyo.com/products/bantam"
   },
   {
@@ -2976,8 +4701,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $312",
-    "priceValue": "312",
+    "price": "From $287",
+    "priceValue": "287",
     "image": "/assets/gear/basstokyo/calcutta-conquest-200/01.jpg",
     "alt": "21 Shimano Calcutta Conquest 200 fishing reel",
     "cartName": "21 Shimano Calcutta Conquest 200",
@@ -2987,7 +4712,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/calcutta-conquest-200/01.jpg"
     ],
-    "priceEstimate": "from $312",
+    "priceEstimate": "from $287",
     "sourceUrl": "https://basstokyo.com/products/calcutta-conquest-200"
   },
   {
@@ -3002,8 +4727,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $202",
-    "priceValue": "202",
+    "price": "From $186",
+    "priceValue": "186",
     "image": "/assets/gear/basstokyo/metanium/01.jpg",
     "alt": "20 Shimano Metanium fishing reel",
     "cartName": "20 Shimano Metanium",
@@ -3013,7 +4738,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/metanium/01.jpg"
     ],
-    "priceEstimate": "from $202",
+    "priceEstimate": "from $186",
     "sourceUrl": "https://basstokyo.com/products/metanium"
   },
   {
@@ -3028,8 +4753,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $290",
-    "priceValue": "290",
+    "price": "From $267",
+    "priceValue": "267",
     "image": "/assets/gear/basstokyo/24-metanium-dc/01.jpg",
     "alt": "24 Shimano Metanium DC fishing reel",
     "cartName": "24 Shimano Metanium DC",
@@ -3039,7 +4764,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-metanium-dc/01.jpg"
     ],
-    "priceEstimate": "from $290",
+    "priceEstimate": "from $267",
     "sourceUrl": "https://basstokyo.com/products/24-metanium-dc"
   },
   {
@@ -3054,8 +4779,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $204",
-    "priceValue": "204",
+    "price": "From $188",
+    "priceValue": "188",
     "image": "/assets/gear/basstokyo/22-curado-dc/01.jpg",
     "alt": "22 Shimano Curado DC fishing reel",
     "cartName": "22 Shimano Curado DC",
@@ -3065,7 +4790,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-curado-dc/01.jpg"
     ],
-    "priceEstimate": "from $204",
+    "priceEstimate": "from $188",
     "sourceUrl": "https://basstokyo.com/products/22-curado-dc"
   },
   {
@@ -3080,8 +4805,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $257",
-    "priceValue": "257",
+    "price": "From $236",
+    "priceValue": "236",
     "image": "/assets/gear/basstokyo/aldebaran-bfs/01.jpg",
     "alt": "22 Shimano Aldebaran BFS fishing reel",
     "cartName": "22 Shimano Aldebaran BFS",
@@ -3091,7 +4816,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/aldebaran-bfs/01.jpg"
     ],
-    "priceEstimate": "from $257",
+    "priceEstimate": "from $236",
     "sourceUrl": "https://basstokyo.com/products/aldebaran-bfs"
   },
   {
@@ -3106,8 +4831,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $270",
-    "priceValue": "270",
+    "price": "From $248",
+    "priceValue": "248",
     "image": "/assets/gear/basstokyo/20-calcutta-conquest-dc/01.jpg",
     "alt": "20 Shimano Calcutta Conquest DC fishing reel",
     "cartName": "20 Shimano Calcutta Conquest DC",
@@ -3117,7 +4842,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-calcutta-conquest-dc/01.jpg"
     ],
-    "priceEstimate": "from $270",
+    "priceEstimate": "from $248",
     "sourceUrl": "https://basstokyo.com/products/20-calcutta-conquest-dc"
   },
   {
@@ -3132,8 +4857,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $326",
-    "priceValue": "326",
+    "price": "From $300",
+    "priceValue": "300",
     "image": "/assets/gear/basstokyo/24-calcutta-conquest-shallow-ed/01.jpg",
     "alt": "24 Shimano Calcutta Conquest Shallow ED fishing reel",
     "cartName": "24 Shimano Calcutta Conquest Shallow ED",
@@ -3143,7 +4868,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-calcutta-conquest-shallow-ed/01.jpg"
     ],
-    "priceEstimate": "from $326",
+    "priceEstimate": "from $300",
     "sourceUrl": "https://basstokyo.com/products/24-calcutta-conquest-shallow-ed"
   },
   {
@@ -3158,8 +4883,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $243",
-    "priceValue": "243",
+    "price": "From $224",
+    "priceValue": "224",
     "image": "/assets/gear/basstokyo/zillion-sv-tw/01.jpg",
     "alt": "21 Daiwa Zillion SV TW fishing reel",
     "cartName": "21 Daiwa Zillion SV TW",
@@ -3169,7 +4894,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/zillion-sv-tw/01.jpg"
     ],
-    "priceEstimate": "from $243",
+    "priceEstimate": "from $224",
     "sourceUrl": "https://basstokyo.com/products/zillion-sv-tw"
   },
   {
@@ -3184,8 +4909,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $215",
-    "priceValue": "215",
+    "price": "From $198",
+    "priceValue": "198",
     "image": "/assets/gear/basstokyo/20-exsence-dc-ss/01.jpg",
     "alt": "20 Shimano Exsence DC SS fishing reel",
     "cartName": "20 Shimano Exsence DC SS",
@@ -3195,7 +4920,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-exsence-dc-ss/01.jpg"
     ],
-    "priceEstimate": "from $215",
+    "priceEstimate": "from $198",
     "sourceUrl": "https://basstokyo.com/products/20-exsence-dc-ss"
   },
   {
@@ -3210,8 +4935,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $173",
-    "priceValue": "173",
+    "price": "From $159",
+    "priceValue": "159",
     "image": "/assets/gear/basstokyo/24-scorpion-md-200/01.jpg",
     "alt": "24 Shimano Scorpion MD 200 fishing reel",
     "cartName": "24 Shimano Scorpion MD 200",
@@ -3221,7 +4946,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-scorpion-md-200/01.jpg"
     ],
-    "priceEstimate": "from $173",
+    "priceEstimate": "from $159",
     "sourceUrl": "https://basstokyo.com/products/24-scorpion-md-200"
   },
   {
@@ -3236,8 +4961,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $415",
-    "priceValue": "415",
+    "price": "From $382",
+    "priceValue": "382",
     "image": "/assets/gear/basstokyo/antares-dc/01.jpg",
     "alt": "21 Shimano Antares DC fishing reel",
     "cartName": "21 Shimano Antares DC",
@@ -3247,7 +4972,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/antares-dc/01.jpg"
     ],
-    "priceEstimate": "from $415",
+    "priceEstimate": "from $382",
     "sourceUrl": "https://basstokyo.com/products/antares-dc"
   },
   {
@@ -3262,8 +4987,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $328",
-    "priceValue": "328",
+    "price": "From $302",
+    "priceValue": "302",
     "image": "/assets/gear/basstokyo/calcutta-conquest-100/01.jpg",
     "alt": "21 Shimano Calcutta Conquest 100 fishing reel",
     "cartName": "21 Shimano Calcutta Conquest 100",
@@ -3273,7 +4998,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/calcutta-conquest-100/01.jpg"
     ],
-    "priceEstimate": "from $328",
+    "priceEstimate": "from $302",
     "sourceUrl": "https://basstokyo.com/products/calcutta-conquest-100"
   },
   {
@@ -3288,8 +5013,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $255",
-    "priceValue": "255",
+    "price": "From $235",
+    "priceValue": "235",
     "image": "/assets/gear/basstokyo/metanium-shallow-ed/01.jpg",
     "alt": "22 Shimano Metanium Shallow ED fishing reel",
     "cartName": "22 Shimano Metanium Shallow ED",
@@ -3299,7 +5024,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/metanium-shallow-ed/01.jpg"
     ],
-    "priceEstimate": "from $255",
+    "priceEstimate": "from $235",
     "sourceUrl": "https://basstokyo.com/products/metanium-shallow-ed"
   },
   {
@@ -3314,8 +5039,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $235",
-    "priceValue": "235",
+    "price": "From $216",
+    "priceValue": "216",
     "image": "/assets/gear/basstokyo/26-scorpion-dc-md/01.jpg",
     "alt": "26 Shimano Scorpion DC MD fishing reel",
     "cartName": "26 Shimano Scorpion DC MD",
@@ -3325,7 +5050,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-scorpion-dc-md/01.jpg"
     ],
-    "priceEstimate": "from $235",
+    "priceEstimate": "from $216",
     "sourceUrl": "https://basstokyo.com/products/26-scorpion-dc-md"
   },
   {
@@ -3340,8 +5065,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $182",
-    "priceValue": "182",
+    "price": "From $167",
+    "priceValue": "167",
     "image": "/assets/gear/basstokyo/scorpion-md/01.jpg",
     "alt": "21 Shimano Scorpion MD fishing reel",
     "cartName": "21 Shimano Scorpion MD",
@@ -3351,7 +5076,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/scorpion-md/01.jpg"
     ],
-    "priceEstimate": "from $182",
+    "priceEstimate": "from $167",
     "sourceUrl": "https://basstokyo.com/products/scorpion-md"
   },
   {
@@ -3366,8 +5091,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $246",
-    "priceValue": "246",
+    "price": "From $226",
+    "priceValue": "226",
     "image": "/assets/gear/basstokyo/zillion-tw-hd/01.jpg",
     "alt": "22 Daiwa Zillion TW HD fishing reel",
     "cartName": "22 Daiwa Zillion TW HD",
@@ -3377,7 +5102,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/zillion-tw-hd/01.jpg"
     ],
-    "priceEstimate": "from $246",
+    "priceEstimate": "from $226",
     "sourceUrl": "https://basstokyo.com/products/zillion-tw-hd"
   },
   {
@@ -3392,8 +5117,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $364",
-    "priceValue": "364",
+    "price": "From $335",
+    "priceValue": "335",
     "image": "/assets/gear/basstokyo/24-steez-sv-tw-100/01.jpg",
     "alt": "24 Daiwa Steez SV TW 100 fishing reel",
     "cartName": "24 Daiwa Steez SV TW 100",
@@ -3403,7 +5128,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-steez-sv-tw-100/01.jpg"
     ],
-    "priceEstimate": "from $364",
+    "priceEstimate": "from $335",
     "sourceUrl": "https://basstokyo.com/products/24-steez-sv-tw-100"
   },
   {
@@ -3418,8 +5143,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $359",
-    "priceValue": "359",
+    "price": "From $330",
+    "priceValue": "330",
     "image": "/assets/gear/basstokyo/22-steez-a2-tw/01.jpg",
     "alt": "22 Daiwa Steez A2 TW fishing reel",
     "cartName": "22 Daiwa Steez A2 TW",
@@ -3429,7 +5154,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-steez-a2-tw/01.jpg"
     ],
-    "priceEstimate": "from $359",
+    "priceEstimate": "from $330",
     "sourceUrl": "https://basstokyo.com/products/22-steez-a2-tw"
   },
   {
@@ -3444,8 +5169,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $435",
-    "priceValue": "435",
+    "price": "From $400",
+    "priceValue": "400",
     "image": "/assets/gear/basstokyo/22-exsence-dc/01.jpg",
     "alt": "22 Shimano Exsence DC fishing reel",
     "cartName": "22 Shimano Exsence DC",
@@ -3455,7 +5180,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-exsence-dc/01.jpg"
     ],
-    "priceEstimate": "from $435",
+    "priceEstimate": "from $400",
     "sourceUrl": "https://basstokyo.com/products/22-exsence-dc"
   },
   {
@@ -3470,8 +5195,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $405",
-    "priceValue": "405",
+    "price": "From $373",
+    "priceValue": "373",
     "image": "/assets/gear/basstokyo/26-calcutta-conquest-dc/01.jpg",
     "alt": "26 Shimano Calcutta Conquest DC fishing reel",
     "cartName": "26 Shimano Calcutta Conquest DC",
@@ -3481,7 +5206,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-calcutta-conquest-dc/01.jpg"
     ],
-    "priceEstimate": "from $405",
+    "priceEstimate": "from $373",
     "sourceUrl": "https://basstokyo.com/products/26-calcutta-conquest-dc"
   },
   {
@@ -3496,8 +5221,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $240",
-    "priceValue": "240",
+    "price": "From $221",
+    "priceValue": "221",
     "image": "/assets/gear/basstokyo/aldebaran-mgl/01.jpg",
     "alt": "18 Shimano Aldebaran MGL fishing reel",
     "cartName": "18 Shimano Aldebaran MGL",
@@ -3507,7 +5232,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/aldebaran-mgl/01.jpg"
     ],
-    "priceEstimate": "from $240",
+    "priceEstimate": "from $221",
     "sourceUrl": "https://basstokyo.com/products/aldebaran-mgl"
   },
   {
@@ -3522,8 +5247,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $348",
-    "priceValue": "348",
+    "price": "From $320",
+    "priceValue": "320",
     "image": "/assets/gear/basstokyo/26-calcutta-conquest-bfs-ltd/01.jpg",
     "alt": "26 Shimano Calcutta Conquest BFS LTD fishing reel",
     "cartName": "26 Shimano Calcutta Conquest BFS LTD",
@@ -3533,7 +5258,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-calcutta-conquest-bfs-ltd/01.jpg"
     ],
-    "priceEstimate": "from $348",
+    "priceEstimate": "from $320",
     "sourceUrl": "https://basstokyo.com/products/26-calcutta-conquest-bfs-ltd"
   },
   {
@@ -3548,8 +5273,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $435",
-    "priceValue": "435",
+    "price": "From $400",
+    "priceValue": "400",
     "image": "/assets/gear/basstokyo/steez-limited-sv-tw/01.jpg",
     "alt": "21 Daiwa Steez Limited SV TW fishing reel",
     "cartName": "21 Daiwa Steez Limited SV TW",
@@ -3559,7 +5284,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/steez-limited-sv-tw/01.jpg"
     ],
-    "priceEstimate": "from $435",
+    "priceEstimate": "from $400",
     "sourceUrl": "https://basstokyo.com/products/steez-limited-sv-tw"
   },
   {
@@ -3574,8 +5299,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $405",
-    "priceValue": "405",
+    "price": "From $373",
+    "priceValue": "373",
     "image": "/assets/gear/basstokyo/steez-ct-sv-tw/01.jpg",
     "alt": "19 Daiwa Steez CT SV TW fishing reel",
     "cartName": "19 Daiwa Steez CT SV TW",
@@ -3585,7 +5310,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/steez-ct-sv-tw/01.jpg"
     ],
-    "priceEstimate": "from $405",
+    "priceEstimate": "from $373",
     "sourceUrl": "https://basstokyo.com/products/steez-ct-sv-tw"
   },
   {
@@ -3600,8 +5325,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $121",
-    "priceValue": "121",
+    "price": "From $111",
+    "priceValue": "111",
     "image": "/assets/gear/basstokyo/24-slx/01.jpg",
     "alt": "24 Shimano SLX fishing reel",
     "cartName": "24 Shimano SLX",
@@ -3611,7 +5336,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-slx/01.jpg"
     ],
-    "priceEstimate": "from $121",
+    "priceEstimate": "from $111",
     "sourceUrl": "https://basstokyo.com/products/24-slx"
   },
   {
@@ -3626,8 +5351,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $187",
-    "priceValue": "187",
+    "price": "From $172",
+    "priceValue": "172",
     "image": "/assets/gear/basstokyo/alphas-sv-tw/01.jpg",
     "alt": "21 Daiwa Alphas SV TW fishing reel",
     "cartName": "21 Daiwa Alphas SV TW",
@@ -3637,7 +5362,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/alphas-sv-tw/01.jpg"
     ],
-    "priceEstimate": "from $187",
+    "priceEstimate": "from $172",
     "sourceUrl": "https://basstokyo.com/products/alphas-sv-tw"
   },
   {
@@ -3652,8 +5377,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $347",
-    "priceValue": "347",
+    "price": "From $319",
+    "priceValue": "319",
     "image": "/assets/gear/basstokyo/steez-ct-sv-tw-a-tw-hlc/01.jpg",
     "alt": "21 Daiwa Steez CT SV TW A TW HLC fishing reel",
     "cartName": "21 Daiwa Steez CT SV TW A TW HLC",
@@ -3663,7 +5388,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/steez-ct-sv-tw-a-tw-hlc/01.jpg"
     ],
-    "priceEstimate": "from $347",
+    "priceEstimate": "from $319",
     "sourceUrl": "https://basstokyo.com/products/steez-ct-sv-tw-a-tw-hlc"
   },
   {
@@ -3678,8 +5403,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $318",
-    "priceValue": "318",
+    "price": "From $293",
+    "priceValue": "293",
     "image": "/assets/gear/basstokyo/23-silver-creek-air-tw-stream-custom/01.jpg",
     "alt": "23 Daiwa Silver Creek AIR TW Stream Custom fishing reel",
     "cartName": "23 Daiwa Silver Creek AIR TW Stream Custom",
@@ -3689,7 +5414,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-silver-creek-air-tw-stream-custom/01.jpg"
     ],
-    "priceEstimate": "from $318",
+    "priceEstimate": "from $293",
     "sourceUrl": "https://basstokyo.com/products/23-silver-creek-air-tw-stream-custom"
   },
   {
@@ -3704,8 +5429,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $150",
-    "priceValue": "150",
+    "price": "From $138",
+    "priceValue": "138",
     "image": "/assets/gear/basstokyo/tatula-tw-80/01.jpg",
     "alt": "22 Daiwa Tatula TW 80 fishing reel",
     "cartName": "22 Daiwa Tatula TW 80",
@@ -3715,7 +5440,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/tatula-tw-80/01.jpg"
     ],
-    "priceEstimate": "from $150",
+    "priceEstimate": "from $138",
     "sourceUrl": "https://basstokyo.com/products/tatula-tw-80"
   },
   {
@@ -3730,8 +5455,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $224",
-    "priceValue": "224",
+    "price": "From $206",
+    "priceValue": "206",
     "image": "/assets/gear/basstokyo/tatula-tw-400/01.jpg",
     "alt": "21 Daiwa Tatula TW 400 fishing reel",
     "cartName": "21 Daiwa Tatula TW 400",
@@ -3741,7 +5466,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/tatula-tw-400/01.jpg"
     ],
-    "priceEstimate": "from $224",
+    "priceEstimate": "from $206",
     "sourceUrl": "https://basstokyo.com/products/tatula-tw-400"
   },
   {
@@ -3756,8 +5481,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $212",
-    "priceValue": "212",
+    "price": "From $195",
+    "priceValue": "195",
     "image": "/assets/gear/basstokyo/tatula-tw-300/01.jpg",
     "alt": "21 Daiwa Tatula TW 300 fishing reel",
     "cartName": "21 Daiwa Tatula TW 300",
@@ -3767,7 +5492,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/tatula-tw-300/01.jpg"
     ],
-    "priceEstimate": "from $212",
+    "priceEstimate": "from $195",
     "sourceUrl": "https://basstokyo.com/products/tatula-tw-300"
   },
   {
@@ -3782,8 +5507,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $165",
-    "priceValue": "165",
+    "price": "From $152",
+    "priceValue": "152",
     "image": "/assets/gear/basstokyo/25-slx-bfs/01.jpg",
     "alt": "25 Shimano SLX BFS fishing reel",
     "cartName": "25 Shimano SLX BFS",
@@ -3793,7 +5518,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-slx-bfs/01.jpg"
     ],
-    "priceEstimate": "from $165",
+    "priceEstimate": "from $152",
     "sourceUrl": "https://basstokyo.com/products/25-slx-bfs"
   },
   {
@@ -3808,8 +5533,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $320",
-    "priceValue": "320",
+    "price": "From $294",
+    "priceValue": "294",
     "image": "/assets/gear/basstokyo/25-aldebaran-dc/01.jpg",
     "alt": "25 Shimano Aldebaran DC fishing reel",
     "cartName": "25 Shimano Aldebaran DC",
@@ -3819,7 +5544,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-aldebaran-dc/01.jpg"
     ],
-    "priceEstimate": "from $320",
+    "priceEstimate": "from $294",
     "sourceUrl": "https://basstokyo.com/products/25-aldebaran-dc"
   },
   {
@@ -3834,8 +5559,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $473",
-    "priceValue": "473",
+    "price": "From $435",
+    "priceValue": "435",
     "image": "/assets/gear/basstokyo/steez-air-tw/01.jpg",
     "alt": "20 Daiwa Steez AIR TW fishing reel",
     "cartName": "20 Daiwa Steez AIR TW",
@@ -3845,7 +5570,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/steez-air-tw/01.jpg"
     ],
-    "priceEstimate": "from $473",
+    "priceEstimate": "from $435",
     "sourceUrl": "https://basstokyo.com/products/steez-air-tw"
   },
   {
@@ -3860,8 +5585,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $192",
-    "priceValue": "192",
+    "price": "From $177",
+    "priceValue": "177",
     "image": "/assets/gear/basstokyo/26-tatula-bf-tw/01.jpg",
     "alt": "26 Daiwa Tatula BF TW fishing reel",
     "cartName": "26 Daiwa Tatula BF TW",
@@ -3871,7 +5596,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-tatula-bf-tw/01.jpg"
     ],
-    "priceEstimate": "from $192",
+    "priceEstimate": "from $177",
     "sourceUrl": "https://basstokyo.com/products/26-tatula-bf-tw"
   },
   {
@@ -3886,8 +5611,8 @@ export default [
       "Baitcast",
       "Round"
     ],
-    "price": "From $372",
-    "priceValue": "372",
+    "price": "From $342",
+    "priceValue": "342",
     "image": "/assets/gear/basstokyo/26-ryoga/01.jpg",
     "alt": "26 Daiwa Ryoga fishing reel",
     "cartName": "26 Daiwa Ryoga",
@@ -3897,7 +5622,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-ryoga/01.jpg"
     ],
-    "priceEstimate": "from $372",
+    "priceEstimate": "from $342",
     "sourceUrl": "https://basstokyo.com/products/26-ryoga"
   },
   {
@@ -3912,8 +5637,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $423",
-    "priceValue": "423",
+    "price": "From $389",
+    "priceValue": "389",
     "image": "/assets/gear/basstokyo/26-steez-sv-light-tw/01.jpg",
     "alt": "26 Daiwa Steez SV Light TW fishing reel",
     "cartName": "26 Daiwa Steez SV Light TW",
@@ -3923,7 +5648,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-steez-sv-light-tw/01.jpg"
     ],
-    "priceEstimate": "from $423",
+    "priceEstimate": "from $389",
     "sourceUrl": "https://basstokyo.com/products/26-steez-sv-light-tw"
   },
   {
@@ -3938,8 +5663,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $308",
-    "priceValue": "308",
+    "price": "From $283",
+    "priceValue": "283",
     "image": "/assets/gear/basstokyo/23-ss-air-tw/01.jpg",
     "alt": "23 Daiwa SS AIR TW fishing reel",
     "cartName": "23 Daiwa SS AIR TW",
@@ -3949,7 +5674,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-ss-air-tw/01.jpg"
     ],
-    "priceEstimate": "from $308",
+    "priceEstimate": "from $283",
     "sourceUrl": "https://basstokyo.com/products/23-ss-air-tw"
   },
   {
@@ -3964,8 +5689,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $357",
-    "priceValue": "357",
+    "price": "From $328",
+    "priceValue": "328",
     "image": "/assets/gear/basstokyo/25-antares/01.jpg",
     "alt": "25 Shimano Antares fishing reel",
     "cartName": "25 Shimano Antares",
@@ -3975,7 +5700,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-antares/01.jpg"
     ],
-    "priceEstimate": "from $357",
+    "priceEstimate": "from $328",
     "sourceUrl": "https://basstokyo.com/products/25-antares"
   },
   {
@@ -3990,8 +5715,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $168",
-    "priceValue": "168",
+    "price": "From $155",
+    "priceValue": "155",
     "image": "/assets/gear/basstokyo/23-slx-dc/01.jpg",
     "alt": "23 Shimano SLX DC fishing reel",
     "cartName": "23 Shimano SLX DC",
@@ -4001,7 +5726,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-slx-dc/01.jpg"
     ],
-    "priceEstimate": "from $168",
+    "priceEstimate": "from $155",
     "sourceUrl": "https://basstokyo.com/products/23-slx-dc"
   },
   {
@@ -4016,8 +5741,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $144",
-    "priceValue": "144",
+    "price": "From $132",
+    "priceValue": "132",
     "image": "/assets/gear/basstokyo/24-tatula-tw-100/01.jpg",
     "alt": "24 Daiwa Tatula TW 100 fishing reel",
     "cartName": "24 Daiwa Tatula TW 100",
@@ -4027,7 +5752,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-tatula-tw-100/01.jpg"
     ],
-    "priceEstimate": "from $144",
+    "priceEstimate": "from $132",
     "sourceUrl": "https://basstokyo.com/products/24-tatula-tw-100"
   },
   {
@@ -4042,8 +5767,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $185",
-    "priceValue": "185",
+    "price": "From $170",
+    "priceValue": "170",
     "image": "/assets/gear/basstokyo/25-tatula-tw-200/01.jpg",
     "alt": "25 Daiwa Tatula TW 200 fishing reel",
     "cartName": "25 Daiwa Tatula TW 200",
@@ -4053,7 +5778,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-tatula-tw-200/01.jpg"
     ],
-    "priceEstimate": "from $185",
+    "priceEstimate": "from $170",
     "sourceUrl": "https://basstokyo.com/products/25-tatula-tw-200"
   },
   {
@@ -4068,8 +5793,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $248",
-    "priceValue": "248",
+    "price": "From $228",
+    "priceValue": "228",
     "image": "/assets/gear/basstokyo/25-alphas-bf-tw/01.jpg",
     "alt": "25 Daiwa Alphas BF TW fishing reel",
     "cartName": "25 Daiwa Alphas BF TW",
@@ -4079,7 +5804,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-alphas-bf-tw/01.jpg"
     ],
-    "priceEstimate": "from $248",
+    "priceEstimate": "from $228",
     "sourceUrl": "https://basstokyo.com/products/25-alphas-bf-tw"
   },
   {
@@ -4094,8 +5819,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $449",
-    "priceValue": "449",
+    "price": "From $413",
+    "priceValue": "413",
     "image": "/assets/gear/basstokyo/25-steez-limited-ct-sv-tw/01.jpg",
     "alt": "25 Daiwa Steez Limited CT SV TW fishing reel",
     "cartName": "25 Daiwa Steez Limited CT SV TW",
@@ -4105,7 +5830,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-steez-limited-ct-sv-tw/01.jpg"
     ],
-    "priceEstimate": "from $449",
+    "priceEstimate": "from $413",
     "sourceUrl": "https://basstokyo.com/products/25-steez-limited-ct-sv-tw"
   },
   {
@@ -4120,8 +5845,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $501",
-    "priceValue": "501",
+    "price": "From $461",
+    "priceValue": "461",
     "image": "/assets/gear/basstokyo/25-im-z-tw-100-c/01.jpg",
     "alt": "25 Daiwa IM Z TW 100-C fishing reel",
     "cartName": "25 Daiwa IM Z TW 100-C",
@@ -4131,7 +5856,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-im-z-tw-100-c/01.jpg"
     ],
-    "priceEstimate": "from $501",
+    "priceEstimate": "from $461",
     "sourceUrl": "https://basstokyo.com/products/25-im-z-tw-100-c"
   },
   {
@@ -4146,8 +5871,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $600",
-    "priceValue": "600",
+    "price": "From $552",
+    "priceValue": "552",
     "image": "/assets/gear/basstokyo/24-im-z-tw-200-c/01.jpg",
     "alt": "24 Daiwa IM Z TW 200-C fishing reel",
     "cartName": "24 Daiwa IM Z TW 200-C",
@@ -4157,7 +5882,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-im-z-tw-200-c/01.jpg"
     ],
-    "priceEstimate": "from $600",
+    "priceEstimate": "from $552",
     "sourceUrl": "https://basstokyo.com/products/24-im-z-tw-200-c"
   },
   {
@@ -4172,8 +5897,8 @@ export default [
       "Baitcast",
       "Low-Profile"
     ],
-    "price": "From $666",
-    "priceValue": "666",
+    "price": "From $613",
+    "priceValue": "613",
     "image": "/assets/gear/basstokyo/23-im-z-limitbreaker-tw-hd-c/01.jpg",
     "alt": "23 Daiwa IM Z Limitbreaker TW HD-C fishing reel",
     "cartName": "23 Daiwa IM Z Limitbreaker TW HD-C",
@@ -4183,7 +5908,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-im-z-limitbreaker-tw-hd-c/01.jpg"
     ],
-    "priceEstimate": "from $666",
+    "priceEstimate": "from $613",
     "sourceUrl": "https://basstokyo.com/products/23-im-z-limitbreaker-tw-hd-c"
   },
   {
@@ -4198,8 +5923,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $308",
-    "priceValue": "308",
+    "price": "From $283",
+    "priceValue": "283",
     "image": "/assets/gear/basstokyo/22-ocea-conquest/01.jpg",
     "alt": "22 Shimano Ocea Conquest fishing reel",
     "cartName": "22 Shimano Ocea Conquest",
@@ -4209,7 +5934,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-ocea-conquest/01.jpg"
     ],
-    "priceEstimate": "from $308",
+    "priceEstimate": "from $283",
     "sourceUrl": "https://basstokyo.com/products/22-ocea-conquest"
   },
   {
@@ -4224,8 +5949,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $182",
-    "priceValue": "182",
+    "price": "From $167",
+    "priceValue": "167",
     "image": "/assets/gear/basstokyo/23-saltist-tw-pe-special/01.jpg",
     "alt": "23 Daiwa Saltist TW PE Special fishing reel",
     "cartName": "23 Daiwa Saltist TW PE Special",
@@ -4235,7 +5960,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-saltist-tw-pe-special/01.jpg"
     ],
-    "priceEstimate": "from $182",
+    "priceEstimate": "from $167",
     "sourceUrl": "https://basstokyo.com/products/23-saltist-tw-pe-special"
   },
   {
@@ -4250,8 +5975,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $332",
-    "priceValue": "332",
+    "price": "From $305",
+    "priceValue": "305",
     "image": "/assets/gear/basstokyo/24-ocea-conquest-ct/01.jpg",
     "alt": "24 Shimano Ocea Conquest CT fishing reel",
     "cartName": "24 Shimano Ocea Conquest CT",
@@ -4261,7 +5986,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-ocea-conquest-ct/01.jpg"
     ],
-    "priceEstimate": "from $332",
+    "priceEstimate": "from $305",
     "sourceUrl": "https://basstokyo.com/products/24-ocea-conquest-ct"
   },
   {
@@ -4276,8 +6001,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $223",
-    "priceValue": "223",
+    "price": "From $205",
+    "priceValue": "205",
     "image": "/assets/gear/basstokyo/17-grappler-300/01.jpg",
     "alt": "17 Shimano Grappler 300 fishing reel",
     "cartName": "17 Shimano Grappler 300",
@@ -4287,7 +6012,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-grappler-300/01.jpg"
     ],
-    "priceEstimate": "from $223",
+    "priceEstimate": "from $205",
     "sourceUrl": "https://basstokyo.com/products/17-grappler-300"
   },
   {
@@ -4302,8 +6027,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $240",
-    "priceValue": "240",
+    "price": "From $221",
+    "priceValue": "221",
     "image": "/assets/gear/basstokyo/21-gekkabijin-air-tw-pe-special/01.jpg",
     "alt": "21 Daiwa Gekkabijin AIR TW PE Special fishing reel",
     "cartName": "21 Daiwa Gekkabijin AIR TW PE Special",
@@ -4313,7 +6038,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-gekkabijin-air-tw-pe-special/01.jpg"
     ],
-    "priceEstimate": "from $240",
+    "priceEstimate": "from $221",
     "sourceUrl": "https://basstokyo.com/products/21-gekkabijin-air-tw-pe-special"
   },
   {
@@ -4328,8 +6053,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $240",
-    "priceValue": "240",
+    "price": "From $221",
+    "priceValue": "221",
     "image": "/assets/gear/basstokyo/24-grappler-premium/01.jpg",
     "alt": "24 Shimano Grappler Premium fishing reel",
     "cartName": "24 Shimano Grappler Premium",
@@ -4339,7 +6064,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-grappler-premium/01.jpg"
     ],
-    "priceEstimate": "from $240",
+    "priceEstimate": "from $221",
     "sourceUrl": "https://basstokyo.com/products/24-grappler-premium"
   },
   {
@@ -4354,8 +6079,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $194",
-    "priceValue": "194",
+    "price": "From $178",
+    "priceValue": "178",
     "image": "/assets/gear/basstokyo/18-baygame/01.jpg",
     "alt": "18 Shimano Baygame fishing reel",
     "cartName": "18 Shimano Baygame",
@@ -4365,7 +6090,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/18-baygame/01.jpg"
     ],
-    "priceEstimate": "from $194",
+    "priceEstimate": "from $178",
     "sourceUrl": "https://basstokyo.com/products/18-baygame"
   },
   {
@@ -4380,8 +6105,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $331",
-    "priceValue": "331",
+    "price": "From $305",
+    "priceValue": "305",
     "image": "/assets/gear/basstokyo/26-ocea-conquest-ft/01.jpg",
     "alt": "26 Shimano Ocea Conquest FT fishing reel",
     "cartName": "26 Shimano Ocea Conquest FT",
@@ -4391,7 +6116,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-ocea-conquest-ft/01.jpg"
     ],
-    "priceEstimate": "from $331",
+    "priceEstimate": "from $305",
     "sourceUrl": "https://basstokyo.com/products/26-ocea-conquest-ft"
   },
   {
@@ -4406,8 +6131,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $219",
-    "priceValue": "219",
+    "price": "From $201",
+    "priceValue": "201",
     "image": "/assets/gear/basstokyo/26-grappler/01.jpg",
     "alt": "26 Shimano Grappler fishing reel",
     "cartName": "26 Shimano Grappler",
@@ -4417,7 +6142,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-grappler/01.jpg"
     ],
-    "priceEstimate": "from $219",
+    "priceEstimate": "from $201",
     "sourceUrl": "https://basstokyo.com/products/26-grappler"
   },
   {
@@ -4432,8 +6157,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $299",
-    "priceValue": "299",
+    "price": "From $275",
+    "priceValue": "275",
     "image": "/assets/gear/basstokyo/22-silver-wolf-sv-tw-pe-special/01.jpg",
     "alt": "22 Daiwa Silver Wolf SV TW PE Special fishing reel",
     "cartName": "22 Daiwa Silver Wolf SV TW PE Special",
@@ -4443,7 +6168,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-silver-wolf-sv-tw-pe-special/01.jpg"
     ],
-    "priceEstimate": "from $299",
+    "priceEstimate": "from $275",
     "sourceUrl": "https://basstokyo.com/products/22-silver-wolf-sv-tw-pe-special"
   },
   {
@@ -4458,8 +6183,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $170",
-    "priceValue": "170",
+    "price": "From $156",
+    "priceValue": "156",
     "image": "/assets/gear/basstokyo/21-engetsu/01.jpg",
     "alt": "21 Shimano Engetsu fishing reel",
     "cartName": "21 Shimano Engetsu",
@@ -4469,7 +6194,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-engetsu/01.jpg"
     ],
-    "priceEstimate": "from $170",
+    "priceEstimate": "from $156",
     "sourceUrl": "https://basstokyo.com/products/21-engetsu"
   },
   {
@@ -4484,8 +6209,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $311",
-    "priceValue": "311",
+    "price": "From $286",
+    "priceValue": "286",
     "image": "/assets/gear/basstokyo/26-gekkabijin-bf-tw-pe-sp/01.jpg",
     "alt": "26 Daiwa Gekkabijin BF TW PE SP fishing reel",
     "cartName": "26 Daiwa Gekkabijin BF TW PE SP",
@@ -4495,7 +6220,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-gekkabijin-bf-tw-pe-sp/01.jpg"
     ],
-    "priceEstimate": "from $311",
+    "priceEstimate": "from $286",
     "sourceUrl": "https://basstokyo.com/products/26-gekkabijin-bf-tw-pe-sp"
   },
   {
@@ -4510,8 +6235,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $195",
-    "priceValue": "195",
+    "price": "From $179",
+    "priceValue": "179",
     "image": "/assets/gear/basstokyo/25-barchetta-f-custom/01.jpg",
     "alt": "25 Shimano Barchetta F Custom fishing reel",
     "cartName": "25 Shimano Barchetta F Custom",
@@ -4521,7 +6246,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-barchetta-f-custom/01.jpg"
     ],
-    "priceEstimate": "from $195",
+    "priceEstimate": "from $179",
     "sourceUrl": "https://basstokyo.com/products/25-barchetta-f-custom"
   },
   {
@@ -4536,8 +6261,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $236",
-    "priceValue": "236",
+    "price": "From $217",
+    "priceValue": "217",
     "image": "/assets/gear/basstokyo/24-barchetta-premium/01.jpg",
     "alt": "24 Shimano Barchetta Premium fishing reel",
     "cartName": "24 Shimano Barchetta Premium",
@@ -4547,7 +6272,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-barchetta-premium/01.jpg"
     ],
-    "priceEstimate": "from $236",
+    "priceEstimate": "from $217",
     "sourceUrl": "https://basstokyo.com/products/24-barchetta-premium"
   },
   {
@@ -4562,8 +6287,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $240",
-    "priceValue": "240",
+    "price": "From $221",
+    "priceValue": "221",
     "image": "/assets/gear/basstokyo/23-engetsu-premium/01.jpg",
     "alt": "23 Shimano Engetsu Premium fishing reel",
     "cartName": "23 Shimano Engetsu Premium",
@@ -4573,7 +6298,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-engetsu-premium/01.jpg"
     ],
-    "priceEstimate": "from $240",
+    "priceEstimate": "from $221",
     "sourceUrl": "https://basstokyo.com/products/23-engetsu-premium"
   },
   {
@@ -4588,8 +6313,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $297",
-    "priceValue": "297",
+    "price": "From $273",
+    "priceValue": "273",
     "image": "/assets/gear/basstokyo/25-hrf-tw-pe-special/01.jpg",
     "alt": "25 Daiwa HRF TW PE Special fishing reel",
     "cartName": "25 Daiwa HRF TW PE Special",
@@ -4599,7 +6324,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-hrf-tw-pe-special/01.jpg"
     ],
-    "priceEstimate": "from $297",
+    "priceEstimate": "from $273",
     "sourceUrl": "https://basstokyo.com/products/25-hrf-tw-pe-special"
   },
   {
@@ -4614,8 +6339,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $325",
-    "priceValue": "325",
+    "price": "From $299",
+    "priceValue": "299",
     "image": "/assets/gear/basstokyo/26-silver-wolf-ct-sv-tw-pe-sp/01.jpg",
     "alt": "26 Daiwa Silver Wolf CT SV TW PE SP fishing reel",
     "cartName": "26 Daiwa Silver Wolf CT SV TW PE SP",
@@ -4625,7 +6350,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-silver-wolf-ct-sv-tw-pe-sp/01.jpg"
     ],
-    "priceEstimate": "from $325",
+    "priceEstimate": "from $299",
     "sourceUrl": "https://basstokyo.com/products/26-silver-wolf-ct-sv-tw-pe-sp"
   },
   {
@@ -4640,8 +6365,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $269",
-    "priceValue": "269",
+    "price": "From $247",
+    "priceValue": "247",
     "image": "/assets/gear/basstokyo/25-stile/01.jpg",
     "alt": "25 Shimano Stile fishing reel",
     "cartName": "25 Shimano Stile",
@@ -4651,7 +6376,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-stile/01.jpg"
     ],
-    "priceEstimate": "from $269",
+    "priceEstimate": "from $247",
     "sourceUrl": "https://basstokyo.com/products/25-stile"
   },
   {
@@ -4666,8 +6391,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $192",
-    "priceValue": "192",
+    "price": "From $177",
+    "priceValue": "177",
     "image": "/assets/gear/basstokyo/25-engetsu-ct/01.jpg",
     "alt": "25 Shimano Engetsu CT fishing reel",
     "cartName": "25 Shimano Engetsu CT",
@@ -4677,7 +6402,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-engetsu-ct/01.jpg"
     ],
-    "priceEstimate": "from $192",
+    "priceEstimate": "from $177",
     "sourceUrl": "https://basstokyo.com/products/25-engetsu-ct"
   },
   {
@@ -4692,8 +6417,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $153",
-    "priceValue": "153",
+    "price": "From $141",
+    "priceValue": "141",
     "image": "/assets/gear/basstokyo/21-barchetta/01.jpg",
     "alt": "21 Shimano Barchetta fishing reel",
     "cartName": "21 Shimano Barchetta",
@@ -4703,7 +6428,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-barchetta/01.jpg"
     ],
-    "priceEstimate": "from $153",
+    "priceEstimate": "from $141",
     "sourceUrl": "https://basstokyo.com/products/21-barchetta"
   },
   {
@@ -4718,8 +6443,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $192",
-    "priceValue": "192",
+    "price": "From $177",
+    "priceValue": "177",
     "image": "/assets/gear/basstokyo/25-grappler-ct/01.jpg",
     "alt": "25 Shimano Grappler CT fishing reel",
     "cartName": "25 Shimano Grappler CT",
@@ -4729,7 +6454,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-grappler-ct/01.jpg"
     ],
-    "priceEstimate": "from $192",
+    "priceEstimate": "from $177",
     "sourceUrl": "https://basstokyo.com/products/25-grappler-ct"
   },
   {
@@ -4744,8 +6469,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $189",
-    "priceValue": "189",
+    "price": "From $174",
+    "priceValue": "174",
     "image": "/assets/gear/basstokyo/17-stile-ss/01.jpg",
     "alt": "17 Shimano Stile SS fishing reel",
     "cartName": "17 Shimano Stile SS",
@@ -4755,7 +6480,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-stile-ss/01.jpg"
     ],
-    "priceEstimate": "from $189",
+    "priceEstimate": "from $174",
     "sourceUrl": "https://basstokyo.com/products/17-stile-ss"
   },
   {
@@ -4770,8 +6495,8 @@ export default [
       "Baitcast",
       "Saltwater"
     ],
-    "price": "From $195",
-    "priceValue": "195",
+    "price": "From $179",
+    "priceValue": "179",
     "image": "/assets/gear/basstokyo/21-grappler-150/01.jpg",
     "alt": "21 Shimano Grappler 150 fishing reel",
     "cartName": "21 Shimano Grappler 150",
@@ -4781,7 +6506,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-grappler-150/01.jpg"
     ],
-    "priceEstimate": "from $195",
+    "priceEstimate": "from $179",
     "sourceUrl": "https://basstokyo.com/products/21-grappler-150"
   },
   {
@@ -4796,8 +6521,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $289",
-    "priceValue": "289",
+    "price": "From $266",
+    "priceValue": "266",
     "image": "/assets/gear/basstokyo/17-ocea-jigger/01.jpg",
     "alt": "17 Shimano Ocea Jigger fishing reel",
     "cartName": "17 Shimano Ocea Jigger",
@@ -4807,7 +6532,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-ocea-jigger/01.jpg"
     ],
-    "priceEstimate": "from $289",
+    "priceEstimate": "from $266",
     "sourceUrl": "https://basstokyo.com/products/17-ocea-jigger"
   },
   {
@@ -4822,8 +6547,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $314",
-    "priceValue": "314",
+    "price": "From $289",
+    "priceValue": "289",
     "image": "/assets/gear/basstokyo/19-ocea-jigger-f-custom/01.jpg",
     "alt": "19 Shimano Ocea Jigger F Custom fishing reel",
     "cartName": "19 Shimano Ocea Jigger F Custom",
@@ -4833,7 +6558,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-ocea-jigger-f-custom/01.jpg"
     ],
-    "priceEstimate": "from $314",
+    "priceEstimate": "from $289",
     "sourceUrl": "https://basstokyo.com/products/19-ocea-jigger-f-custom"
   },
   {
@@ -4848,8 +6573,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $403",
-    "priceValue": "403",
+    "price": "From $371",
+    "priceValue": "371",
     "image": "/assets/gear/basstokyo/20-ocea-jigger-4000/01.jpg",
     "alt": "20 Shimano Ocea Jigger 4000 fishing reel",
     "cartName": "20 Shimano Ocea Jigger 4000",
@@ -4859,7 +6584,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-ocea-jigger-4000/01.jpg"
     ],
-    "priceEstimate": "from $403",
+    "priceEstimate": "from $371",
     "sourceUrl": "https://basstokyo.com/products/20-ocea-jigger-4000"
   },
   {
@@ -4874,8 +6599,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $546",
-    "priceValue": "546",
+    "price": "From $502",
+    "priceValue": "502",
     "image": "/assets/gear/basstokyo/12-talica/01.jpg",
     "alt": "12 Shimano Talica fishing reel",
     "cartName": "12 Shimano Talica",
@@ -4885,7 +6610,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/12-talica/01.jpg"
     ],
-    "priceEstimate": "from $546",
+    "priceEstimate": "from $502",
     "sourceUrl": "https://basstokyo.com/products/12-talica"
   },
   {
@@ -4900,8 +6625,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $403",
-    "priceValue": "403",
+    "price": "From $371",
+    "priceValue": "371",
     "image": "/assets/gear/basstokyo/24-ocea-jigger-ld/01.jpg",
     "alt": "24 Shimano Ocea Jigger LD fishing reel",
     "cartName": "24 Shimano Ocea Jigger LD",
@@ -4911,7 +6636,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-ocea-jigger-ld/01.jpg"
     ],
-    "priceEstimate": "from $403",
+    "priceEstimate": "from $371",
     "sourceUrl": "https://basstokyo.com/products/24-ocea-jigger-ld"
   },
   {
@@ -4926,8 +6651,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $144",
-    "priceValue": "144",
+    "price": "From $132",
+    "priceValue": "132",
     "image": "/assets/gear/basstokyo/20-torium/01.jpg",
     "alt": "20 Shimano Torium fishing reel",
     "cartName": "20 Shimano Torium",
@@ -4937,7 +6662,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-torium/01.jpg"
     ],
-    "priceEstimate": "from $144",
+    "priceEstimate": "from $132",
     "sourceUrl": "https://basstokyo.com/products/20-torium"
   },
   {
@@ -4952,8 +6677,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $399",
-    "priceValue": "399",
+    "price": "From $367",
+    "priceValue": "367",
     "image": "/assets/gear/basstokyo/21-saltiga-ic/01.jpg",
     "alt": "21 Daiwa Saltiga IC fishing reel",
     "cartName": "21 Daiwa Saltiga IC",
@@ -4963,7 +6688,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-saltiga-ic/01.jpg"
     ],
-    "priceEstimate": "from $399",
+    "priceEstimate": "from $367",
     "sourceUrl": "https://basstokyo.com/products/21-saltiga-ic"
   },
   {
@@ -4978,8 +6703,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $369",
-    "priceValue": "369",
+    "price": "From $339",
+    "priceValue": "339",
     "image": "/assets/gear/basstokyo/22-saltiga/01.jpg",
     "alt": "22 Daiwa Saltiga fishing reel",
     "cartName": "22 Daiwa Saltiga",
@@ -4989,7 +6714,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-saltiga/01.jpg"
     ],
-    "priceEstimate": "from $369",
+    "priceEstimate": "from $339",
     "sourceUrl": "https://basstokyo.com/products/22-saltiga"
   },
   {
@@ -5004,8 +6729,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "$258",
-    "priceValue": "258",
+    "price": "$237",
+    "priceValue": "237",
     "image": "/assets/gear/basstokyo/23-seahawk-tw-ento/01.jpg",
     "alt": "23 Daiwa Seahawk TW Ento fishing reel",
     "cartName": "23 Daiwa Seahawk TW Ento",
@@ -5015,7 +6740,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-seahawk-tw-ento/01.jpg"
     ],
-    "priceEstimate": "$258",
+    "priceEstimate": "$237",
     "sourceUrl": "https://basstokyo.com/products/23-seahawk-tw-ento"
   },
   {
@@ -5030,8 +6755,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $369",
-    "priceValue": "369",
+    "price": "From $339",
+    "priceValue": "339",
     "image": "/assets/gear/basstokyo/25-saltiga-300/01.jpg",
     "alt": "25 Daiwa Saltiga 300 fishing reel",
     "cartName": "25 Daiwa Saltiga 300",
@@ -5041,7 +6766,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-saltiga-300/01.jpg"
     ],
-    "priceEstimate": "from $369",
+    "priceEstimate": "from $339",
     "sourceUrl": "https://basstokyo.com/products/25-saltiga-300"
   },
   {
@@ -5056,8 +6781,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $270",
-    "priceValue": "270",
+    "price": "From $248",
+    "priceValue": "248",
     "image": "/assets/gear/basstokyo/21-basara/01.jpg",
     "alt": "21 Daiwa Basara fishing reel",
     "cartName": "21 Daiwa Basara",
@@ -5067,7 +6792,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-basara/01.jpg"
     ],
-    "priceEstimate": "from $270",
+    "priceEstimate": "from $248",
     "sourceUrl": "https://basstokyo.com/products/21-basara"
   },
   {
@@ -5082,8 +6807,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "$357",
-    "priceValue": "357",
+    "price": "$328",
+    "priceValue": "328",
     "image": "/assets/gear/basstokyo/18-genpao-ishida-light/01.jpg",
     "alt": "18 Daiwa Genpao Ishida Light fishing reel",
     "cartName": "18 Daiwa Genpao Ishida Light",
@@ -5093,7 +6818,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/18-genpao-ishida-light/01.jpg"
     ],
-    "priceEstimate": "$357",
+    "priceEstimate": "$328",
     "sourceUrl": "https://basstokyo.com/products/18-genpao-ishida-light"
   },
   {
@@ -5108,8 +6833,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $309",
-    "priceValue": "309",
+    "price": "From $284",
+    "priceValue": "284",
     "image": "/assets/gear/basstokyo/15-kaikon/01.jpg",
     "alt": "15 Shimano Kaikon fishing reel",
     "cartName": "15 Shimano Kaikon",
@@ -5119,7 +6844,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/15-kaikon/01.jpg"
     ],
-    "priceEstimate": "from $309",
+    "priceEstimate": "from $284",
     "sourceUrl": "https://basstokyo.com/products/15-kaikon"
   },
   {
@@ -5134,8 +6859,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $231",
-    "priceValue": "231",
+    "price": "From $213",
+    "priceValue": "213",
     "image": "/assets/gear/basstokyo/23-speed-master-ishidai/01.jpg",
     "alt": "23 Shimano Speed Master Ishidai fishing reel",
     "cartName": "23 Shimano Speed Master Ishidai",
@@ -5145,7 +6870,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-speed-master-ishidai/01.jpg"
     ],
-    "priceEstimate": "from $231",
+    "priceEstimate": "from $213",
     "sourceUrl": "https://basstokyo.com/products/23-speed-master-ishidai"
   },
   {
@@ -5160,8 +6885,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $175",
-    "priceValue": "175",
+    "price": "From $161",
+    "priceValue": "161",
     "image": "/assets/gear/basstokyo/23-kohga/01.jpg",
     "alt": "23 Daiwa Kohga fishing reel",
     "cartName": "23 Daiwa Kohga",
@@ -5171,7 +6896,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-kohga/01.jpg"
     ],
-    "priceEstimate": "from $175",
+    "priceEstimate": "from $161",
     "sourceUrl": "https://basstokyo.com/products/23-kohga"
   },
   {
@@ -5186,8 +6911,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $238",
-    "priceValue": "238",
+    "price": "From $219",
+    "priceValue": "219",
     "image": "/assets/gear/basstokyo/12-sealine-ishidai/01.jpg",
     "alt": "12 Daiwa Sealine Ishidai fishing reel",
     "cartName": "12 Daiwa Sealine Ishidai",
@@ -5197,7 +6922,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/12-sealine-ishidai/01.jpg"
     ],
-    "priceEstimate": "from $238",
+    "priceEstimate": "from $219",
     "sourceUrl": "https://basstokyo.com/products/12-sealine-ishidai"
   },
   {
@@ -5212,8 +6937,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $372",
-    "priceValue": "372",
+    "price": "From $342",
+    "priceValue": "342",
     "image": "/assets/gear/basstokyo/25-saltiga-10/01.jpg",
     "alt": "25 Daiwa Saltiga 10 fishing reel",
     "cartName": "25 Daiwa Saltiga 10",
@@ -5223,7 +6948,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-saltiga-10/01.jpg"
     ],
-    "priceEstimate": "from $372",
+    "priceEstimate": "from $342",
     "sourceUrl": "https://basstokyo.com/products/25-saltiga-10"
   },
   {
@@ -5238,8 +6963,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $486",
-    "priceValue": "486",
+    "price": "From $447",
+    "priceValue": "447",
     "image": "/assets/gear/basstokyo/25-saltiga-35/01.jpg",
     "alt": "25 Daiwa Saltiga 35 fishing reel",
     "cartName": "25 Daiwa Saltiga 35",
@@ -5249,7 +6974,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-saltiga-35/01.jpg"
     ],
-    "priceEstimate": "from $486",
+    "priceEstimate": "from $447",
     "sourceUrl": "https://basstokyo.com/products/25-saltiga-35"
   },
   {
@@ -5264,8 +6989,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $530",
-    "priceValue": "530",
+    "price": "From $488",
+    "priceValue": "488",
     "image": "/assets/gear/basstokyo/25-saltiga-ic/01.jpg",
     "alt": "25 Daiwa Saltiga IC fishing reel",
     "cartName": "25 Daiwa Saltiga IC",
@@ -5275,7 +7000,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-saltiga-ic/01.jpg"
     ],
-    "priceEstimate": "from $530",
+    "priceEstimate": "from $488",
     "sourceUrl": "https://basstokyo.com/products/25-saltiga-ic"
   },
   {
@@ -5290,8 +7015,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $175",
-    "priceValue": "175",
+    "price": "From $161",
+    "priceValue": "161",
     "image": "/assets/gear/basstokyo/22-light-game-ic/01.jpg",
     "alt": "22 Daiwa Light Game IC fishing reel",
     "cartName": "22 Daiwa Light Game IC",
@@ -5301,7 +7026,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-light-game-ic/01.jpg"
     ],
-    "priceEstimate": "from $175",
+    "priceEstimate": "from $161",
     "sourceUrl": "https://basstokyo.com/products/22-light-game-ic"
   },
   {
@@ -5316,8 +7041,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $286",
-    "priceValue": "286",
+    "price": "From $263",
+    "priceValue": "263",
     "image": "/assets/gear/basstokyo/23-tierra-lj-ic/01.jpg",
     "alt": "23 Daiwa Tierra LJ IC fishing reel",
     "cartName": "23 Daiwa Tierra LJ IC",
@@ -5327,7 +7052,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-tierra-lj-ic/01.jpg"
     ],
-    "priceEstimate": "from $286",
+    "priceEstimate": "from $263",
     "sourceUrl": "https://basstokyo.com/products/23-tierra-lj-ic"
   },
   {
@@ -5342,8 +7067,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $405",
-    "priceValue": "405",
+    "price": "From $373",
+    "priceValue": "373",
     "image": "/assets/gear/basstokyo/21-basara-ic/01.jpg",
     "alt": "21 Daiwa Basara IC fishing reel",
     "cartName": "21 Daiwa Basara IC",
@@ -5353,7 +7078,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-basara-ic/01.jpg"
     ],
-    "priceEstimate": "from $405",
+    "priceEstimate": "from $373",
     "sourceUrl": "https://basstokyo.com/products/21-basara-ic"
   },
   {
@@ -5368,8 +7093,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $433",
-    "priceValue": "433",
+    "price": "From $398",
+    "priceValue": "398",
     "image": "/assets/gear/basstokyo/16-tiagra/01.jpg",
     "alt": "16 Shimano Tiagra fishing reel",
     "cartName": "16 Shimano Tiagra",
@@ -5379,7 +7104,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/16-tiagra/01.jpg"
     ],
-    "priceEstimate": "from $433",
+    "priceEstimate": "from $398",
     "sourceUrl": "https://basstokyo.com/products/16-tiagra"
   },
   {
@@ -5394,8 +7119,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $151",
-    "priceValue": "151",
+    "price": "From $139",
+    "priceValue": "139",
     "image": "/assets/gear/basstokyo/25-kohga-rx-ic-150/01.jpg",
     "alt": "25 Daiwa Kohga RX IC 150 fishing reel",
     "cartName": "25 Daiwa Kohga RX IC 150",
@@ -5405,7 +7130,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-kohga-rx-ic-150/01.jpg"
     ],
-    "priceEstimate": "from $151",
+    "priceEstimate": "from $139",
     "sourceUrl": "https://basstokyo.com/products/25-kohga-rx-ic-150"
   },
   {
@@ -5420,8 +7145,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $226",
-    "priceValue": "226",
+    "price": "From $208",
+    "priceValue": "208",
     "image": "/assets/gear/basstokyo/26-kohga-tw-80/01.jpg",
     "alt": "26 Daiwa Kohga TW 80 fishing reel",
     "cartName": "26 Daiwa Kohga TW 80",
@@ -5431,7 +7156,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-kohga-tw-80/01.jpg"
     ],
-    "priceEstimate": "from $226",
+    "priceEstimate": "from $208",
     "sourceUrl": "https://basstokyo.com/products/26-kohga-tw-80"
   },
   {
@@ -5446,8 +7171,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $255",
-    "priceValue": "255",
+    "price": "From $235",
+    "priceValue": "235",
     "image": "/assets/gear/basstokyo/26-tierra-ic-150/01.jpg",
     "alt": "26 Daiwa Tierra IC 150 fishing reel",
     "cartName": "26 Daiwa Tierra IC 150",
@@ -5457,7 +7182,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-tierra-ic-150/01.jpg"
     ],
-    "priceEstimate": "from $255",
+    "priceEstimate": "from $235",
     "sourceUrl": "https://basstokyo.com/products/26-tierra-ic-150"
   },
   {
@@ -5472,8 +7197,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $243",
-    "priceValue": "243",
+    "price": "From $224",
+    "priceValue": "224",
     "image": "/assets/gear/basstokyo/26-kohga-ic-150/01.jpg",
     "alt": "26 Daiwa Kohga IC 150 fishing reel",
     "cartName": "26 Daiwa Kohga IC 150",
@@ -5483,7 +7208,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-kohga-ic-150/01.jpg"
     ],
-    "priceEstimate": "from $243",
+    "priceEstimate": "from $224",
     "sourceUrl": "https://basstokyo.com/products/26-kohga-ic-150"
   },
   {
@@ -5498,8 +7223,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $381",
-    "priceValue": "381",
+    "price": "From $351",
+    "priceValue": "351",
     "image": "/assets/gear/basstokyo/25-kohga-ic-150-c/01.jpg",
     "alt": "25 Daiwa Kohga IC 150-C fishing reel",
     "cartName": "25 Daiwa Kohga IC 150-C",
@@ -5509,7 +7234,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-kohga-ic-150-c/01.jpg"
     ],
-    "priceEstimate": "from $381",
+    "priceEstimate": "from $351",
     "sourceUrl": "https://basstokyo.com/products/25-kohga-ic-150-c"
   },
   {
@@ -5524,8 +7249,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $333",
-    "priceValue": "333",
+    "price": "From $306",
+    "priceValue": "306",
     "image": "/assets/gear/basstokyo/25-tierra-ic/01.jpg",
     "alt": "25 Daiwa Tierra IC fishing reel",
     "cartName": "25 Daiwa Tierra IC",
@@ -5535,7 +7260,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-tierra-ic/01.jpg"
     ],
-    "priceEstimate": "from $333",
+    "priceEstimate": "from $306",
     "sourceUrl": "https://basstokyo.com/products/25-tierra-ic"
   },
   {
@@ -5550,8 +7275,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $141",
-    "priceValue": "141",
+    "price": "From $130",
+    "priceValue": "130",
     "image": "/assets/gear/basstokyo/24-light-game-rx-ic/01.jpg",
     "alt": "24 Daiwa Light Game RX IC fishing reel",
     "cartName": "24 Daiwa Light Game RX IC",
@@ -5561,7 +7286,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-light-game-rx-ic/01.jpg"
     ],
-    "priceEstimate": "from $141",
+    "priceEstimate": "from $130",
     "sourceUrl": "https://basstokyo.com/products/24-light-game-rx-ic"
   },
   {
@@ -5576,8 +7301,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $114",
-    "priceValue": "114",
+    "price": "From $105",
+    "priceValue": "105",
     "image": "/assets/gear/basstokyo/24-light-game-x-ic/01.jpg",
     "alt": "24 Daiwa Light Game X IC fishing reel",
     "cartName": "24 Daiwa Light Game X IC",
@@ -5587,7 +7312,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-light-game-x-ic/01.jpg"
     ],
-    "priceEstimate": "from $114",
+    "priceEstimate": "from $105",
     "sourceUrl": "https://basstokyo.com/products/24-light-game-x-ic"
   },
   {
@@ -5602,8 +7327,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $201",
-    "priceValue": "201",
+    "price": "From $185",
+    "priceValue": "185",
     "image": "/assets/gear/basstokyo/24-admira/01.jpg",
     "alt": "24 Daiwa Admira fishing reel",
     "cartName": "24 Daiwa Admira",
@@ -5613,7 +7338,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-admira/01.jpg"
     ],
-    "priceEstimate": "from $201",
+    "priceEstimate": "from $185",
     "sourceUrl": "https://basstokyo.com/products/24-admira"
   },
   {
@@ -5628,8 +7353,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $294",
-    "priceValue": "294",
+    "price": "From $270",
+    "priceValue": "270",
     "image": "/assets/gear/basstokyo/24-tierra-air-ic/01.jpg",
     "alt": "24 Daiwa Tierra AIR IC fishing reel",
     "cartName": "24 Daiwa Tierra AIR IC",
@@ -5639,7 +7364,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-tierra-air-ic/01.jpg"
     ],
-    "priceEstimate": "from $294",
+    "priceEstimate": "from $270",
     "sourceUrl": "https://basstokyo.com/products/24-tierra-air-ic"
   },
   {
@@ -5654,8 +7379,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $350",
-    "priceValue": "350",
+    "price": "From $322",
+    "priceValue": "322",
     "image": "/assets/gear/basstokyo/23-admira/01.jpg",
     "alt": "23 Daiwa Admira fishing reel",
     "cartName": "23 Daiwa Admira",
@@ -5665,7 +7390,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-admira/01.jpg"
     ],
-    "priceEstimate": "from $350",
+    "priceEstimate": "from $322",
     "sourceUrl": "https://basstokyo.com/products/23-admira"
   },
   {
@@ -5680,8 +7405,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $275",
-    "priceValue": "275",
+    "price": "From $253",
+    "priceValue": "253",
     "image": "/assets/gear/basstokyo/24-kohga-ic-200/01.jpg",
     "alt": "24 Daiwa Kohga IC 200 fishing reel",
     "cartName": "24 Daiwa Kohga IC 200",
@@ -5691,7 +7416,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-kohga-ic-200/01.jpg"
     ],
-    "priceEstimate": "from $275",
+    "priceEstimate": "from $253",
     "sourceUrl": "https://basstokyo.com/products/24-kohga-ic-200"
   },
   {
@@ -5706,8 +7431,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $437",
-    "priceValue": "437",
+    "price": "From $402",
+    "priceValue": "402",
     "image": "/assets/gear/basstokyo/17-genpaoh-ishidai/01.jpg",
     "alt": "17 Daiwa Genpaoh Ishidai fishing reel",
     "cartName": "17 Daiwa Genpaoh Ishidai",
@@ -5717,7 +7442,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-genpaoh-ishidai/01.jpg"
     ],
-    "priceEstimate": "from $437",
+    "priceEstimate": "from $402",
     "sourceUrl": "https://basstokyo.com/products/17-genpaoh-ishidai"
   },
   {
@@ -5732,8 +7457,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "$517",
-    "priceValue": "517",
+    "price": "$476",
+    "priceValue": "476",
     "image": "/assets/gear/basstokyo/24-sealine-ld40p/01.jpg",
     "alt": "24 Daiwa Sealine LD40P fishing reel",
     "cartName": "24 Daiwa Sealine LD40P",
@@ -5743,7 +7468,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-sealine-ld40p/01.jpg"
     ],
-    "priceEstimate": "$517",
+    "priceEstimate": "$476",
     "sourceUrl": "https://basstokyo.com/products/24-sealine-ld40p"
   },
   {
@@ -5758,8 +7483,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "$556",
-    "priceValue": "556",
+    "price": "$512",
+    "priceValue": "512",
     "image": "/assets/gear/basstokyo/14-sealine-ld60-2-sp/01.jpg",
     "alt": "14 Daiwa Sealine LD60 2 SP fishing reel",
     "cartName": "14 Daiwa Sealine LD60 2 SP",
@@ -5769,7 +7494,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/14-sealine-ld60-2-sp/01.jpg"
     ],
-    "priceEstimate": "$556",
+    "priceEstimate": "$512",
     "sourceUrl": "https://basstokyo.com/products/14-sealine-ld60-2-sp"
   },
   {
@@ -5784,8 +7509,8 @@ export default [
       "Baitcast",
       "Conventional"
     ],
-    "price": "From $297",
-    "priceValue": "297",
+    "price": "From $273",
+    "priceValue": "273",
     "image": "/assets/gear/basstokyo/08-tyrnos/01.jpg",
     "alt": "08 Shimano Tyrnos fishing reel",
     "cartName": "08 Shimano Tyrnos",
@@ -5795,7 +7520,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/08-tyrnos/01.jpg"
     ],
-    "priceEstimate": "from $297",
+    "priceEstimate": "from $273",
     "sourceUrl": "https://basstokyo.com/products/08-tyrnos"
   },
   {
@@ -5810,8 +7535,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$1098",
-    "priceValue": "1098",
+    "price": "$1010",
+    "priceValue": "1010",
     "image": "/assets/gear/basstokyo/24-beast-master-md-12000/01.jpg",
     "alt": "24 Shimano Beast Master MD 12000 fishing reel",
     "cartName": "24 Shimano Beast Master MD 12000",
@@ -5821,7 +7546,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-beast-master-md-12000/01.jpg"
     ],
-    "priceEstimate": "$1098",
+    "priceEstimate": "$1010",
     "sourceUrl": "https://basstokyo.com/products/24-beast-master-md-12000"
   },
   {
@@ -5836,8 +7561,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $671",
-    "priceValue": "671",
+    "price": "From $617",
+    "priceValue": "617",
     "image": "/assets/gear/basstokyo/24-seaborg-g400j/01.jpg",
     "alt": "24 Daiwa Seaborg G400J fishing reel",
     "cartName": "24 Daiwa Seaborg G400J",
@@ -5847,7 +7572,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-seaborg-g400j/01.jpg"
     ],
-    "priceEstimate": "from $671",
+    "priceEstimate": "from $617",
     "sourceUrl": "https://basstokyo.com/products/24-seaborg-g400j"
   },
   {
@@ -5862,8 +7587,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$609",
-    "priceValue": "609",
+    "price": "$560",
+    "priceValue": "560",
     "image": "/assets/gear/basstokyo/23-seapower-1200/01.jpg",
     "alt": "23 Daiwa Seapower 1200 fishing reel",
     "cartName": "23 Daiwa Seapower 1200",
@@ -5873,7 +7598,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-seapower-1200/01.jpg"
     ],
-    "priceEstimate": "$609",
+    "priceEstimate": "$560",
     "sourceUrl": "https://basstokyo.com/products/23-seapower-1200"
   },
   {
@@ -5888,8 +7613,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$359",
-    "priceValue": "359",
+    "price": "$330",
+    "priceValue": "330",
     "image": "/assets/gear/basstokyo/23-leobritz-s500jp/01.jpg",
     "alt": "23 Daiwa Leobritz S500JP fishing reel",
     "cartName": "23 Daiwa Leobritz S500JP",
@@ -5899,7 +7624,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-leobritz-s500jp/01.jpg"
     ],
-    "priceEstimate": "$359",
+    "priceEstimate": "$330",
     "sourceUrl": "https://basstokyo.com/products/23-leobritz-s500jp"
   },
   {
@@ -5914,8 +7639,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$1161",
-    "priceValue": "1161",
+    "price": "$1068",
+    "priceValue": "1068",
     "image": "/assets/gear/basstokyo/22-beast-master-md-6000/01.jpg",
     "alt": "22 Shimano Beast Master MD 6000 fishing reel",
     "cartName": "22 Shimano Beast Master MD 6000",
@@ -5925,7 +7650,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-beast-master-md-6000/01.jpg"
     ],
-    "priceEstimate": "$1161",
+    "priceEstimate": "$1068",
     "sourceUrl": "https://basstokyo.com/products/22-beast-master-md-6000"
   },
   {
@@ -5940,8 +7665,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $535",
-    "priceValue": "535",
+    "price": "From $492",
+    "priceValue": "492",
     "image": "/assets/gear/basstokyo/23-seaborg-400j/01.jpg",
     "alt": "23 Daiwa Seaborg 400J fishing reel",
     "cartName": "23 Daiwa Seaborg 400J",
@@ -5951,7 +7676,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-seaborg-400j/01.jpg"
     ],
-    "priceEstimate": "from $535",
+    "priceEstimate": "from $492",
     "sourceUrl": "https://basstokyo.com/products/23-seaborg-400j"
   },
   {
@@ -5966,8 +7691,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$869",
-    "priceValue": "869",
+    "price": "$799",
+    "priceValue": "799",
     "image": "/assets/gear/basstokyo/22-beast-master-9000/01.jpg",
     "alt": "22 Shimano Beast Master 9000 fishing reel",
     "cartName": "22 Shimano Beast Master 9000",
@@ -5977,7 +7702,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-beast-master-9000/01.jpg"
     ],
-    "priceEstimate": "$869",
+    "priceEstimate": "$799",
     "sourceUrl": "https://basstokyo.com/products/22-beast-master-9000"
   },
   {
@@ -5992,8 +7717,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $607",
-    "priceValue": "607",
+    "price": "From $558",
+    "priceValue": "558",
     "image": "/assets/gear/basstokyo/22-seaborg-g300j/01.jpg",
     "alt": "22 Daiwa Seaborg G300J fishing reel",
     "cartName": "22 Daiwa Seaborg G300J",
@@ -6003,7 +7728,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-seaborg-g300j/01.jpg"
     ],
-    "priceEstimate": "from $607",
+    "priceEstimate": "from $558",
     "sourceUrl": "https://basstokyo.com/products/22-seaborg-g300j"
   },
   {
@@ -6018,8 +7743,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$802",
-    "priceValue": "802",
+    "price": "$738",
+    "priceValue": "738",
     "image": "/assets/gear/basstokyo/21-seaborg-600mj/01.jpg",
     "alt": "21 Daiwa Seaborg 600MJ fishing reel",
     "cartName": "21 Daiwa Seaborg 600MJ",
@@ -6029,7 +7754,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-seaborg-600mj/01.jpg"
     ],
-    "priceEstimate": "$802",
+    "priceEstimate": "$738",
     "sourceUrl": "https://basstokyo.com/products/21-seaborg-600mj"
   },
   {
@@ -6044,8 +7769,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$1000",
-    "priceValue": "1000",
+    "price": "$920",
+    "priceValue": "920",
     "image": "/assets/gear/basstokyo/24-seaborg-g800mj/01.jpg",
     "alt": "24 Daiwa Seaborg G800MJ fishing reel",
     "cartName": "24 Daiwa Seaborg G800MJ",
@@ -6055,7 +7780,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-seaborg-g800mj/01.jpg"
     ],
-    "priceEstimate": "$1000",
+    "priceEstimate": "$920",
     "sourceUrl": "https://basstokyo.com/products/24-seaborg-g800mj"
   },
   {
@@ -6070,8 +7795,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$598",
-    "priceValue": "598",
+    "price": "$550",
+    "priceValue": "550",
     "image": "/assets/gear/basstokyo/20-force-master-9000/01.jpg",
     "alt": "20 Shimano Force Master 9000 fishing reel",
     "cartName": "20 Shimano Force Master 9000",
@@ -6081,7 +7806,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-force-master-9000/01.jpg"
     ],
-    "priceEstimate": "$598",
+    "priceEstimate": "$550",
     "sourceUrl": "https://basstokyo.com/products/20-force-master-9000"
   },
   {
@@ -6096,8 +7821,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$857",
-    "priceValue": "857",
+    "price": "$788",
+    "priceValue": "788",
     "image": "/assets/gear/basstokyo/20-beast-master-md-3000/01.jpg",
     "alt": "20 Shimano Beast Master MD 3000 fishing reel",
     "cartName": "20 Shimano Beast Master MD 3000",
@@ -6107,7 +7832,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-beast-master-md-3000/01.jpg"
     ],
-    "priceEstimate": "$857",
+    "priceEstimate": "$788",
     "sourceUrl": "https://basstokyo.com/products/20-beast-master-md-3000"
   },
   {
@@ -6122,8 +7847,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $461",
-    "priceValue": "461",
+    "price": "From $424",
+    "priceValue": "424",
     "image": "/assets/gear/basstokyo/24-force-master-600/01.jpg",
     "alt": "24 Shimano Force Master 600 fishing reel",
     "cartName": "24 Shimano Force Master 600",
@@ -6133,7 +7858,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-force-master-600/01.jpg"
     ],
-    "priceEstimate": "from $461",
+    "priceEstimate": "from $424",
     "sourceUrl": "https://basstokyo.com/products/24-force-master-600"
   },
   {
@@ -6148,8 +7873,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$748",
-    "priceValue": "748",
+    "price": "$688",
+    "priceValue": "688",
     "image": "/assets/gear/basstokyo/22-beast-master-2000/01.jpg",
     "alt": "22 Shimano Beast Master 2000 fishing reel",
     "cartName": "22 Shimano Beast Master 2000",
@@ -6159,7 +7884,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-beast-master-2000/01.jpg"
     ],
-    "priceEstimate": "$748",
+    "priceEstimate": "$688",
     "sourceUrl": "https://basstokyo.com/products/22-beast-master-2000"
   },
   {
@@ -6174,8 +7899,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$2003",
-    "priceValue": "2003",
+    "price": "$1843",
+    "priceValue": "1843",
     "image": "/assets/gear/basstokyo/24-seaborg-g1800m-rj/01.jpg",
     "alt": "24 Daiwa Seaborg G1800M-RJ fishing reel",
     "cartName": "24 Daiwa Seaborg G1800M-RJ",
@@ -6185,7 +7910,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-seaborg-g1800m-rj/01.jpg"
     ],
-    "priceEstimate": "$2003",
+    "priceEstimate": "$1843",
     "sourceUrl": "https://basstokyo.com/products/24-seaborg-g1800m-rj"
   },
   {
@@ -6200,8 +7925,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$491",
-    "priceValue": "491",
+    "price": "$452",
+    "priceValue": "452",
     "image": "/assets/gear/basstokyo/24-force-master-2000/01.jpg",
     "alt": "24 Shimano Force Master 2000 fishing reel",
     "cartName": "24 Shimano Force Master 2000",
@@ -6211,7 +7936,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-force-master-2000/01.jpg"
     ],
-    "priceEstimate": "$491",
+    "priceEstimate": "$452",
     "sourceUrl": "https://basstokyo.com/products/24-force-master-2000"
   },
   {
@@ -6226,8 +7951,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $358",
-    "priceValue": "358",
+    "price": "From $329",
+    "priceValue": "329",
     "image": "/assets/gear/basstokyo/23-leobritz-300j/01.jpg",
     "alt": "23 Daiwa Leobritz 300J fishing reel",
     "cartName": "23 Daiwa Leobritz 300J",
@@ -6237,7 +7962,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-leobritz-300j/01.jpg"
     ],
-    "priceEstimate": "from $358",
+    "priceEstimate": "from $329",
     "sourceUrl": "https://basstokyo.com/products/23-leobritz-300j"
   },
   {
@@ -6252,8 +7977,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$1154",
-    "priceValue": "1154",
+    "price": "$1062",
+    "priceValue": "1062",
     "image": "/assets/gear/basstokyo/24-seaborg-g1200m/01.jpg",
     "alt": "24 Daiwa Seaborg G1200M fishing reel",
     "cartName": "24 Daiwa Seaborg G1200M",
@@ -6263,7 +7988,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-seaborg-g1200m/01.jpg"
     ],
-    "priceEstimate": "$1154",
+    "priceEstimate": "$1062",
     "sourceUrl": "https://basstokyo.com/products/24-seaborg-g1200m"
   },
   {
@@ -6278,8 +8003,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $320",
-    "priceValue": "320",
+    "price": "From $294",
+    "priceValue": "294",
     "image": "/assets/gear/basstokyo/17-plays-800-1000/01.jpg",
     "alt": "17 Shimano Plays 800/1000 fishing reel",
     "cartName": "17 Shimano Plays 800/1000",
@@ -6289,7 +8014,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-plays-800-1000/01.jpg"
     ],
-    "priceEstimate": "from $320",
+    "priceEstimate": "from $294",
     "sourceUrl": "https://basstokyo.com/products/17-plays-800-1000"
   },
   {
@@ -6304,8 +8029,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$765",
-    "priceValue": "765",
+    "price": "$704",
+    "priceValue": "704",
     "image": "/assets/gear/basstokyo/19-seaborg-500mj/01.jpg",
     "alt": "19 Daiwa Seaborg 500MJ fishing reel",
     "cartName": "19 Daiwa Seaborg 500MJ",
@@ -6315,7 +8040,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-seaborg-500mj/01.jpg"
     ],
-    "priceEstimate": "$765",
+    "priceEstimate": "$704",
     "sourceUrl": "https://basstokyo.com/products/19-seaborg-500mj"
   },
   {
@@ -6330,8 +8055,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $552",
-    "priceValue": "552",
+    "price": "From $508",
+    "priceValue": "508",
     "image": "/assets/gear/basstokyo/21-seaborg-300j/01.jpg",
     "alt": "21 Daiwa Seaborg 300J fishing reel",
     "cartName": "21 Daiwa Seaborg 300J",
@@ -6341,7 +8066,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-seaborg-300j/01.jpg"
     ],
-    "priceEstimate": "from $552",
+    "priceEstimate": "from $508",
     "sourceUrl": "https://basstokyo.com/products/21-seaborg-300j"
   },
   {
@@ -6356,8 +8081,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$524",
-    "priceValue": "524",
+    "price": "$482",
+    "priceValue": "482",
     "image": "/assets/gear/basstokyo/22-force-master-3000/01.jpg",
     "alt": "22 Shimano Force Master 3000 fishing reel",
     "cartName": "22 Shimano Force Master 3000",
@@ -6367,7 +8092,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-force-master-3000/01.jpg"
     ],
-    "priceEstimate": "$524",
+    "priceEstimate": "$482",
     "sourceUrl": "https://basstokyo.com/products/22-force-master-3000"
   },
   {
@@ -6382,8 +8107,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$612",
-    "priceValue": "612",
+    "price": "$563",
+    "priceValue": "563",
     "image": "/assets/gear/basstokyo/20-force-master-6000/01.jpg",
     "alt": "20 Shimano Force Master 6000 fishing reel",
     "cartName": "20 Shimano Force Master 6000",
@@ -6393,7 +8118,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-force-master-6000/01.jpg"
     ],
-    "priceEstimate": "$612",
+    "priceEstimate": "$563",
     "sourceUrl": "https://basstokyo.com/products/20-force-master-6000"
   },
   {
@@ -6408,8 +8133,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$683",
-    "priceValue": "683",
+    "price": "$628",
+    "priceValue": "628",
     "image": "/assets/gear/basstokyo/26-seaborg-500j/01.jpg",
     "alt": "26 Daiwa Seaborg 500J fishing reel",
     "cartName": "26 Daiwa Seaborg 500J",
@@ -6419,7 +8144,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-seaborg-500j/01.jpg"
     ],
-    "priceEstimate": "$683",
+    "priceEstimate": "$628",
     "sourceUrl": "https://basstokyo.com/products/26-seaborg-500j"
   },
   {
@@ -6434,8 +8159,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$981",
-    "priceValue": "981",
+    "price": "$903",
+    "priceValue": "903",
     "image": "/assets/gear/basstokyo/26-beast-master-3000ii/01.jpg",
     "alt": "26 Shimano Beast Master 3000II fishing reel",
     "cartName": "26 Shimano Beast Master 3000II",
@@ -6445,7 +8170,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-beast-master-3000ii/01.jpg"
     ],
-    "priceEstimate": "$981",
+    "priceEstimate": "$903",
     "sourceUrl": "https://basstokyo.com/products/26-beast-master-3000ii"
   },
   {
@@ -6460,8 +8185,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$660",
-    "priceValue": "660",
+    "price": "$607",
+    "priceValue": "607",
     "image": "/assets/gear/basstokyo/20-beast-master-1000ej/01.jpg",
     "alt": "20 Shimano Beast Master 1000EJ fishing reel",
     "cartName": "20 Shimano Beast Master 1000EJ",
@@ -6471,7 +8196,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-beast-master-1000ej/01.jpg"
     ],
-    "priceEstimate": "$660",
+    "priceEstimate": "$607",
     "sourceUrl": "https://basstokyo.com/products/20-beast-master-1000ej"
   },
   {
@@ -6486,8 +8211,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$282",
-    "priceValue": "282",
+    "price": "$259",
+    "priceValue": "259",
     "image": "/assets/gear/basstokyo/16-leobritz-s500/01.jpg",
     "alt": "16 Daiwa Leobritz S500 fishing reel",
     "cartName": "16 Daiwa Leobritz S500",
@@ -6497,7 +8222,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/16-leobritz-s500/01.jpg"
     ],
-    "priceEstimate": "$282",
+    "priceEstimate": "$259",
     "sourceUrl": "https://basstokyo.com/products/16-leobritz-s500"
   },
   {
@@ -6512,8 +8237,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$469",
-    "priceValue": "469",
+    "price": "$431",
+    "priceValue": "431",
     "image": "/assets/gear/basstokyo/22-force-master-1000/01.jpg",
     "alt": "22 Shimano Force Master 1000 fishing reel",
     "cartName": "22 Shimano Force Master 1000",
@@ -6523,7 +8248,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-force-master-1000/01.jpg"
     ],
-    "priceEstimate": "$469",
+    "priceEstimate": "$431",
     "sourceUrl": "https://basstokyo.com/products/22-force-master-1000"
   },
   {
@@ -6538,8 +8263,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $507",
-    "priceValue": "507",
+    "price": "From $466",
+    "priceValue": "466",
     "image": "/assets/gear/basstokyo/19-seaborg-500jp-js/01.jpg",
     "alt": "19 Daiwa Seaborg 500JP/JS fishing reel",
     "cartName": "19 Daiwa Seaborg 500JP/JS",
@@ -6549,7 +8274,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-seaborg-500jp-js/01.jpg"
     ],
-    "priceEstimate": "from $507",
+    "priceEstimate": "from $466",
     "sourceUrl": "https://basstokyo.com/products/19-seaborg-500jp-js"
   },
   {
@@ -6564,8 +8289,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $559",
-    "priceValue": "559",
+    "price": "From $514",
+    "priceValue": "514",
     "image": "/assets/gear/basstokyo/24-seaborg-100j/01.jpg",
     "alt": "24 Daiwa Seaborg 100J fishing reel",
     "cartName": "24 Daiwa Seaborg 100J",
@@ -6575,7 +8300,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-seaborg-100j/01.jpg"
     ],
-    "priceEstimate": "from $559",
+    "priceEstimate": "from $514",
     "sourceUrl": "https://basstokyo.com/products/24-seaborg-100j"
   },
   {
@@ -6590,8 +8315,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$593",
-    "priceValue": "593",
+    "price": "$546",
+    "priceValue": "546",
     "image": "/assets/gear/basstokyo/23-seapower-800/01.jpg",
     "alt": "23 Daiwa Seapower 800 fishing reel",
     "cartName": "23 Daiwa Seapower 800",
@@ -6601,7 +8326,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-seapower-800/01.jpg"
     ],
-    "priceEstimate": "$593",
+    "priceEstimate": "$546",
     "sourceUrl": "https://basstokyo.com/products/23-seapower-800"
   },
   {
@@ -6616,8 +8341,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $379",
-    "priceValue": "379",
+    "price": "From $349",
+    "priceValue": "349",
     "image": "/assets/gear/basstokyo/16-plays-3000/01.jpg",
     "alt": "16 Shimano Plays 3000 fishing reel",
     "cartName": "16 Shimano Plays 3000",
@@ -6627,7 +8352,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/16-plays-3000/01.jpg"
     ],
-    "priceEstimate": "from $379",
+    "priceEstimate": "from $349",
     "sourceUrl": "https://basstokyo.com/products/16-plays-3000"
   },
   {
@@ -6642,8 +8367,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $398",
-    "priceValue": "398",
+    "price": "From $366",
+    "priceValue": "366",
     "image": "/assets/gear/basstokyo/21-force-master-200/01.jpg",
     "alt": "21 Shimano Force Master 200 fishing reel",
     "cartName": "21 Shimano Force Master 200",
@@ -6653,7 +8378,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-force-master-200/01.jpg"
     ],
-    "priceEstimate": "from $398",
+    "priceEstimate": "from $366",
     "sourceUrl": "https://basstokyo.com/products/21-force-master-200"
   },
   {
@@ -6668,8 +8393,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $462",
-    "priceValue": "462",
+    "price": "From $425",
+    "priceValue": "425",
     "image": "/assets/gear/basstokyo/22-seaborg-200j/01.jpg",
     "alt": "22 Daiwa Seaborg 200J fishing reel",
     "cartName": "22 Daiwa Seaborg 200J",
@@ -6679,7 +8404,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-seaborg-200j/01.jpg"
     ],
-    "priceEstimate": "from $462",
+    "priceEstimate": "from $425",
     "sourceUrl": "https://basstokyo.com/products/22-seaborg-200j"
   },
   {
@@ -6694,8 +8419,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $651",
-    "priceValue": "651",
+    "price": "From $599",
+    "priceValue": "599",
     "image": "/assets/gear/basstokyo/22-seaborg-g200j/01.jpg",
     "alt": "22 Daiwa Seaborg G200J fishing reel",
     "cartName": "22 Daiwa Seaborg G200J",
@@ -6705,7 +8430,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-seaborg-g200j/01.jpg"
     ],
-    "priceEstimate": "from $651",
+    "priceEstimate": "from $599",
     "sourceUrl": "https://basstokyo.com/products/22-seaborg-g200j"
   },
   {
@@ -6720,8 +8445,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$903",
-    "priceValue": "903",
+    "price": "$831",
+    "priceValue": "831",
     "image": "/assets/gear/basstokyo/22-seaborg-500mj-at/01.jpg",
     "alt": "22 Daiwa Seaborg 500MJ-AT fishing reel",
     "cartName": "22 Daiwa Seaborg 500MJ-AT",
@@ -6731,7 +8456,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/22-seaborg-500mj-at/01.jpg"
     ],
-    "priceEstimate": "$903",
+    "priceEstimate": "$831",
     "sourceUrl": "https://basstokyo.com/products/22-seaborg-500mj-at"
   },
   {
@@ -6746,8 +8471,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$304",
-    "priceValue": "304",
+    "price": "$280",
+    "priceValue": "280",
     "image": "/assets/gear/basstokyo/19-plays-600/01.jpg",
     "alt": "19 Shimano Plays 600 fishing reel",
     "cartName": "19 Shimano Plays 600",
@@ -6757,7 +8482,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/19-plays-600/01.jpg"
     ],
-    "priceEstimate": "$304",
+    "priceEstimate": "$280",
     "sourceUrl": "https://basstokyo.com/products/19-plays-600"
   },
   {
@@ -6772,8 +8497,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$304",
-    "priceValue": "304",
+    "price": "$280",
+    "priceValue": "280",
     "image": "/assets/gear/basstokyo/16-leobrits-s400/01.jpg",
     "alt": "16 Daiwa Leobrits S400 fishing reel",
     "cartName": "16 Daiwa Leobrits S400",
@@ -6783,7 +8508,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/16-leobrits-s400/01.jpg"
     ],
-    "priceEstimate": "$304",
+    "priceEstimate": "$280",
     "sourceUrl": "https://basstokyo.com/products/16-leobrits-s400"
   },
   {
@@ -6798,8 +8523,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$433",
-    "priceValue": "433",
+    "price": "$398",
+    "priceValue": "398",
     "image": "/assets/gear/basstokyo/20-leobritz-500jp/01.jpg",
     "alt": "20 Daiwa Leobritz 500JP fishing reel",
     "cartName": "20 Daiwa Leobritz 500JP",
@@ -6809,7 +8534,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-leobritz-500jp/01.jpg"
     ],
-    "priceEstimate": "$433",
+    "priceEstimate": "$398",
     "sourceUrl": "https://basstokyo.com/products/20-leobritz-500jp"
   },
   {
@@ -6824,8 +8549,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $428",
-    "priceValue": "428",
+    "price": "From $394",
+    "priceValue": "394",
     "image": "/assets/gear/basstokyo/23-leobritz-200j/01.jpg",
     "alt": "23 Daiwa Leobritz 200J fishing reel",
     "cartName": "23 Daiwa Leobritz 200J",
@@ -6835,7 +8560,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/23-leobritz-200j/01.jpg"
     ],
-    "priceEstimate": "from $428",
+    "priceEstimate": "from $394",
     "sourceUrl": "https://basstokyo.com/products/23-leobritz-200j"
   },
   {
@@ -6850,8 +8575,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $466",
-    "priceValue": "466",
+    "price": "From $429",
+    "priceValue": "429",
     "image": "/assets/gear/basstokyo/25-force-master-300/01.jpg",
     "alt": "25 Shimano Force Master 300 fishing reel",
     "cartName": "25 Shimano Force Master 300",
@@ -6861,7 +8586,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/25-force-master-300/01.jpg"
     ],
-    "priceEstimate": "from $466",
+    "priceEstimate": "from $429",
     "sourceUrl": "https://basstokyo.com/products/25-force-master-300"
   },
   {
@@ -6876,8 +8601,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$780",
-    "priceValue": "780",
+    "price": "$718",
+    "priceValue": "718",
     "image": "/assets/gear/basstokyo/26-beast-master-1000/01.jpg",
     "alt": "26 Shimano Beast Master 1000 fishing reel",
     "cartName": "26 Shimano Beast Master 1000",
@@ -6887,7 +8612,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/26-beast-master-1000/01.jpg"
     ],
-    "priceEstimate": "$780",
+    "priceEstimate": "$718",
     "sourceUrl": "https://basstokyo.com/products/26-beast-master-1000"
   },
   {
@@ -6902,8 +8627,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "From $654",
-    "priceValue": "654",
+    "price": "From $602",
+    "priceValue": "602",
     "image": "/assets/gear/basstokyo/20-seaborg-300mj/01.jpg",
     "alt": "20 Daiwa Seaborg 300MJ fishing reel",
     "cartName": "20 Daiwa Seaborg 300MJ",
@@ -6913,7 +8638,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/20-seaborg-300mj/01.jpg"
     ],
-    "priceEstimate": "from $654",
+    "priceEstimate": "from $602",
     "sourceUrl": "https://basstokyo.com/products/20-seaborg-300mj"
   },
   {
@@ -6928,8 +8653,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$959",
-    "priceValue": "959",
+    "price": "$882",
+    "priceValue": "882",
     "image": "/assets/gear/basstokyo/17-seaborg-1200mj/01.jpg",
     "alt": "17 Daiwa Seaborg 1200MJ fishing reel",
     "cartName": "17 Daiwa Seaborg 1200MJ",
@@ -6939,7 +8664,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-seaborg-1200mj/01.jpg"
     ],
-    "priceEstimate": "$959",
+    "priceEstimate": "$882",
     "sourceUrl": "https://basstokyo.com/products/17-seaborg-1200mj"
   },
   {
@@ -6954,8 +8679,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$262",
-    "priceValue": "262",
+    "price": "$241",
+    "priceValue": "241",
     "image": "/assets/gear/basstokyo/24-remote-jog/01.jpg",
     "alt": "24 Daiwa Remote JOG fishing reel",
     "cartName": "24 Daiwa Remote JOG",
@@ -6965,7 +8690,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/24-remote-jog/01.jpg"
     ],
-    "priceEstimate": "$262",
+    "priceEstimate": "$241",
     "sourceUrl": "https://basstokyo.com/products/24-remote-jog"
   },
   {
@@ -6980,8 +8705,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$396",
-    "priceValue": "396",
+    "price": "$364",
+    "priceValue": "364",
     "image": "/assets/gear/basstokyo/17-plays-4000/01.jpg",
     "alt": "17 Shimano Plays 4000 fishing reel",
     "cartName": "17 Shimano Plays 4000",
@@ -6991,7 +8716,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/17-plays-4000/01.jpg"
     ],
-    "priceEstimate": "$396",
+    "priceEstimate": "$364",
     "sourceUrl": "https://basstokyo.com/products/17-plays-4000"
   },
   {
@@ -7006,8 +8731,8 @@ export default [
       "Baitcast",
       "Electric"
     ],
-    "price": "$765",
-    "priceValue": "765",
+    "price": "$704",
+    "priceValue": "704",
     "image": "/assets/gear/basstokyo/21-beast-master-3000ej/01.jpg",
     "alt": "21 Shimano Beast Master 3000EJ fishing reel",
     "cartName": "21 Shimano Beast Master 3000EJ",
@@ -7017,7 +8742,7 @@ export default [
     "images": [
       "/assets/gear/basstokyo/21-beast-master-3000ej/01.jpg"
     ],
-    "priceEstimate": "$765",
+    "priceEstimate": "$704",
     "sourceUrl": "https://basstokyo.com/products/21-beast-master-3000ej"
   }
 ];

@@ -7,6 +7,6 @@ export default [
   {
     "slug": "gear",
     "label": "Gear",
-    "count": 232
+    "count": 301
   }
 ];
