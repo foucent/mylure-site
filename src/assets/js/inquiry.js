@@ -88,9 +88,13 @@
   /* ---------- templates ---------- */
 
   function gearTemplate(data) {
-    var isRecolor = data.inquiryType && data.inquiryType !== "Gear purchase";
+    var inquiryType = data.inquiryType || "";
+    var isPreowned = /^pre-owned/i.test(inquiryType);
+    var isRecolor = inquiryType && inquiryType !== "Gear purchase" && !isPreowned;
     var priceLine = isRecolor
       ? "Reference price: Quote required (custom fee confirmed in chat)"
+      : isPreowned
+      ? "Price: " + (data.refPrice || "")
       : "Reference price (market price): " + (data.refPrice || "");
     return [
       "Inquiry No.: " + data.id,
@@ -276,7 +280,8 @@
   function handleItemInquiry(trigger) {
     var id = nextInquiryId();
     var inquiryType = trigger.getAttribute("data-inquiry-type") || "Gear purchase";
-    var isRecolor = inquiryType !== "Gear purchase";
+    var isPreowned = /^pre-owned/i.test(inquiryType);
+    var isRecolor = inquiryType !== "Gear purchase" && !isPreowned;
     var data = {
       id: id,
       inquiryType: inquiryType,
@@ -288,7 +293,7 @@
     var text = gearTemplate(data);
     saveInquiry({
       id: id,
-      kind: isRecolor ? "recolor" : "gear",
+      kind: isPreowned ? "preowned" : isRecolor ? "recolor" : "gear",
       created: new Date().toISOString(),
       status: "Quoted",
       title: data.itemName,
@@ -348,7 +353,7 @@
       var meta = document.createElement("p");
       meta.className = "ml-track__meta";
       meta.textContent =
-        "Issued " + formatIssued(rec.created) + " · " + (rec.kind === "recolor" ? "Recolor / custom build" : "Gear purchase");
+        "Issued " + formatIssued(rec.created) + " · " + (rec.kind === "recolor" ? "Recolor / custom build" : rec.kind === "preowned" ? "Pre-owned purchase" : "Gear purchase");
       head.appendChild(idLine);
       head.appendChild(meta);
       trackResult.appendChild(head);

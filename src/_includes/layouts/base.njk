@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/mylure.css" />
+  <link rel="stylesheet" href="/assets/css/mylure.css?v=20270101-2" />
 </head>
 <body class="antialiased selection:bg-zinc-900 selection:text-white">
 
@@ -36,6 +36,7 @@
         <a href="/" class="nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
         <a href="/recolor/" class="nav-link{% if page.url == '/recolor/' %} is-active{% endif %}">Recolor</a>
         <a href="/gear/" class="nav-link{% if page.url == '/gear/' %} is-active{% endif %}">Gear</a>
+        <a href="/pre-owned/" class="nav-link{% if page.url == '/pre-owned/' %} is-active{% endif %}">Pre-owned</a>
         <a href="/guide/" class="nav-link{% if '/guide/' in page.url %} is-active{% endif %}">Guide</a>
         <a href="/order/" class="nav-link{% if '/order/' in page.url %} is-active{% endif %}">Order</a>
       </nav>
@@ -79,6 +80,7 @@
 
       <p class="text-[11px] text-zinc-400 mt-7 text-center">
         <a href="/guide/" class="underline">Guide</a> ·
+        <a href="/pre-owned/" class="underline">Pre-owned</a> ·
         <a href="/order/" class="underline">Order</a> ·
         <a href="/updates/" class="underline">Updates</a>
       </p>
@@ -129,7 +131,7 @@
   </div>
   {% endif %}
 
-  {% if page.url == "/" or page.url == "/recolor/" %}
+  {% if page.url == "/" or page.url == "/recolor/" or page.url == "/pre-owned/" %}
   <div id="mlLightbox" class="ml-lightbox" hidden role="dialog" aria-modal="true" aria-label="Image gallery">
     <button type="button" id="mlLightboxClose" class="ml-lightbox__close" aria-label="Close">&times;</button>
     <button type="button" id="mlLightboxPrev" class="ml-lightbox__arrow ml-lightbox__arrow--prev" aria-label="Previous image">
@@ -146,11 +148,11 @@
   </div>
   {% endif %}
 
-  {% if page.url == "/" or page.url == "/recolor/" or page.url == "/gear/" %}
-  <script type="application/json" id="products-data">{{ products | withoutSourceUrls | dump | safe }}</script>
+  {% if page.url == "/" or page.url == "/recolor/" or page.url == "/gear/" or page.url == "/pre-owned/" %}
+  <script type="application/json" id="products-data">{% if page.url == "/pre-owned/" %}{{ preowned | dump | safe }}{% else %}{{ products | withoutSourceUrls | dump | safe }}{% endif %}</script>
   {% endif %}
   <script src="/assets/js/crisp.js"></script>
-  <script src="/assets/js/inquiry.js" defer></script>
-  <script src="/assets/js/mylure.js" defer></script>
+  <script src="/assets/js/inquiry.js?v=20270101-2" defer></script>
+  <script src="/assets/js/mylure.js?v=20270101-2" defer></script>
 </body>
 </html>

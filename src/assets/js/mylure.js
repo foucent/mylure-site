@@ -335,12 +335,15 @@
       var displayTitle = item.title || item.name;
       startGallery(item);
       el.image.alt = item.alt || displayTitle;
-      el.category.textContent = item.categoryLabel;
+      el.category.textContent = item.categoryLabel || (item.category === "pre-owned" ? "Pre-owned" : "");
       el.title.textContent = displayTitle;
 
       var custom = item.category === "recolor";
+      var preowned = item.category === "pre-owned";
       el.desc.textContent = item.desc || (custom
         ? "Built to order with a custom finish. Reach out via Live Chat to confirm availability, left/right hand specs, build scope, and a full quote."
+        : preowned
+        ? "Pre-owned item. Ask in the online chat for condition details, availability and shipping."
         : "Ask in the online chat for availability, available options and the final total.");
       var priceBlock = document.getElementById("pmPriceBlock");
       if (priceBlock) priceBlock.classList.toggle("hidden", custom);
@@ -349,6 +352,12 @@
         el.priceSuffix.textContent = "";
         el.priceSuffix.classList.add("hidden");
         el.priceLabel.textContent = "";
+        if (el.priceHelp) el.priceHelp.classList.add("hidden");
+      } else if (preowned) {
+        el.price.textContent = item.price || "";
+        el.priceSuffix.textContent = "";
+        el.priceSuffix.classList.add("hidden");
+        el.priceLabel.textContent = "Price";
         if (el.priceHelp) el.priceHelp.classList.add("hidden");
       } else {
         el.price.textContent = item.price;
@@ -364,6 +373,17 @@
         if (item.leadTime) facts.push(["Lead Time", item.leadTime]);
         if (item.usageNote) facts.push(["Usage Note", item.usageNote]);
       }
+      if (preowned) {
+        if (item.condition) facts.push(["Condition", item.condition]);
+        if (item.specs) facts.push(["Specs", item.specs]);
+        if (item.weight) facts.push(["Weight", item.weight]);
+        if (item.boxNote) facts.push(["Box / Notes", item.boxNote]);
+        if (Array.isArray(item.facts)) {
+          item.facts.forEach(function (row) {
+            if (Array.isArray(row) && row.length >= 2) facts.push([row[0], row[1]]);
+          });
+        }
+      }
       renderFacts(facts);
       if (el.emailLink) {
         el.emailLink.href =
@@ -375,15 +395,36 @@
       el.cart.removeAttribute("data-crisp-msg");
       el.cart.removeAttribute("data-name");
       el.cart.removeAttribute("data-price");
+      el.cart.removeAttribute("data-inquiry-type");
+      el.cart.disabled = false;
       el.cart.setAttribute("data-item-name", displayTitle);
       var actionLabel;
       if (custom) {
         el.cart.setAttribute("data-inquiry", "recolor");
+        el.cart.setAttribute("data-inquiry-type", "Recolor / custom build");
         el.cart.removeAttribute("data-brand");
         el.cart.removeAttribute("data-type");
         el.cart.removeAttribute("data-ref-price");
         el.cart.removeAttribute("data-source-url");
         actionLabel = item.actionLabel || "Get a Quote";
+      } else if (preowned) {
+        if (item.sold) {
+          el.cart.disabled = true;
+          el.cart.removeAttribute("data-inquiry");
+          el.cart.removeAttribute("data-brand");
+          el.cart.removeAttribute("data-type");
+          el.cart.removeAttribute("data-ref-price");
+          el.cart.removeAttribute("data-source-url");
+          actionLabel = "Sold";
+        } else {
+          el.cart.setAttribute("data-inquiry", "gear");
+          el.cart.setAttribute("data-inquiry-type", "Pre-owned purchase");
+          el.cart.setAttribute("data-brand", item.brand || "");
+          el.cart.setAttribute("data-type", item.categoryLabel || "Pre-owned");
+          el.cart.setAttribute("data-ref-price", item.price || "");
+          el.cart.removeAttribute("data-source-url");
+          actionLabel = item.actionLabel || "I Want to Buy";
+        }
       } else {
         el.cart.setAttribute("data-inquiry", "gear");
         el.cart.setAttribute("data-brand", item.brand || "");
@@ -501,6 +542,15 @@
     document.addEventListener("click", function (event) {
       if (!event.target.closest) return;
       if (event.target.closest("[data-inquiry]")) return;
+      var preownedCard = event.target.closest(".masonry-item.ml-preowned-card");
+      if (preownedCard && !event.target.closest("button, a, .ml-price-help")) {
+        var preownedImg = preownedCard.querySelector("img");
+        openLightbox(
+          preownedCard.getAttribute("data-product-id"),
+          preownedImg ? preownedImg.getAttribute("src") : null
+        );
+        return;
+      }
       var trigger = event.target.closest("[data-lightbox-product]");
       if (trigger) {
         var card = trigger.closest(".masonry-item");

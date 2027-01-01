@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+title: "Pre-owned — MyLure.Top"
+description: "Pre-owned lure reels, rods and tackle — one-off items with condition notes, photos and USD prices, confirmed via online chat."
+permalink: "/pre-owned/"
+---
+
+<section class="max-w-[1440px] mx-auto px-4 sm:px-6 ml-gear-category ml-preowned-category pt-8 sm:pt-10 pb-16">
+  <header class="ml-preowned-head">
+    <p class="ml-preowned-eyebrow">Second-hand</p>
+    <h1 class="font-serif-brand">Pre-owned Lure Gear</h1>
+    <p class="ml-preowned-lead">Pre-owned reels, rods and tackle — one-off items with real photos and condition notes. Stock is limited and updates may be delayed; please confirm availability before purchasing.</p>
+  </header>
+
+  {% if preownedBrands.length %}
+  <nav class="ml-preowned-pills" id="product-pills" aria-label="Filter pre-owned items by brand">
+    <button type="button" class="filter-btn is-active" data-category="all" aria-pressed="true">All</button>
+    {% for brand in preownedBrands %}
+    <button type="button" class="filter-btn" data-category="{{ brand | lower }}" aria-pressed="false">{{ brand }}</button>
+    {% endfor %}
+  </nav>
+  {% endif %}
+
+  <div class="ml-tip" role="note">
+    <p class="ml-tip__title">Tip</p>
+    <p>This page mainly showcases <strong>pre-owned lure gear</strong>. Every item is one-off, so stock is limited and updates may be delayed — please contact me to confirm availability before purchasing.</p>
+    <p>Tap a card to see its photos and details, then use <strong>I Want to Buy</strong> to ask in the online chat, where I confirm condition, availability, shipping and the final total.</p>
+    <p><strong>No instant online checkout;</strong> final price, stock, shipping &amp; payment terms are confirmed in chat before paying. You can <a href="/order/">track an inquiry</a> any time.</p>
+  </div>
+
+  <p class="ml-preowned-count">Showing <span id="product-count" aria-live="polite">{{ preowned | length }} items</span></p>
+
+  {% if preowned.length %}
+  <div class="masonry-grid mt-0" id="product-grid">
+    {% for item in preowned %}
+      {% include "partials/pre-owned-card.njk" %}
+    {% endfor %}
+  </div>
+  <p id="product-empty" class="ml-preowned-empty" hidden>No pre-owned items match that brand filter.</p>
+  {% else %}
+  <div class="ml-preowned-blank" id="product-empty">
+    <p class="ml-preowned-blank__title">No pre-owned listings yet</p>
+    <p>New second-hand reels and tackle will appear here. If you are looking for a specific pre-owned item, ask in the online chat or email <a href="mailto:support@mylure.top">support@mylure.top</a>.</p>
+  </div>
+  {% endif %}
+</section>

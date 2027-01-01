@@ -1454,3 +1454,244 @@ body.ml-lightbox-open {
   .ml-lightbox__arrow--next { right: 6px; }
 }
 
+
+
+/* ---------- Pre-owned page (MyGear-style second-hand shelf) ---------- */
+
+.ml-preowned-head {
+  margin-bottom: 16px;
+}
+
+.ml-preowned-eyebrow {
+  margin: 0 0 6px;
+  color: #a1a1aa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.ml-preowned-head h1 {
+  margin: 0;
+  color: #18181b;
+  font-size: clamp(1.8rem, 3.2vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.ml-preowned-lead {
+  max-width: 44rem;
+  margin: 10px 0 0;
+  color: #52525b;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.ml-preowned-pills {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.ml-preowned-category .filter-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border: 1px solid #e4e4e7;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #52525b;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.ml-preowned-category .filter-btn:hover {
+  border-color: #18181b;
+  color: #18181b;
+}
+
+.ml-preowned-category .filter-btn.is-active {
+  border-color: #18181b;
+  background: #18181b;
+  color: #ffffff;
+}
+
+.ml-preowned-count {
+  margin: 16px 0 14px;
+  color: #a1a1aa;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ml-preowned-count span {
+  color: #52525b;
+  font-weight: 600;
+}
+
+.ml-preowned-brand,
+.ml-preowned-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.ml-preowned-brand {
+  background: rgba(24, 24, 27, 0.82);
+  color: #ffffff;
+  backdrop-filter: blur(4px);
+}
+
+.ml-preowned-badge--sold {
+  background: #18181b;
+  color: #ffffff;
+}
+
+.ml-preowned-badge--reserved {
+  background: #92400e;
+  color: #ffffff;
+}
+
+.ml-preowned-photo-count {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(24, 24, 27, 0.78);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.ml-preowned-card .ml-gear-tag--condition {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.ml-preowned-price {
+  align-items: center !important;
+}
+
+.ml-preowned-card--sold .ml-gear-cover img {
+  filter: grayscale(0.45);
+  opacity: 0.78;
+}
+
+.ml-preowned-card--sold .ml-gear-title {
+  color: #71717a !important;
+}
+
+.ml-preowned-card--sold .ml-price-value,
+.ml-preowned-card--sold .ml-price-value del {
+  color: #71717a;
+}
+
+.ml-preowned-btn:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.ml-preowned-btn:disabled:hover {
+  border-color: #e4e4e7 !important;
+  background: #ffffff !important;
+  color: #18181b !important;
+}
+
+.ml-preowned-empty {
+  margin: 24px 0 0;
+  padding: 32px 16px;
+  color: #71717a;
+  font-size: 13px;
+  text-align: center;
+}
+
+.ml-preowned-blank {
+  margin-top: 18px;
+  padding: 48px 20px;
+  border: 1px dashed #d4d4d8;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #71717a;
+  font-size: 13px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.ml-preowned-blank p {
+  margin: 0;
+}
+
+.ml-preowned-blank p + p {
+  margin-top: 8px;
+}
+
+.ml-preowned-blank__title {
+  color: #18181b;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ml-preowned-blank a {
+  color: #18181b;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .ml-preowned-head h1 {
+    font-size: 1.65rem;
+  }
+
+  .ml-preowned-pills {
+    gap: 6px;
+  }
+
+  .ml-preowned-category .filter-btn {
+    padding: 4px 9px;
+    font-size: 11px;
+  }
+
+  .ml-preowned-brand,
+  .ml-preowned-badge {
+    top: 8px;
+    left: 8px;
+    padding: 3px 7px;
+    font-size: 8.5px;
+  }
+
+  .ml-preowned-photo-count {
+    right: 8px;
+    bottom: 8px;
+    min-width: 20px;
+    height: 20px;
+    font-size: 9px;
+  }
+}

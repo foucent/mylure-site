@@ -1,0 +1,64 @@
+{% set cardImage = item.image or (item.images and item.images[0]) %}
+{% set statusBadge = item.sold and "Sold" or (item.reserved and "Reserved" or "") %}
+<article class="masonry-item ml-gear-card ml-preowned-card{% if item.sold %} ml-preowned-card--sold{% endif %}{% if item.reserved and not item.sold %} ml-preowned-card--reserved{% endif %}"
+         data-product-id="{{ item.id }}"
+         data-preowned-id="{{ item.id }}"
+         data-category="{{ (item.brand or 'other') | lower }}"
+         data-brand="{{ item.brand or '' }}"
+         data-tags="{{ (item.tags or []) | join('|') }}"
+         data-search="{{ (item.name ~ ' ' ~ (item.shortTitle or '') ~ ' ' ~ (item.brand or '') ~ ' ' ~ (item.condition or '') ~ ' ' ~ ((item.tags or []) | join(' '))) | lower }}">
+  <div class="relative overflow-hidden bg-zinc-100 cursor-zoom-in group ml-gear-cover"
+       style="aspect-ratio: 1 / 1;"
+       data-lightbox-product="{{ item.id }}" role="button" tabindex="0"
+       aria-label="Open {{ item.name }}">
+    {% if statusBadge %}
+    <span class="ml-preowned-badge{% if item.sold %} ml-preowned-badge--sold{% else %} ml-preowned-badge--reserved{% endif %}">{{ statusBadge }}</span>
+    {% else %}
+    <span class="ml-preowned-brand">{{ item.brand or "Pre-owned" }}</span>
+    {% endif %}
+    {% if cardImage %}
+    <img src="{{ cardImage }}" alt="{{ item.alt or item.name }}" loading="lazy" decoding="async"
+         class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" />
+    {% endif %}
+    {% if item.images and item.images.length > 1 %}
+    <span class="ml-preowned-photo-count" role="img" aria-label="{{ item.images.length }} photos">{{ item.images.length }}</span>
+    {% endif %}
+    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-200"></div>
+  </div>
+
+  <div class="p-4 flex flex-col flex-1 ml-gear-body">
+    <h3 class="text-[15px] font-semibold text-zinc-900 leading-snug cursor-pointer hover:text-zinc-600 transition-colors ml-gear-title"
+        data-lightbox-product="{{ item.id }}">{{ item.shortTitle or item.name }}</h3>
+    {% if item.condition or item.tags %}
+    <div class="ml-gear-tags">
+      {% if item.condition %}<span class="ml-gear-tag ml-gear-tag--condition">{{ item.condition }}</span>{% endif %}
+      {% for tag in item.tags %}<span class="ml-gear-tag">{{ tag }}</span>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="ml-gear-footer">
+      <div class="ml-gear-price ml-preowned-price">
+        <span class="ml-est">Price</span>
+        {% if item.sold %}
+        <span class="ml-price-value"><del>{{ item.price }}</del></span>
+        {% else %}
+        <span class="ml-price-value">{{ item.price }}</span>
+        {% endif %}
+      </div>
+      {% if item.sold %}
+      <button type="button" class="ml-gear-btn ml-preowned-btn" disabled>Sold</button>
+      {% else %}
+      <button type="button"
+              class="ml-gear-btn"
+              data-inquiry="gear"
+              data-inquiry-type="Pre-owned purchase"
+              data-item-name="{{ item.name }}"
+              data-brand="{{ item.brand or '' }}"
+              data-type="{{ item.categoryLabel or 'Pre-owned' }}{% if item.condition %} / {{ item.condition }}{% endif %}"
+              data-ref-price="{{ item.price }}"
+              data-crisp-msg="Hello, I'd like to buy this pre-owned item: {{ item.name }} ({{ item.price }}). Please confirm condition, availability and the final total.">
+        <span>{{ item.actionLabel or "I Want to Buy" }}</span><span aria-hidden="true">&rarr;</span>
+      </button>
+      {% endif %}
+    </div>
+  </div>
+</article>

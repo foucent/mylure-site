@@ -30,14 +30,18 @@ C:\1Work\penv\Scripts\python.exe -m http.server 8016 --bind 0.0.0.0
 ```
 src/
   _data/products.js      32 custom-reel cards + 26 fishing lines
+  _data/preowned.js      Pre-owned lure gear listings (edit this array to add items)
+  _data/preownedBrands.js  Brand pills derived from pre-owned listings
   _data/categories.js    Custom and Sourcing categories
   _data/site.json        brand, title, description, footer
   _includes/layouts/base.njk      header, nav, product modal, footer, scripts
   _includes/layouts/article.njk   about / order / FAQ / updates wrapper
   _includes/partials/product-card.njk
+  _includes/partials/pre-owned-card.njk
   _includes/partials/filter-pills.njk
   index.njk              search + 58-card masonry
   category.njk           one static page per category
+  pre-owned.njk          /pre-owned/ second-hand shelf (MyGear-style cards + brand pills)
   about.md, order.md, FAQ.md, updates.md
   assets/css             mylure.css (the shared frame)
   assets/js              mylure.js (filter + quick view + rotation), crisp.js
@@ -61,6 +65,10 @@ legacy-mkdocs/           the previous MkDocs site (source + build)
   `src/assets/lines/` and each card quotes on request.
 - About, Order, FAQ and Updates are Markdown pages rendered through the article
   layout.
+- `/pre-owned/` follows the MyGear pre-owned shelf: brand filter pills, tip,
+  masonry cards with photo count / Sold / Reserved badges, quick-view gallery,
+  and an inquiry CTA. Add listings to `src/_data/preowned.js` (schema in the
+  file comments); brand pills are generated automatically.
 
 ## Deploy
 
